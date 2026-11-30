@@ -56,32 +56,39 @@
       "devices": 0,
       "views": 0,
       "ads": 0
+    },
+    {
+      "week_id": "W2026-11-30",
+      "plays": 0,
+      "devices": 0,
+      "views": 0,
+      "ads": 0
     }
   ],
   "last_news_keys": [
-    "google lanza gemini 4 neon más rápido má",
-    "qué es artex la ia principal sospechosa",
-    "aquí están los 4 trabajos que resistirán",
-    "lenovo se lleva el mejor portátil conver",
-    "si arranca y se mueve no pasa nada la ló"
+    "ojo con gpt62 ahora agota tus límites de",
+    "obsidian no quería meter una ia nativa e",
+    "a medida que xbox cumple 25 años la ceo",
+    "el cyber monday es una buena ocasión par",
+    "ferran adri chef no entiendo cómo en hot"
   ],
   "last_joke_ids": [
-    31,
-    24,
-    10,
-    22,
-    36,
-    3,
-    33,
-    39,
-    42,
-    41
+    28,
+    1,
+    15,
+    5,
+    19,
+    35,
+    37,
+    38,
+    16,
+    27
   ],
   "last_truth_ids": [
-    8,
-    0,
-    5,
-    6
+    3,
+    11,
+    7,
+    1
   ],
   "champions_archive": {}
 }

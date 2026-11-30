@@ -1,8 +1,8 @@
 {
   "version": 14,
-  "week_id": "W2026-11-23",
-  "updated_at": "2026-11-23T10:22:01.853629-04:00",
-  "updated_human": "23/11/2026",
+  "week_id": "W2026-11-30",
+  "updated_at": "2026-11-30T11:10:38.657917-04:00",
+  "updated_human": "30/11/2026",
   "agent_status": {
     "name": "Agente CEO & SEO ByteZone",
     "mode": "Autónomo (Lunes + monitoreo de telemetría cada 6 h)",
@@ -10,7 +10,7 @@
     "vault_games_count": 2
   },
   "video_reel": {
-    "title": "ByteZone TV • Noticiero IA (W2026-11-23)",
+    "title": "ByteZone TV • Noticiero IA (W2026-11-30)",
     "subtitle": "5 Noticias Completas con Imagen + Voz IA + Lectura Completa",
     "duration_label": "5 Noticias",
     "scenes": [
@@ -19,11 +19,11 @@
         "news_index": 0,
         "badge": "NOTICIA #1 • IA & FUTURO",
         "icon": "🤖",
-        "headline": "Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código",
-        "subtext": "Google ha presentado Gemini 4 Neon , su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon , el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores.",
-        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/google-gemini-4-neon.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+        "headline": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
+        "subtext": "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido .",
+        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
         "source": "Hipertextual IA",
-        "voice_script": "Noticia número 1: Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código. Google ha presentado Gemini 4 Neon , su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon , el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 1: Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido. Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido . Pasamos a la siguiente noticia.",
         "bg_gradient": "from-cyan-600 to-blue-900",
         "is_vip_hook": false
       },
@@ -32,11 +32,11 @@
         "news_index": 1,
         "badge": "NOTICIA #2 • INNOVACIÓN",
         "icon": "🚀",
-        "headline": "Qué es Artex, la IA principal sospechosa del ciberataque a la Comisión Europea que tiene en alerta al FBI",
-        "subtext": "Con el avance de la IA generativa , son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos.",
-        "image": "https://i.blogs.es/2c499e/jakub-zerdzicki-8ljjfxqfwkm-unsplash/1024_2000.jpeg",
+        "headline": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
+        "subtext": "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo.",
+        "image": "https://i.blogs.es/68806d/obsidian-agentes-ia-portada/1024_2000.jpeg",
         "source": "Xataka IA & Tech",
-        "voice_script": "Noticia número 2: Qué es Artex, la IA principal sospechosa del ciberataque a la Comisión Europea que tiene en alerta al FBI. Con el avance de la IA generativa , son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 2: Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida. Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-purple-600 to-indigo-900",
         "is_vip_hook": false
       },
@@ -45,11 +45,11 @@
         "news_index": 2,
         "badge": "NOTICIA #3 • TENDENCIA GLOBAL",
         "icon": "⚡",
-        "headline": "\"Aquí están los 4 trabajos que resistirán a la Inteligencia Artificial\". Las predicciones de Bill Gates y el plan de Microsoft.",
-        "subtext": "La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro : la programación, la biología, la energía y el deporte profesional.",
-        "image": "https://i.blogs.es/fc995f/bill-gates-en-un-encuentro-profesional/1024_2000.png",
+        "headline": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.",
+        "subtext": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares.",
+        "image": "https://i.blogs.es/42c5e4/asha-sharma/1024_2000.jpeg",
         "source": "Genbeta IA",
-        "voice_script": "Noticia número 3: \"Aquí están los 4 trabajos que resistirán a la Inteligencia Artificial\". Las predicciones de Bill Gates y el plan de Microsoft.. La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro : la programación, la biología, la energía y el deporte profesional. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 3: A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.. Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-pink-600 to-rose-900",
         "is_vip_hook": false
       },
@@ -58,11 +58,11 @@
         "news_index": 3,
         "badge": "NOTICIA #4 • IMPACTO TECH",
         "icon": "🧠",
-        "headline": "Lenovo se lleva el mejor portátil convertible del año con una apuesta que le ha salido muy bien: Nvidia Spark",
-        "subtext": "Apostar por un chip de primera generación es arriesgado para un convertible. Bueno, es arriesgado para cualquier dispositivo, sobre todo si tienes otras opciones mucho más establecidas en el mercado.",
-        "image": "https://i.blogs.es/128539/lenovo-premios-final/1024_2000.jpeg",
+        "headline": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros",
+        "subtext": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
+        "image": "https://i.blogs.es/185de0/google-pixel-10a/840_560.jpeg",
         "source": "Xataka",
-        "voice_script": "Noticia número 4: Lenovo se lleva el mejor portátil convertible del año con una apuesta que le ha salido muy bien: Nvidia Spark. Apostar por un chip de primera generación es arriesgado para un convertible. Bueno, es arriesgado para cualquier dispositivo, sobre todo si tienes otras opciones mucho más establecidas en el mercado. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 4: El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros. El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-emerald-600 to-teal-900",
         "is_vip_hook": false
       },
@@ -71,11 +71,11 @@
         "news_index": 4,
         "badge": "NOTICIA #5 • CIERRE SEMANAL",
         "icon": "🔥",
-        "headline": "“Si arranca y se mueve, no pasa nada”: la lógica que más llena los talleres, según un mecánico con 18 años de oficio",
-        "subtext": "Aunque el coche parezca que ha empezado a dar tirones o pierde potencia, puede seguir siendo capaz de arrancar y circular . Además, si esto ocurre de forma recurrente, es fácil que se vuelva habitual.",
-        "image": "https://i.blogs.es/d03e9a/mecanico-trabajando-en-el-motor/1024_2000.png",
+        "headline": "Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\"",
+        "subtext": "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo .",
+        "image": "https://i.blogs.es/8e8e5b/retrato-de-chef-en-interior-moderno/1024_2000.png",
         "source": "Genbeta",
-        "voice_script": "Noticia número 5: “Si arranca y se mueve, no pasa nada”: la lógica que más llena los talleres, según un mecánico con 18 años de oficio. Aunque el coche parezca que ha empezado a dar tirones o pierde potencia, puede seguir siendo capaz de arrancar y circular . Además, si esto ocurre de forma recurrente, es fácil que se vuelva habitual. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
+        "voice_script": "Noticia número 5: Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\". Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo . Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
         "bg_gradient": "from-amber-500 to-orange-900",
         "is_vip_hook": true
       }
@@ -84,141 +84,141 @@
   "weekly_news": [
     {
       "id": "news_1",
-      "title": "Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código",
-      "summary": "Google ha presentado Gemini 4 Neon , su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon , el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores.",
-      "voice_extra": "Google ha presentado Gemini 4 Neon , su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon , el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores.",
+      "title": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
+      "summary": "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido .",
+      "voice_extra": "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido .",
       "full_paragraphs": [
-        "Google ha presentado Gemini 4 Neon , su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon , el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores. Google señala que Gemini 4 Neon ofrece capacidades de nivel frontera en ingeniería de software , análisis empresarial e investigación científica, pero enfocándose en la velocidad y eficiencia .",
-        "Como ocurre en todos los lanzamientos, Google mostró un listado de cifras y benchmarks que ponen a prueba el poder de su nueva IA. En el índice de inteligencia de Artificial Analysis, Gemini 4 Neon alcanza los 61 puntos en su nivel de razonamiento más avanzado, lo que le permite colarse en el listado de los mejores modelos. La IA también ofrece buen rendimiento en pruebas enfocadas en agentes de IA y seguimiento de instrucciones.",
-        "Además de la rapidez, una de las características más top de Gemini 4 Neon es la capacidad de trabajar con grandes volúmenes de información. El modelo cuenta con una ventana de contexto de hasta un millón de tokens , lo que le permite analizar hojas de cálculo, documentos en PDF, gráficos, audio y vídeo de forma simultánea. Neon puede convertir estos datos en informes o entregables, lo cual podría ser útil para quien trabaja en una oficina y necesita preparar una presentación.",
-        "Según Google, Neon también fue optimizado para tareas analíticas y científicas de alta complejidad . En algunos benchmarks de análisis científico y razonamiento matemático, el nuevo modelo se acerca cada vez más a otras IA más potentes. La tecnológica añade que en algunas pruebas iguala o supera a Gemini 4 Carbon , aunque con una velocidad hasta tres veces más rápida y a menor coste.",
-        "El desarrollo de software es otro de los puntos fuertes de Gemini 4 Neon. Google optimizó el modelo para flujos de trabajo de larga duración y puede actuar como un agente que gestiona herramientas, repositorios y proyectos complejos . En el Artificial Analysis Coding Agent Index, una prueba que mide cómo se desempeñan los agentes en tareas de ingeniería, Neon lidera la lista superando a Claude 5.5 Opus y GPT-6.2 Sol.",
-        "El nuevo modelo de Google puede depurar código en múltiples archivos , refactorizar repositorios grandes y comprender arquitecturas complejas. En una publicación en su web , Google mostró algunos de los ejemplos que logró con Gemini 4 Neon, como programar desde cero un simulador de esquí en primera persona con física realista a 120 Hz."
+        "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido . Lo más curioso de todo es que la modificación no responde a la finalización de un período promocional, o algo por el estilo, sino a la corrección de un error que hacía que el uso de los modelos no se descontara correctamente.",
+        "Desde la compañía indicaron que cometieron un equívoco en la facturación de GPT-6.2 que provocaba que su uso no descontara tanto de la cuota como correspondía. Ese fallo ya se ha resuelto, lo que significa que, para desgracia de los usuarios, los límites de sus planes se alcanzarán en menos tiempo.",
+        "El cambio en tal sentido es bastante notorio. Comparados con la semana anterior, GPT-6.2 Sol ahora consume los límites hasta un 25 % más rápido . Y si usas Astra, la versión más potente de la IA disponible en ChatGPT y Codex, alcanzará los topes de uso hasta un 40 % más rápido que antes .",
+        "Según OpenAI, los límites actualizados todavía deberían permitirte hacer más de lo que podías lograr antes con GPT-6 Astra y 6.1 Sol. No obstante, la modificación no deja de ser una pésima noticia para quienes ya estaban acostumbrados a un cierto tipo de uso de los modelos más modernos de la compañía.",
+        "La buena noticia es que OpenAI no piensa cobrarte el excedente de GPT-6.2 Astra y Sol que hayas consumido . Una decisión lógica, considerando que el error fue de la propia compañía y que los usuarios no tenían nada que ver.",
+        "OpenAI se ha disculpado por el fallo original y por la actualización que modifica la velocidad de consumo de los planes en GPT-6.2. La firma que lidera Sam Altman va a ofrecer un restablecimiento acumulado de los límites a quienes pagan por ChatGPT Go, Plus, Pro y Business como un “pequeño gesto” para enmendar la equivocación."
       ],
-      "full_voice_script": "Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código. Noticia publicada por Hipertextual IA. Google ha presentado Gemini 4 Neon , su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon , el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores. Google señala que Gemini 4 Neon ofrece capacidades de nivel frontera en ingeniería de software , análisis empresarial e investigación científica, pero enfocándose en la velocidad y eficiencia . Como ocurre en todos los lanzamientos, Google mostró un listado de cifras y benchmarks que ponen a prueba el poder de su nueva IA. En el índice de inteligencia de Artificial Analysis, Gemini 4 Neon alcanza los 61 puntos en su nivel de razonamiento más avanzado, lo que le permite colarse en el listado de los mejores modelos. La IA también ofrece buen rendimiento en pruebas enfocadas en agentes de IA y seguimiento de instrucciones. Además de la rapidez, una de las características más top de Gemini 4 Neon es la capacidad de trabajar con grandes volúmenes de información. El modelo cuenta con una ventana de contexto de hasta un millón de tokens , lo que le permite analizar hojas de cálculo, documentos en PDF, gráficos, audio y vídeo de forma simultánea. Neon puede convertir estos datos en informes o entregables, lo cual podría ser útil para quien trabaja en una oficina y necesita preparar una presentación. Según Google, Neon también fue optimizado para tareas analíticas y científicas de alta complejidad . En algunos benchmarks de análisis científico y razonamiento matemático, el nuevo modelo se acerca cada vez más a otras IA más potentes. La tecnológica añade que en algunas pruebas iguala o supera a Gemini 4 Carbon , aunque con una velocidad hasta tres veces más rápida y a menor coste. El desarrollo de software es otro de los puntos fuertes de Gemini 4 Neon. Google optimizó el modelo para flujos de trabajo de larga duración y puede actuar como un agente que gestiona herramientas, repositorios y proyectos complejos . En el Artificial Analysis Coding Agent Index, una prueba que mide cómo se desempeñan los agentes en tareas de ingeniería, Neon lidera la lista superando a Claude 5.5 Opus y GPT-6.2 Sol. El nuevo modelo de Google puede depurar código en múltiples archivos , refactorizar repositorios grandes y comprender arquitecturas complejas. En una publicación en su web , Google mostró algunos de los ejemplos que logró con Gemini 4 Neon, como programar desde cero un simulador de esquí en primera persona con física realista a 120 Hz.",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/google-gemini-4-neon.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+      "full_voice_script": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido. Noticia publicada por Hipertextual IA. Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido . Lo más curioso de todo es que la modificación no responde a la finalización de un período promocional, o algo por el estilo, sino a la corrección de un error que hacía que el uso de los modelos no se descontara correctamente. Desde la compañía indicaron que cometieron un equívoco en la facturación de GPT-6.2 que provocaba que su uso no descontara tanto de la cuota como correspondía. Ese fallo ya se ha resuelto, lo que significa que, para desgracia de los usuarios, los límites de sus planes se alcanzarán en menos tiempo. El cambio en tal sentido es bastante notorio. Comparados con la semana anterior, GPT-6.2 Sol ahora consume los límites hasta un 25 % más rápido . Y si usas Astra, la versión más potente de la IA disponible en ChatGPT y Codex, alcanzará los topes de uso hasta un 40 % más rápido que antes . Según OpenAI, los límites actualizados todavía deberían permitirte hacer más de lo que podías lograr antes con GPT-6 Astra y 6.1 Sol. No obstante, la modificación no deja de ser una pésima noticia para quienes ya estaban acostumbrados a un cierto tipo de uso de los modelos más modernos de la compañía. La buena noticia es que OpenAI no piensa cobrarte el excedente de GPT-6.2 Astra y Sol que hayas consumido . Una decisión lógica, considerando que el error fue de la propia compañía y que los usuarios no tenían nada que ver. OpenAI se ha disculpado por el fallo original y por la actualización que modifica la velocidad de consumo de los planes en GPT-6.2. La firma que lidera Sam Altman va a ofrecer un restablecimiento acumulado de los límites a quienes pagan por ChatGPT Go, Plus, Pro y Business como un “pequeño gesto” para enmendar la equivocación.",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "source": "Hipertextual IA",
-      "link": "https://hipertextual.com/inteligencia-artificial/gemini-4-neon-ia-rapida-eficiente-google/",
-      "published": "2026-11-19T00:24:09+00:00"
+      "link": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
+      "published": "2026-11-29T10:00:00+00:00"
     },
     {
       "id": "news_2",
-      "title": "Qué es Artex, la IA principal sospechosa del ciberataque a la Comisión Europea que tiene en alerta al FBI",
-      "summary": "Con el avance de la IA generativa , son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos.",
-      "voice_extra": "Con el avance de la IA generativa , son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos.",
+      "title": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
+      "summary": "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo.",
+      "voice_extra": "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo.",
       "full_paragraphs": [
-        "Con el avance de la IA generativa , son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos. Sus virtudes también han destacado especialmente en el sector de la ciberseguridad, pues los modelos de IA más punteros también pueden ser tremendamente eficaces a la hora de detectar vulnerabilidades.",
-        "Esa es precisamente la necesidad que pretende satisfacer a nivel empresarial e institucional la herramienta de Artex, un programa gratuito y de código abierto que permite que un modelo de IA sondee sistemas informáticos en busca de puntos débiles por su cuenta. Fue diseñado para pruebas de seguridad, pero ya hay grandes empresas que están haciendo uso de esta herramienta. El problema es que su nombre está ahora vinculado a varios incidentes informáticos. Te contamos todos los detalles.",
-        "Qué es. Artex es una herramienta que sirve como marco de pruebas de penetración de código abierto, el tipo de software que los equipos de seguridad utilizan para simular un ataque y encontrar agujeros antes de que lo hagan los atacantes reales. Lo que lo distingue es que delega gran parte del trabajo en la IA. La herramienta puede conectarse a cualquier modelo de lenguaje, desde modelos comerciales que ofrecen plataformas como Claude o ChatGPT hasta modelos de código abierto o chinos como DeepSeek , GLM o Kimi .",
-        "La herramienta fue publicada en Github este mismo verano bajo el alias “Autumn-27”. Su autor es el ingeniero chino Li Puhua.",
-        "Cómo funciona. La peculiaridad de esta herramienta es que permite al usuario describir su objetivo y hacer consultas en lenguaje natural sin la necesidad de escribir código o hacer uso de comandos. Una vez descrita la tarea, los agentes de IA se ponen manos a la obra para buscar servicios expuestos, detectan fallos como contraseñas débiles o configuraciones incorrectas e intentan utilizarlos para adentrarse más en una red.",
-        "Por qué se ha vuelto popular . Las organizaciones encargan pruebas de penetración porque encontrar un fallo uno mismo es mucho más barato que descubrirlo después de una brecha. Y claro, contar con la promesa de que una herramienta pueda automatizar esa tarea (y gratis), es bastante atractivo. Pero precisamente esas mismas funciones también pueden ser aprovechadas por los atacantes, y ahí radica parte de las preocupaciones."
+        "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo. Por eso la conexión con los agentes es el paso siguiente para las aplicaciones de este tipo: puede simplificar la gestión de lo que se llama un segundo cerebro . Obsidian acaba de darlo.",
+        "Puerta abierta a los agentes . Notion y Obsidian, dos de los representantes más populares de las apps de notas vitaminadas, ya hace tiempo que se conectan con la IA. Notion lo hace por partida doble: Notion 3.0 estrenó sus propios agentes y la compañía mantiene un servidor MCP oficial para que Claude, ChatGPT o Cursor lean y escriban en las páginas. Obsidian seguía sin IA integrada y dependía de plugins de la comunidad: lo que le faltaba eran conectores oficiales creados a tal fin. Con ellos, ahora es mucho más ágil gestionar todo lo guardado en las bóvedas.",
+        "Obsidian ha anunciado el lanzamiento de conectores para los principales agentes del mercado, tanto comerciales y en la nube como autoalojados. Basta con añadirlos a la herramienta habitual desde su directorio de plugins o desde el GitHub de dichos conectores. Pese al nombre, no son un servidor MCP como el de Notion: son siete skills de código abierto , gratuitas y con licencia MIT, que enseñan a la IA los formatos de Obsidian y a manejar la app desde su línea de comandos. No hace falta iniciar sesión: basta con que el agente pueda leer y escribir en la carpeta de la bóveda. Como es obvio, hay que ir con cuidado con lo que le pidamos.",
+        "Por qué es importante . Si me pusiera a mí mismo como ejemplo, diría que soy un desastre en lo que respecta al almacenamiento de información. Tengo mi Notion plagado de notas con datos que debo recordar, documentos, macros, prompts... Y seguro que haría lo mismo en Obsidian (tengo planteado pasarme). Que estas plataformas faciliten el acceso a los agentes permite que quienes los usamos integremos ese segundo cerebro en el flujo diario de tareas.",
+        "Un agente conectado a Obsidian puede utilizar todo el conocimiento almacenado para agilizar las tareas y sacarle más provecho a la información en favor del usuario. Además, el agente tiene un mejor acceso a la gestión del contenido y a cómo lo organiza el usuario. Incluso puede optimizar dicho contenido para que sea más sencillo de leer. Cuantas más opciones existan, mejor.",
+        "Lo que conviene vigilar . Según Obsidian , los conectores no envían nada por sí mismos. Pero en cuanto un agente lee una nota, su contenido lo procesa el modelo en uso. Si la bóveda guarda diarios, datos de salud o documentos de trabajo, toca revisar la política de privacidad del agente antes de darle acceso, sobre todo si es uno de los que funcionan en la nube . Además, un agente con permiso para ejecutar comandos en el ordenador es una vía más para los ataques de inyección de prompts . Lo sensato es extremar las precauciones."
       ],
-      "full_voice_script": "Qué es Artex, la IA principal sospechosa del ciberataque a la Comisión Europea que tiene en alerta al FBI. Noticia publicada por Xataka IA & Tech. Con el avance de la IA generativa , son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos. Sus virtudes también han destacado especialmente en el sector de la ciberseguridad, pues los modelos de IA más punteros también pueden ser tremendamente eficaces a la hora de detectar vulnerabilidades. Esa es precisamente la necesidad que pretende satisfacer a nivel empresarial e institucional la herramienta de Artex, un programa gratuito y de código abierto que permite que un modelo de IA sondee sistemas informáticos en busca de puntos débiles por su cuenta. Fue diseñado para pruebas de seguridad, pero ya hay grandes empresas que están haciendo uso de esta herramienta. El problema es que su nombre está ahora vinculado a varios incidentes informáticos. Te contamos todos los detalles. Qué es. Artex es una herramienta que sirve como marco de pruebas de penetración de código abierto, el tipo de software que los equipos de seguridad utilizan para simular un ataque y encontrar agujeros antes de que lo hagan los atacantes reales. Lo que lo distingue es que delega gran parte del trabajo en la IA. La herramienta puede conectarse a cualquier modelo de lenguaje, desde modelos comerciales que ofrecen plataformas como Claude o ChatGPT hasta modelos de código abierto o chinos como DeepSeek , GLM o Kimi . La herramienta fue publicada en Github este mismo verano bajo el alias “Autumn-27”. Su autor es el ingeniero chino Li Puhua. Cómo funciona. La peculiaridad de esta herramienta es que permite al usuario describir su objetivo y hacer consultas en lenguaje natural sin la necesidad de escribir código o hacer uso de comandos. Una vez descrita la tarea, los agentes de IA se ponen manos a la obra para buscar servicios expuestos, detectan fallos como contraseñas débiles o configuraciones incorrectas e intentan utilizarlos para adentrarse más en una red. Por qué se ha vuelto popular . Las organizaciones encargan pruebas de penetración porque encontrar un fallo uno mismo es mucho más barato que descubrirlo después de una brecha. Y claro, contar con la promesa de que una herramienta pueda automatizar esa tarea (y gratis), es bastante atractivo. Pero precisamente esas mismas funciones también pueden ser aprovechadas por los atacantes, y ahí radica parte de las preocupaciones.",
-      "image": "https://i.blogs.es/2c499e/jakub-zerdzicki-8ljjfxqfwkm-unsplash/1024_2000.jpeg",
+      "full_voice_script": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida. Noticia publicada por Xataka IA & Tech. Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo. Por eso la conexión con los agentes es el paso siguiente para las aplicaciones de este tipo: puede simplificar la gestión de lo que se llama un segundo cerebro . Obsidian acaba de darlo. Puerta abierta a los agentes . Notion y Obsidian, dos de los representantes más populares de las apps de notas vitaminadas, ya hace tiempo que se conectan con la IA. Notion lo hace por partida doble: Notion 3.0 estrenó sus propios agentes y la compañía mantiene un servidor MCP oficial para que Claude, ChatGPT o Cursor lean y escriban en las páginas. Obsidian seguía sin IA integrada y dependía de plugins de la comunidad: lo que le faltaba eran conectores oficiales creados a tal fin. Con ellos, ahora es mucho más ágil gestionar todo lo guardado en las bóvedas. Obsidian ha anunciado el lanzamiento de conectores para los principales agentes del mercado, tanto comerciales y en la nube como autoalojados. Basta con añadirlos a la herramienta habitual desde su directorio de plugins o desde el GitHub de dichos conectores. Pese al nombre, no son un servidor MCP como el de Notion: son siete skills de código abierto , gratuitas y con licencia MIT, que enseñan a la IA los formatos de Obsidian y a manejar la app desde su línea de comandos. No hace falta iniciar sesión: basta con que el agente pueda leer y escribir en la carpeta de la bóveda. Como es obvio, hay que ir con cuidado con lo que le pidamos. Por qué es importante . Si me pusiera a mí mismo como ejemplo, diría que soy un desastre en lo que respecta al almacenamiento de información. Tengo mi Notion plagado de notas con datos que debo recordar, documentos, macros, prompts... Y seguro que haría lo mismo en Obsidian (tengo planteado pasarme). Que estas plataformas faciliten el acceso a los agentes permite que quienes los usamos integremos ese segundo cerebro en el flujo diario de tareas. Un agente conectado a Obsidian puede utilizar todo el conocimiento almacenado para agilizar las tareas y sacarle más provecho a la información en favor del usuario. Además, el agente tiene un mejor acceso a la gestión del contenido y a cómo lo organiza el usuario. Incluso puede optimizar dicho contenido para que sea más sencillo de leer. Cuantas más opciones existan, mejor. Lo que conviene vigilar . Según Obsidian , los conectores no envían nada por sí mismos. Pero en cuanto un agente lee una nota, su contenido lo procesa el modelo en uso. Si la bóveda guarda diarios, datos de salud o documentos de trabajo, toca revisar la política de privacidad del agente antes de darle acceso, sobre todo si es uno de los que funcionan en la nube . Además, un agente con permiso para ejecutar comandos en el ordenador es una vía más para los ataques de inyección de prompts . Lo sensato es extremar las precauciones.",
+      "image": "https://i.blogs.es/68806d/obsidian-agentes-ia-portada/1024_2000.jpeg",
       "source": "Xataka IA & Tech",
-      "link": "https://www.xataka.com/seguridad/que-artex-herramienta-ia-que-busca-fallos-seguridad-sola-que-preocupa-a-empresas-gobiernos",
-      "published": "2026-11-23T13:27:00+00:00"
+      "link": "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
+      "published": "2026-11-30T14:30:22+00:00"
     },
     {
       "id": "news_3",
-      "title": "\"Aquí están los 4 trabajos que resistirán a la Inteligencia Artificial\". Las predicciones de Bill Gates y el plan de Microsoft.",
-      "summary": "La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro : la programación, la biología, la energía y el deporte profesional.",
-      "voice_extra": "La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro : la programación, la biología, la energía y el deporte profesional.",
+      "title": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.",
+      "summary": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares.",
+      "voice_extra": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares.",
       "full_paragraphs": [
-        "La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro : la programación, la biología, la energía y el deporte profesional. Y es que, aunque la automatización asuma cada vez más tareas, eso no implica que los trabajadores vayan a desaparecer de todos los ámbitos.",
-        "El deporte, para las personas . Gates puso ese ejemplo en The Tonight Show en 2025. Cuando el presentador le preguntó si seguiremos necesitando a los humanos, contestó que no para la mayoría de las cosas, pero añadió que eso lo decidiremos nosotros: “Como el béisbol. No vamos a querer ver a ordenadores jugando al béisbol”. Vamos, que hay actividades cuya gracia está en que las hacen personas.",
-        "La IA como acelerador . En las otras tres áreas, la tecnología haría de acelerador más que de sustituto. Gates ha hecho múltiples declaraciones declarando que la IA ya puede generar código, pero los programadores siguen siendo necesarios para detectar y corregir errores y para hacer avanzar la propia IA. De hecho, en una entrevista con Axios Gates defendió que conviene seguir aprendiendo a programar aunque los ordenadores lo hagan muy bien, para entender lo que hay debajo.",
-        "Biología y energía . La misma recopilación le atribuye la idea de que la IA diagnostica bien enfermedades y analiza el ADN, aunque le falta la creatividad que piden la investigación biológica y los descubrimientos científicos, mientras que la energía sería un campo demasiado complejo para automatizarlo del todo.",
-        "Lo que sí se automatizará . En la misma charla con Fallon en Tonight Show, Gates avanzó que “en lo que respecta a fabricar cosas, moverlas y cultivar alimentos, con el tiempo serán problemas básicamente resueltos”, lo que afecta a la industria, la logística y la agricultura. Eso sí, también dejó claro que “habrá algunas cosas que nos reservaremos”, así que tocará decidir como sociedad qué tareas queremos seguir dejando en manos de personas.",
-        "Las salidas voluntarias de Microsoft . El debate coincide con los ajustes de plantilla de las grandes tecnológicas. Microsoft anunció el 26 de octubre de 2026 un programa de salidas voluntarias por tiempo limitado, con apoyo económico y recursos para planificar la carrera profesional, dirigido a empleados elegibles de los equipos que participan en Estados Unidos, Canadá, Reino Unido e India, pudiendo acogerse a él unos 60.000 empleados, más de una cuarta parte de la plantilla."
+        "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares. Asha Sharma ha recuperado esa diferencia con motivo del 25 aniversario de Xbox, aunque no precisamente para celebrar lo mucho que ha crecido la industria: la CEO considera que desarrollar grandes juegos se ha vuelto demasiado caro y arriesgado .",
+        "En una carta publicada en Xbox Wire , Sharma reconoce que muchas ideas nunca llegan a convertirse en videojuegos y que otros proyectos terminan lejos de lo que sus creadores habían imaginado. Durante décadas, explica, la ambición de un estudio dependía del dinero, las personas y los recursos que podía reunir. Ahora cree que esa relación está empezando a romperse, hasta el punto de que “una sola persona pronto podrá disponer de capacidades que antes requerían naciones enteras”.",
+        "La directiva va incluso más allá y asegura que un grupo reducido de desarrolladores podrá crear mundos que actualmente necesitan cientos de trabajadores y cientos de millones de dólares. Para explicar hasta dónde puede llegar ese cambio utiliza Microsoft Flight Simulator, cuya primera entrega apareció en 1982. Sharma imagina que los grandes estudios podrán desarrollar proyectos tan alejados de los juegos actuales como lo está Flight Simulator 2024 de aquella primera versión.",
+        "Aunque sus palabras apuntan hacia las posibilidades de la inteligencia artificial generativa, Sharma no menciona expresamente la IA en su carta . No es la primera vez que habla de cambios importantes en la creación de videojuegos sin utilizar ese término: en octubre ya había presentado Xbox Labs, un experimento relacionado con nuevas formas de desarrollar y modificar juegos.",
+        "La carta también recupera otra cifra del aniversario. Microsoft todavía cuenta con 111 trabajadores de Xbox y sus estudios que llevan al menos 25 años en la compañía. Son empleados que han vivido desde el lanzamiento de la primera consola, en noviembre de 2001, hasta una etapa en la que su máxima responsable plantea que los próximos grandes videojuegos podrían salir de equipos mucho más pequeños.",
+        "En Xataka | Xbox celebra su 25 cumpleaños con una Xbox Series X muy especial. Prepara 900 euros"
       ],
-      "full_voice_script": "\"Aquí están los 4 trabajos que resistirán a la Inteligencia Artificial\". Las predicciones de Bill Gates y el plan de Microsoft.. Noticia publicada por Genbeta IA. La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro : la programación, la biología, la energía y el deporte profesional. Y es que, aunque la automatización asuma cada vez más tareas, eso no implica que los trabajadores vayan a desaparecer de todos los ámbitos. El deporte, para las personas . Gates puso ese ejemplo en The Tonight Show en 2025. Cuando el presentador le preguntó si seguiremos necesitando a los humanos, contestó que no para la mayoría de las cosas, pero añadió que eso lo decidiremos nosotros: “Como el béisbol. No vamos a querer ver a ordenadores jugando al béisbol”. Vamos, que hay actividades cuya gracia está en que las hacen personas. La IA como acelerador . En las otras tres áreas, la tecnología haría de acelerador más que de sustituto. Gates ha hecho múltiples declaraciones declarando que la IA ya puede generar código, pero los programadores siguen siendo necesarios para detectar y corregir errores y para hacer avanzar la propia IA. De hecho, en una entrevista con Axios Gates defendió que conviene seguir aprendiendo a programar aunque los ordenadores lo hagan muy bien, para entender lo que hay debajo. Biología y energía . La misma recopilación le atribuye la idea de que la IA diagnostica bien enfermedades y analiza el ADN, aunque le falta la creatividad que piden la investigación biológica y los descubrimientos científicos, mientras que la energía sería un campo demasiado complejo para automatizarlo del todo. Lo que sí se automatizará . En la misma charla con Fallon en Tonight Show, Gates avanzó que “en lo que respecta a fabricar cosas, moverlas y cultivar alimentos, con el tiempo serán problemas básicamente resueltos”, lo que afecta a la industria, la logística y la agricultura. Eso sí, también dejó claro que “habrá algunas cosas que nos reservaremos”, así que tocará decidir como sociedad qué tareas queremos seguir dejando en manos de personas. Las salidas voluntarias de Microsoft . El debate coincide con los ajustes de plantilla de las grandes tecnológicas. Microsoft anunció el 26 de octubre de 2026 un programa de salidas voluntarias por tiempo limitado, con apoyo económico y recursos para planificar la carrera profesional, dirigido a empleados elegibles de los equipos que participan en Estados Unidos, Canadá, Reino Unido e India, pudiendo acogerse a él unos 60.000 empleados, más de una cuarta parte de la plantilla.",
-      "image": "https://i.blogs.es/fc995f/bill-gates-en-un-encuentro-profesional/1024_2000.png",
+      "full_voice_script": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.. Noticia publicada por Genbeta IA. Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares. Asha Sharma ha recuperado esa diferencia con motivo del 25 aniversario de Xbox, aunque no precisamente para celebrar lo mucho que ha crecido la industria: la CEO considera que desarrollar grandes juegos se ha vuelto demasiado caro y arriesgado . En una carta publicada en Xbox Wire , Sharma reconoce que muchas ideas nunca llegan a convertirse en videojuegos y que otros proyectos terminan lejos de lo que sus creadores habían imaginado. Durante décadas, explica, la ambición de un estudio dependía del dinero, las personas y los recursos que podía reunir. Ahora cree que esa relación está empezando a romperse, hasta el punto de que “una sola persona pronto podrá disponer de capacidades que antes requerían naciones enteras”. La directiva va incluso más allá y asegura que un grupo reducido de desarrolladores podrá crear mundos que actualmente necesitan cientos de trabajadores y cientos de millones de dólares. Para explicar hasta dónde puede llegar ese cambio utiliza Microsoft Flight Simulator, cuya primera entrega apareció en 1982. Sharma imagina que los grandes estudios podrán desarrollar proyectos tan alejados de los juegos actuales como lo está Flight Simulator 2024 de aquella primera versión. Aunque sus palabras apuntan hacia las posibilidades de la inteligencia artificial generativa, Sharma no menciona expresamente la IA en su carta . No es la primera vez que habla de cambios importantes en la creación de videojuegos sin utilizar ese término: en octubre ya había presentado Xbox Labs, un experimento relacionado con nuevas formas de desarrollar y modificar juegos. La carta también recupera otra cifra del aniversario. Microsoft todavía cuenta con 111 trabajadores de Xbox y sus estudios que llevan al menos 25 años en la compañía. Son empleados que han vivido desde el lanzamiento de la primera consola, en noviembre de 2001, hasta una etapa en la que su máxima responsable plantea que los próximos grandes videojuegos podrían salir de equipos mucho más pequeños. En Xataka | Xbox celebra su 25 cumpleaños con una Xbox Series X muy especial. Prepara 900 euros",
+      "image": "https://i.blogs.es/42c5e4/asha-sharma/1024_2000.jpeg",
       "source": "Genbeta IA",
-      "link": "https://www.genbeta.com/inteligencia-artificial/aqui-estan-4-trabajos-que-resistiran-a-inteligencia-artificial-predicciones-bill-gates-plan-microsoft",
-      "published": "2026-11-18T15:01:15+00:00"
+      "link": "https://www.genbeta.com/actualidad/a-medida-que-xbox-cumple-25-anos-ceo-asha-sharma-dice-pronto-sola-persona-podra-ejercer-capacidades-que-antes-requerian-naciones-enteras",
+      "published": "2026-11-24T17:01:03+00:00"
     },
     {
       "id": "news_4",
-      "title": "Lenovo se lleva el mejor portátil convertible del año con una apuesta que le ha salido muy bien: Nvidia Spark",
-      "summary": "Apostar por un chip de primera generación es arriesgado para un convertible. Bueno, es arriesgado para cualquier dispositivo, sobre todo si tienes otras opciones mucho más establecidas en el mercado.",
-      "voice_extra": "Apostar por un chip de primera generación es arriesgado para un convertible. Bueno, es arriesgado para cualquier dispositivo, sobre todo si tienes otras opciones mucho más establecidas en el mercado.",
+      "title": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros",
+      "summary": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
+      "voice_extra": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
       "full_paragraphs": [
-        "Apostar por un chip de primera generación es arriesgado para un convertible. Bueno, es arriesgado para cualquier dispositivo, sobre todo si tienes otras opciones mucho más establecidas en el mercado. Pero también es cierto que el NVIDIA Spark ha suscitado la expectación de toda la industria al ser una plataforma todoterreno que apuesta por impulsar el rendimiento del equipo sea cual sea la tarea (productividad, IA, gaming, etc).",
-        "Los convertibles son una categoría que durante mucho tiempo han tenido que equilibrar movilidad frente a potencia. Intel y AMD ya cuentan con plataformas bastante sólidas en este segmento, pero eso no ha impedido a Lenovo a explorar otras alternativas entre toda su oferta de productos. Por ello, igual su Yoga 9n 2-en-1 de 11ª generación es el más interesante . Y es que está construido en torno a la plataforma RTX Spark de NVIDIA, que reúne una CPU con arquitectura Arm, una GPU Blackwell y memoria unificada en un solo chip.",
-        "Este equipo ha sido nuestro ganador en los Premios Xataka Verisure 2026 dentro de la categoría de “Mejor portátil convertible”, superando al ASUS ProArt GoPro Edition PX13 y a la Microsoft Surface Pro de 13 pulgadas de 12ª generación con chip Snapdragon. Y te contamos por qué.",
-        "El Yoga es un portátil creativo grande y flexible. Tiene una pantalla táctil OLED de 16 pulgadas, resolución 2.880 x 1.800 y una bisagra de 360 grados, y admite entrada con lápiz tanto en la pantalla como en el panel táctil. Spark es la carta más fuerte que tiene en la mano. El chip viene con hasta 20 núcleos de CPU, hasta 6.144 núcleos de GPU y hasta 64 GB de memoria unificada . El portento es tal que este modelo de Lenovo en cuestión se convierte por méritos propios en el escaparate perfecto para la plataforma de NVIDIA.",
-        "Spark tiene la capacidad de ofrecer a los equipos gran rendimiento para ejecutar modelos de IA en local , pero también el potencial de ser una gran plataforma para ejecutar videojuegos en formatos más reducidos, con una mejor gestión térmica. Este chip, junto a todas las virtudes del Yoga 9n 2-en-1 que Lenovo trae casa, hacen que se convierta (jeje) en una de las propuestas más completas del segmento y, para nuestro jurado, el mejor convertible de este año.",
-        "Englobar potencia y flexibilidad no suele ser barato, y este equipo es el perfecto ejemplo de ello. Los precios superan los 3.000 euros , por lo que todavía se encuentra en un segmento nicho."
+        "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
+        "El Google Pixel 10a es un móvil de gama media que destaca principalmente por su apartado fotográfico, sobre todo en lo relacionado con su software. Pero también lo hace por ser un smartphone compacto al contar con una pantalla de 6,3 pulgadas .",
+        "Su panel pOLED ofrece una resolución Full HD+ , además de un brillo máximo de 2.000 nits y una tasa de refresco de hasta 120 Hz. Quizás no sea el móvil más potente de Google al contar con el procesador Google Tensor G4, pero sí que ofrece un buen rendimiento en el día a día y estará actualizado durante siete años a contar desde la fecha de su lanzamiento (2026).",
+        "Incorpora una batería de 5.100 mAh que soporta tanto carga rápida de 30W como carga inalámbrica de 10W. Ofrece resistencia al agua y al polvo gracias a su certificación IP68 , cuenta con lector de huellas bajo la pantalla y además monta un sensor principal de 48 MP con zoom x8.",
+        "💡 CÓMPRALO SI... Buscas un móvil pequeño con buena pantalla, que vaya a estar actualizado durante muchos años y que cuente con un solvente apartado fotográfico para el precio que tiene ahora mismo.",
+        "⛔ NO LO COMPRES SI... Quieres guardar muchas fotos, pero sobre todo muchos vídeos, en local, ya que los 128 GB se te pueden quedar muy justitos en poco tiempo."
       ],
-      "full_voice_script": "Lenovo se lleva el mejor portátil convertible del año con una apuesta que le ha salido muy bien: Nvidia Spark. Noticia publicada por Xataka. Apostar por un chip de primera generación es arriesgado para un convertible. Bueno, es arriesgado para cualquier dispositivo, sobre todo si tienes otras opciones mucho más establecidas en el mercado. Pero también es cierto que el NVIDIA Spark ha suscitado la expectación de toda la industria al ser una plataforma todoterreno que apuesta por impulsar el rendimiento del equipo sea cual sea la tarea (productividad, IA, gaming, etc). Los convertibles son una categoría que durante mucho tiempo han tenido que equilibrar movilidad frente a potencia. Intel y AMD ya cuentan con plataformas bastante sólidas en este segmento, pero eso no ha impedido a Lenovo a explorar otras alternativas entre toda su oferta de productos. Por ello, igual su Yoga 9n 2-en-1 de 11ª generación es el más interesante . Y es que está construido en torno a la plataforma RTX Spark de NVIDIA, que reúne una CPU con arquitectura Arm, una GPU Blackwell y memoria unificada en un solo chip. Este equipo ha sido nuestro ganador en los Premios Xataka Verisure 2026 dentro de la categoría de “Mejor portátil convertible”, superando al ASUS ProArt GoPro Edition PX13 y a la Microsoft Surface Pro de 13 pulgadas de 12ª generación con chip Snapdragon. Y te contamos por qué. El Yoga es un portátil creativo grande y flexible. Tiene una pantalla táctil OLED de 16 pulgadas, resolución 2.880 x 1.800 y una bisagra de 360 grados, y admite entrada con lápiz tanto en la pantalla como en el panel táctil. Spark es la carta más fuerte que tiene en la mano. El chip viene con hasta 20 núcleos de CPU, hasta 6.144 núcleos de GPU y hasta 64 GB de memoria unificada . El portento es tal que este modelo de Lenovo en cuestión se convierte por méritos propios en el escaparate perfecto para la plataforma de NVIDIA. Spark tiene la capacidad de ofrecer a los equipos gran rendimiento para ejecutar modelos de IA en local , pero también el potencial de ser una gran plataforma para ejecutar videojuegos en formatos más reducidos, con una mejor gestión térmica. Este chip, junto a todas las virtudes del Yoga 9n 2-en-1 que Lenovo trae casa, hacen que se convierta (jeje) en una de las propuestas más completas del segmento y, para nuestro jurado, el mejor convertible de este año. Englobar potencia y flexibilidad no suele ser barato, y este equipo es el perfecto ejemplo de ello. Los precios superan los 3.000 euros , por lo que todavía se encuentra en un segmento nicho.",
-      "image": "https://i.blogs.es/128539/lenovo-premios-final/1024_2000.jpeg",
+      "full_voice_script": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros. Noticia publicada por Xataka. El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico. El Google Pixel 10a es un móvil de gama media que destaca principalmente por su apartado fotográfico, sobre todo en lo relacionado con su software. Pero también lo hace por ser un smartphone compacto al contar con una pantalla de 6,3 pulgadas . Su panel pOLED ofrece una resolución Full HD+ , además de un brillo máximo de 2.000 nits y una tasa de refresco de hasta 120 Hz. Quizás no sea el móvil más potente de Google al contar con el procesador Google Tensor G4, pero sí que ofrece un buen rendimiento en el día a día y estará actualizado durante siete años a contar desde la fecha de su lanzamiento (2026). Incorpora una batería de 5.100 mAh que soporta tanto carga rápida de 30W como carga inalámbrica de 10W. Ofrece resistencia al agua y al polvo gracias a su certificación IP68 , cuenta con lector de huellas bajo la pantalla y además monta un sensor principal de 48 MP con zoom x8. 💡 CÓMPRALO SI... Buscas un móvil pequeño con buena pantalla, que vaya a estar actualizado durante muchos años y que cuente con un solvente apartado fotográfico para el precio que tiene ahora mismo. ⛔ NO LO COMPRES SI... Quieres guardar muchas fotos, pero sobre todo muchos vídeos, en local, ya que los 128 GB se te pueden quedar muy justitos en poco tiempo.",
+      "image": "https://i.blogs.es/185de0/google-pixel-10a/840_560.jpeg",
       "source": "Xataka",
-      "link": "https://www.xataka.com/ordenadores/lenovo-se-lleva-mejor-portatil-convertible-ano-apuesta-que-le-ha-salido-muy-bien-nvidia-spark",
-      "published": "2026-11-23T15:00:50+01:00"
+      "link": "https://www.xataka.com/seleccion/cyber-monday-buena-ocasion-para-comprar-este-google-pixel-400-euros",
+      "published": "2026-11-30T15:46:21+01:00"
     },
     {
       "id": "news_5",
-      "title": "“Si arranca y se mueve, no pasa nada”: la lógica que más llena los talleres, según un mecánico con 18 años de oficio",
-      "summary": "Aunque el coche parezca que ha empezado a dar tirones o pierde potencia, puede seguir siendo capaz de arrancar y circular . Además, si esto ocurre de forma recurrente, es fácil que se vuelva habitual.",
-      "voice_extra": "Aunque el coche parezca que ha empezado a dar tirones o pierde potencia, puede seguir siendo capaz de arrancar y circular . Además, si esto ocurre de forma recurrente, es fácil que se vuelva habitual.",
+      "title": "Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\"",
+      "summary": "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo .",
+      "voice_extra": "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo .",
       "full_paragraphs": [
-        "Aunque el coche parezca que ha empezado a dar tirones o pierde potencia, puede seguir siendo capaz de arrancar y circular . Además, si esto ocurre de forma recurrente, es fácil que se vuelva habitual. Por eso se puede asumir que es por los kilómetros. Posponer los mantenimientos tiene sus consecuencias, advierte Juande Rodríguez (mecánico con 18 años de experiencia) .",
-        "“El error más caro es acostumbrarse a que el coche ya no va como antes” . Empezó en los talleres con 16 años. A los 20 abrió su propio negocio. En su currículum destacan ocho años de mecánica de competición. Deja claro que, a unque el coche siga siendo operativo, es importante actuar ante los primeros síntomas .",
-        "Por ejemplo, el color del humo que sale por el escape puede ser indicativo. Si tenemos pérdida de potencia y sale humo blanco o azulado, es posible que sea el turbo. También puede ir asociado a consumo de aceite. Es fundamental saber cuál es el origen.",
-        "El humo negro puede hacer referencia a problemas en la admisión . Por ejemplo, si el filtro de aire está tapado, no llega suficiente aire al motor. También puede haber pérdida de potencia sin humo. En este caso, la causa puede ser un sensor de admisión sucio o carbonilla .",
-        "Si al acelerar el motor gira más rápido, pero no aumenta la velocidad en la misma proporción, es posible que esté patinando el embrague . Es importante que, antes de que deje de transmitir fuerza a las ruedas, se revise. También es relevante revisarlo si el pedal está duro o cuesta enganchar marchas (por razones diferentes).",
-        "Otro elemento a revisar es el Start-Stop . Si no apaga el motor en las paradas, es posible que tenga que ver con el estado de la batería. También puede ser desactivado por la electrónica (cuando no se cumplan las condiciones necesarias para su funcionamiento). Sin embargo, esto no quiere decir que haya una avería."
+        "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid.",
+        "El vinagre como ejemplo . Adrià centró la crítica en los hoteles de categoría superior y la resumió con un ejemplo que se entiende a la primera: “No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles. Que haya vinagre de Módena... ¿Tú te imaginas que en un hotel italiano hubiera vinagre de Jerez? Vamos, ni en películas”.",
+        "Y es que el cocinero plantea el asunto dándole la vuelta: del mismo modo que en un hotel italiano no tendría cabida un vinagre de Jerez, tampoco entiende que en uno español el elegido sea el de Módena en lugar de un producto de la despensa local.",
+        "También con tres estrellas . Eso sí, su reflexión no se limita a los hoteles de lujo. Adrià también asegura que le interesa más “que en los hoteles de tres estrellas se desayune muy bien, se come bien, dentro del precio”, porque, en sus palabras, eso “es lo que hace un país”. Por lo tanto, lo que reclama es una calidad acorde con lo que se paga, sea cual sea la categoría del establecimiento.",
+        "Un premio a la trayectoria . Adrià acudió al foro para recoger el Turium Connecting Excellence Award 2026 , un galardón que en ediciones anteriores recibieron Antonio Banderas y Sara Baras “por su contribución a la proyección internacional del talento, la cultura y la excelencia españolas”, tal y como explica la propia organización. En el caso del cocinero, el mismo Turium destaca una carrera que “ha convertido la creatividad, el conocimiento y la excelencia en motores de transformación”.",
+        "Ese recorrido está ligado a elBulli, el restaurante de Cala Montjoi que Adrià dirigió junto a Juli Soler, y que cerró sus puertas el 30 de julio de 2011 para convertirse en elBullifoundation . Desde entonces, el chef ha vivido una etapa centrada en “la investigación, la divulgación y la gestión del conocimiento”."
       ],
-      "full_voice_script": "“Si arranca y se mueve, no pasa nada”: la lógica que más llena los talleres, según un mecánico con 18 años de oficio. Noticia publicada por Genbeta. Aunque el coche parezca que ha empezado a dar tirones o pierde potencia, puede seguir siendo capaz de arrancar y circular . Además, si esto ocurre de forma recurrente, es fácil que se vuelva habitual. Por eso se puede asumir que es por los kilómetros. Posponer los mantenimientos tiene sus consecuencias, advierte Juande Rodríguez (mecánico con 18 años de experiencia) . “El error más caro es acostumbrarse a que el coche ya no va como antes” . Empezó en los talleres con 16 años. A los 20 abrió su propio negocio. En su currículum destacan ocho años de mecánica de competición. Deja claro que, a unque el coche siga siendo operativo, es importante actuar ante los primeros síntomas . Por ejemplo, el color del humo que sale por el escape puede ser indicativo. Si tenemos pérdida de potencia y sale humo blanco o azulado, es posible que sea el turbo. También puede ir asociado a consumo de aceite. Es fundamental saber cuál es el origen. El humo negro puede hacer referencia a problemas en la admisión . Por ejemplo, si el filtro de aire está tapado, no llega suficiente aire al motor. También puede haber pérdida de potencia sin humo. En este caso, la causa puede ser un sensor de admisión sucio o carbonilla . Si al acelerar el motor gira más rápido, pero no aumenta la velocidad en la misma proporción, es posible que esté patinando el embrague . Es importante que, antes de que deje de transmitir fuerza a las ruedas, se revise. También es relevante revisarlo si el pedal está duro o cuesta enganchar marchas (por razones diferentes). Otro elemento a revisar es el Start-Stop . Si no apaga el motor en las paradas, es posible que tenga que ver con el estado de la batería. También puede ser desactivado por la electrónica (cuando no se cumplan las condiciones necesarias para su funcionamiento). Sin embargo, esto no quiere decir que haya una avería.",
-      "image": "https://i.blogs.es/d03e9a/mecanico-trabajando-en-el-motor/1024_2000.png",
+      "full_voice_script": "Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\". Noticia publicada por Genbeta. Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo . Adrià centró la crítica en los hoteles de categoría superior y la resumió con un ejemplo que se entiende a la primera: “No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles. Que haya vinagre de Módena... ¿Tú te imaginas que en un hotel italiano hubiera vinagre de Jerez? Vamos, ni en películas”. Y es que el cocinero plantea el asunto dándole la vuelta: del mismo modo que en un hotel italiano no tendría cabida un vinagre de Jerez, tampoco entiende que en uno español el elegido sea el de Módena en lugar de un producto de la despensa local. También con tres estrellas . Eso sí, su reflexión no se limita a los hoteles de lujo. Adrià también asegura que le interesa más “que en los hoteles de tres estrellas se desayune muy bien, se come bien, dentro del precio”, porque, en sus palabras, eso “es lo que hace un país”. Por lo tanto, lo que reclama es una calidad acorde con lo que se paga, sea cual sea la categoría del establecimiento. Un premio a la trayectoria . Adrià acudió al foro para recoger el Turium Connecting Excellence Award 2026 , un galardón que en ediciones anteriores recibieron Antonio Banderas y Sara Baras “por su contribución a la proyección internacional del talento, la cultura y la excelencia españolas”, tal y como explica la propia organización. En el caso del cocinero, el mismo Turium destaca una carrera que “ha convertido la creatividad, el conocimiento y la excelencia en motores de transformación”. Ese recorrido está ligado a elBulli, el restaurante de Cala Montjoi que Adrià dirigió junto a Juli Soler, y que cerró sus puertas el 30 de julio de 2011 para convertirse en elBullifoundation . Desde entonces, el chef ha vivido una etapa centrada en “la investigación, la divulgación y la gestión del conocimiento”.",
+      "image": "https://i.blogs.es/8e8e5b/retrato-de-chef-en-interior-moderno/1024_2000.png",
       "source": "Genbeta",
-      "link": "https://www.genbeta.com/laboral/arranca-se-mueve-no-pasa-nada-logica-que-llena-talleres-mecanico-18-anos-oficio",
-      "published": "2026-11-23T15:00:51+01:00"
+      "link": "https://www.genbeta.com/actualidad/ferran-adria-chef-no-entiendo-como-hoteles-cuatro-cinco-estrellas-desayuno-mayoria-productos-no-espanoles",
+      "published": "2026-11-30T16:00:27+01:00"
     }
   ],
   "vip_hack_of_the_week": {
-    "tag": "Productividad IA",
-    "title": "Cómo pedirle a una IA que te resuma cualquier PDF o artículo en segundos",
-    "body": "Pega el texto y escribe: 'Resúmelo en 5 puntos clave, dime la conclusión y qué debería hacer yo con esta información'. Ese prompt ordena la respuesta y te ahorra media hora de lectura."
+    "tag": "Secreto de IA & Celular",
+    "title": "Cómo activar el Modo Ultra-Velocidad de Red DNS Privado sin instalar apps",
+    "body": "Entra en Ajustes > Conexiones > Más ajustes de conexión > DNS Privado y escribe 'dns.adguard.com' o 'one.one.one.one'. Tu teléfono resolverá páginas y juegos hasta un 35% más rápido y bloqueará rastreadores pesados automáticamente."
   },
   "weekly_jokes": [
-    "Antes uno buscaba pareja; ahora busca un enchufe. Y a veces el segundo aparece primero.",
-    "Mi cuenta de ahorros y mi batería tienen algo en común: las dos llegan al 5% a mitad de mes.",
-    "En mi casa hay dos tipos de personas: los que dicen 'reinicia el router' y los que ya lo reiniciaron tres veces.",
-    "Mi router tiene más lucecitas que un árbol de Navidad y aun así no hay internet.",
-    "Dormir 8 horas es fácil. Lo difícil es que el celular no te avise a las 3 a.m. que 'tu almacenamiento está casi lleno'.",
-    "— ¿Cuál es tu mayor miedo?<br>— Que alguien me pida el celular 'solo para ver una foto'.",
-    "Mi compu hace un ruido como de avión despegando. Dice el técnico que es normal: 'está pensando muy fuerte'.",
-    "El GPS dijo 'a 200 metros gire a la derecha'. Doblé a la derecha. Ahora vivo en un campo de maíz.",
-    "— ¿Dónde están mis lentes?<br>— En tu cara.<br>— Ah, es que los busqué con la linterna del celular.",
-    "Mi pantalla tiene tantas rayitas que ya no sé si es un teléfono o un mapa de carreteras."
+    "El que inventó 'Posponer alarma' sabía perfectamente lo que hacía. Le doy las gracias y las quejas.",
+    "El Wi-Fi de mi casa tiene tres rayitas de señal y aun así la página tarda una eternidad. Mucha actitud y poca conexión.",
+    "Actualización disponible: 2 GB. Mi almacenamiento: 40 MB. Mi paciencia: agotada.",
+    "Programador: 'En mi computadora funciona'.<br>Cliente: 'Pero en la mía no'.<br>Programador: 'Entonces te mando mi computadora'.",
+    "Instalé un antivirus tan potente que ahora mi computadora no deja pasar ni mis propios archivos.",
+    "La tía del grupo familiar: 'Cuidado con el 5G'. La misma tía a las 5 a.m.: reenvía 45 bendiciones con fotos de flores.",
+    "Yo: 'Voy a usar el teléfono 5 minutos'. El teléfono, 2 horas después: 'Hola de nuevo'.",
+    "Mi contraseña tiene mayúsculas, números y símbolos... y aun así soy el único que no se la sabe.",
+    "Dicen que el dinero no da la felicidad, pero tener 100% de batería a las 11 de la noche se le parece muchísimo.",
+    "Mi laptop tiene 47 pestañas abiertas y yo solo recuerdo por qué abrí dos."
   ],
   "weekly_truths": [
     {
-      "emoji": "🧑‍💻",
-      "color": "purple",
-      "title": "Soporte Técnico",
-      "body": "—¿Ya lo apagó y lo volvió a encender?<br>—Sí.<br>—¿Seguro?<br>—...<strong>Ahora sí</strong>. Y funciona. Nadie sabe por qué."
+      "emoji": "🛒",
+      "color": "emerald",
+      "title": "Compras por Internet",
+      "body": "<strong>En la foto:</strong> Camiseta ajustada estilo cyberpunk.<br><strong>Lo que llega:</strong> Un mantel de cocina transparente con dos huecos para los brazos."
     },
     {
-      "emoji": "🎙️",
+      "emoji": "📱",
+      "color": "blue",
+      "title": "La Pantalla Rota",
+      "body": "Nivel 1: una rajadura pequeña.<br>Nivel 2: 'ya me acostumbré'.<br>Nivel 3: lees el mensaje en forma de rompecabezas."
+    },
+    {
+      "emoji": "💻",
       "color": "cyan",
-      "title": "La Ley del Audio de WhatsApp",
-      "body": "• <strong>0 a 15 seg:</strong> Escuchable con paciencia.<br>• <strong>15 a 45 seg:</strong> Lo pongo en 1.5x de inmediato.<br>• <strong>Más de 1 min:</strong> Eso ya no es un audio, es un podcast. ¡Llámame mejor!"
+      "title": "La Regla de las Pestañas",
+      "body": "Una pestaña para trabajar. Cuarenta y seis para 'leer luego'. Cero lecturas posteriores."
     },
     {
-      "emoji": "📸",
-      "color": "amber",
-      "title": "La Galería del Celular",
-      "body": "10.000 fotos: 9.800 son capturas de pantalla, 150 son la misma selfie y ninguna es la que estás buscando."
-    },
-    {
-      "emoji": "🔔",
-      "color": "pink",
-      "title": "Notificaciones",
-      "body": "<strong>Importante:</strong> 1 mensaje de tu jefe.<br><strong>Urgentísimo:</strong> 47 avisos de apps que no recuerdas haber instalado."
+      "emoji": "🤖",
+      "color": "purple",
+      "title": "La IA: Expectativa vs Realidad",
+      "body": "<strong>La gente:</strong> <em>\"La IA va a dominar el mundo con robots asesinos...\"</em><br><strong>La IA en la vida real:</strong> Dibuja personas con 7 dedos en una mano y confunde un chihuahua con un muffin."
     }
   ],
   "game_layout": {
@@ -247,7 +247,7 @@
   ],
   "seo": {
     "title": "ByteZone Arcade | Juegos Gratis, Ranking Semanal y Noticias de IA",
-    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Google lanza Gemini 4 Neon: más rápido, más barato y demoledor…",
+    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 %…",
     "keywords": [
       "juegos arcade online gratis",
       "juegos sin descargar",
@@ -261,35 +261,35 @@
       "mini juegos para Telegram",
       "juegos para celular",
       "retos entre amigos",
-      "google",
-      "gemini",
-      "neon",
-      "artex",
-      "comisión",
-      "europea",
-      "aquí",
-      "inteligencia"
+      "gpt-6",
+      "chatgpt",
+      "obsidian",
+      "xbox",
+      "asha",
+      "sharma",
+      "pronto",
+      "cyber"
     ],
     "trending_terms": [
-      "Google",
-      "Gemini",
-      "Neon",
-      "Artex",
-      "Comisión",
-      "Europea",
-      "Aquí",
-      "Inteligencia"
+      "GPT-6",
+      "ChatGPT",
+      "Obsidian",
+      "Xbox",
+      "Asha",
+      "Sharma",
+      "Pronto",
+      "Cyber"
     ],
-    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/google-gemini-4-neon.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
-    "lastmod": "2026-11-23"
+    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+    "lastmod": "2026-11-30"
   },
   "promo_kit": {
     "whatsapp_status": [
       "🎮 Torneo semanal nuevo en ByteZone: ranking reiniciado, ¡todos empiezan de cero! ⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo? Juega gratis 👉 https://megabotp2p.github.io/bytezone/",
-      "🏆 Campeones de la semana pasada → Neon Stacker Pro: RATG (24 pisos)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
-      "🤖 Noticia IA de la semana: Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
+      "🏆 Campeones de la semana pasada → Neon Stacker Pro: RATG (48 pisos) | Test de Reflejos: Adrian el bueno (44 ms)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
+      "🤖 Noticia IA de la semana: Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
     ],
-    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Google #Gemini #Neon",
+    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #GPT6 #ChatGPT #Obsidian",
     "hashtags": [
       "#juegosgratis",
       "#arcade",
@@ -298,27 +298,32 @@
       "#IA",
       "#tecnologia",
       "#telegram",
-      "#Google",
-      "#Gemini",
-      "#Neon"
+      "#GPT6",
+      "#ChatGPT",
+      "#Obsidian"
     ],
     "challenge_lines": [
       "⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo?",
-      "🏗️ Récord de Neon Stacker: 43 pisos (*****). ¿Llegas más alto?"
+      "🏗️ Récord de Neon Stacker: 48 pisos (RATG). ¿Llegas más alto?"
     ],
-    "last_week_champions_text": "🏆 Campeones de la semana pasada → Neon Stacker Pro: RATG (24 pisos)"
+    "last_week_champions_text": "🏆 Campeones de la semana pasada → Neon Stacker Pro: RATG (48 pisos) | Test de Reflejos: Adrian el bueno (44 ms)"
   },
   "last_week_champions": {
     "stacker": {
       "name": "RATG",
-      "score": 24,
+      "score": 48,
+      "country": "VE"
+    },
+    "reflex": {
+      "name": "Adrian el bueno",
+      "score": 44,
       "country": "VE"
     }
   },
   "all_time_records": {
     "stacker": {
-      "name": "*****",
-      "score": 43,
+      "name": "RATG",
+      "score": 48,
       "country": "VE"
     },
     "reflex": {
@@ -333,8 +338,8 @@
     }
   },
   "agent_report": {
-    "generated_at": "2026-11-23T10:22:01.853629-04:00",
-    "week_id": "W2026-11-23",
+    "generated_at": "2026-11-30T11:10:38.657917-04:00",
+    "week_id": "W2026-11-30",
     "traffic_status": "bajo",
     "traffic": {
       "devices_7d": 0,
@@ -376,7 +381,7 @@
     "actions": [
       "Noticias renovadas: 5 historias nuevas (se evitaron los titulares de la semana anterior).",
       "Humor renovado: 10 chistes y 4 'verdades tech' nuevas.",
-      "SEO: meta-tags actualizados con palabras clave de la semana (Google, Gemini, Neon, Artex, Comisión), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
+      "SEO: meta-tags actualizados con palabras clave de la semana (GPT-6, ChatGPT, Obsidian, Xbox, Asha), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
       "Kit de promoción listo (textos para WhatsApp/Telegram/redes con los récords actuales).",
       "Telegram: sin token/chat configurados (envío automático desactivado).",
       "Sin rotación: 0 partidas registradas en 7 días (se necesitan 30 para rotar titulares automáticamente). Todos los juegos siguen disponibles entre Portada y Baúl.",
