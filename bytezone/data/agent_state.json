@@ -63,32 +63,39 @@
       "devices": 0,
       "views": 0,
       "ads": 0
+    },
+    {
+      "week_id": "W2026-12-07",
+      "plays": 0,
+      "devices": 0,
+      "views": 0,
+      "ads": 0
     }
   ],
   "last_news_keys": [
-    "ojo con gpt62 ahora agota tus límites de",
-    "obsidian no quería meter una ia nativa e",
-    "a medida que xbox cumple 25 años la ceo",
-    "el cyber monday es una buena ocasión par",
-    "ferran adri chef no entiendo cómo en hot"
+    "claude se adelanta a chatgpt y ya tiene",
+    "openai afirma haber refutado la conjetur",
+    "arturo pérezreverte escritor sobre la ia",
+    "en 1968 francia perdió un submarino con",
+    "cambio oficial en las pensiones los trab"
   ],
   "last_joke_ids": [
-    28,
-    1,
-    15,
-    5,
-    19,
-    35,
-    37,
-    38,
-    16,
-    27
+    8,
+    40,
+    6,
+    43,
+    39,
+    0,
+    21,
+    31,
+    29,
+    33
   ],
   "last_truth_ids": [
-    3,
-    11,
-    7,
-    1
+    2,
+    6,
+    10,
+    8
   ],
   "champions_archive": {}
 }

@@ -1,8 +1,8 @@
 {
   "version": 14,
-  "week_id": "W2026-11-30",
-  "updated_at": "2026-11-30T11:10:38.657917-04:00",
-  "updated_human": "30/11/2026",
+  "week_id": "W2026-12-07",
+  "updated_at": "2026-12-07T10:59:37.926607-04:00",
+  "updated_human": "07/12/2026",
   "agent_status": {
     "name": "Agente CEO & SEO ByteZone",
     "mode": "Autónomo (Lunes + monitoreo de telemetría cada 6 h)",
@@ -10,7 +10,7 @@
     "vault_games_count": 2
   },
   "video_reel": {
-    "title": "ByteZone TV • Noticiero IA (W2026-11-30)",
+    "title": "ByteZone TV • Noticiero IA (W2026-12-07)",
     "subtitle": "5 Noticias Completas con Imagen + Voz IA + Lectura Completa",
     "duration_label": "5 Noticias",
     "scenes": [
@@ -19,11 +19,11 @@
         "news_index": 0,
         "badge": "NOTICIA #1 • IA & FUTURO",
         "icon": "🤖",
-        "headline": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
-        "subtext": "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido .",
-        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+        "headline": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+        "subtext": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
+        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Claude-en-el-Apple-Watch.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
         "source": "Hipertextual IA",
-        "voice_script": "Noticia número 1: Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido. Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido . Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 1: Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch. Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-cyan-600 to-blue-900",
         "is_vip_hook": false
       },
@@ -32,11 +32,11 @@
         "news_index": 1,
         "badge": "NOTICIA #2 • INNOVACIÓN",
         "icon": "🚀",
-        "headline": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
-        "subtext": "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo.",
-        "image": "https://i.blogs.es/68806d/obsidian-agentes-ia-portada/1024_2000.jpeg",
+        "headline": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+        "subtext": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub .",
+        "image": "https://i.blogs.es/a8ab39/esfera-iridiscente-con-red-neuronal/1024_2000.jpeg",
         "source": "Xataka IA & Tech",
-        "voice_script": "Noticia número 2: Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida. Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 2: OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA. El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub . Pasamos a la siguiente noticia.",
         "bg_gradient": "from-purple-600 to-indigo-900",
         "is_vip_hook": false
       },
@@ -45,11 +45,11 @@
         "news_index": 2,
         "badge": "NOTICIA #3 • TENDENCIA GLOBAL",
         "icon": "⚡",
-        "headline": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.",
-        "subtext": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares.",
-        "image": "https://i.blogs.es/42c5e4/asha-sharma/1024_2000.jpeg",
+        "headline": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”",
+        "subtext": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial .",
+        "image": "https://i.blogs.es/db0566/arturo-perez-reverte/1024_2000.png",
         "source": "Genbeta IA",
-        "voice_script": "Noticia número 3: A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.. Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 3: Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”. Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial . Pasamos a la siguiente noticia.",
         "bg_gradient": "from-pink-600 to-rose-900",
         "is_vip_hook": false
       },
@@ -58,11 +58,11 @@
         "news_index": 3,
         "badge": "NOTICIA #4 • IMPACTO TECH",
         "icon": "🧠",
-        "headline": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros",
-        "subtext": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
-        "image": "https://i.blogs.es/185de0/google-pixel-10a/840_560.jpeg",
+        "headline": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
+        "subtext": "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron.",
+        "image": "https://i.blogs.es/79937a/en-1968-francia-perdio-un-submarino-con-52-hombres.-51-anos-despues-la-pista-para-encontrarlo-la-tenian-delante-desde-el-primer-dia/1024_2000.jpeg",
         "source": "Xataka",
-        "voice_script": "Noticia número 4: El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros. El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 4: En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día. Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-emerald-600 to-teal-900",
         "is_vip_hook": false
       },
@@ -71,11 +71,11 @@
         "news_index": 4,
         "badge": "NOTICIA #5 • CIERRE SEMANAL",
         "icon": "🔥",
-        "headline": "Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\"",
-        "subtext": "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo .",
-        "image": "https://i.blogs.es/8e8e5b/retrato-de-chef-en-interior-moderno/1024_2000.png",
+        "headline": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación",
+        "subtext": "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación.",
+        "image": "https://i.blogs.es/d8df6e/james-hose-jr-6d58t6uzt5m-unsplash/1024_2000.jpeg",
         "source": "Genbeta",
-        "voice_script": "Noticia número 5: Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\". Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo . Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
+        "voice_script": "Noticia número 5: Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación. Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
         "bg_gradient": "from-amber-500 to-orange-900",
         "is_vip_hook": true
       }
@@ -84,141 +84,141 @@
   "weekly_news": [
     {
       "id": "news_1",
-      "title": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
-      "summary": "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido .",
-      "voice_extra": "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido .",
+      "title": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+      "summary": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
+      "voice_extra": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
       "full_paragraphs": [
-        "Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido . Lo más curioso de todo es que la modificación no responde a la finalización de un período promocional, o algo por el estilo, sino a la corrección de un error que hacía que el uso de los modelos no se descontara correctamente.",
-        "Desde la compañía indicaron que cometieron un equívoco en la facturación de GPT-6.2 que provocaba que su uso no descontara tanto de la cuota como correspondía. Ese fallo ya se ha resuelto, lo que significa que, para desgracia de los usuarios, los límites de sus planes se alcanzarán en menos tiempo.",
-        "El cambio en tal sentido es bastante notorio. Comparados con la semana anterior, GPT-6.2 Sol ahora consume los límites hasta un 25 % más rápido . Y si usas Astra, la versión más potente de la IA disponible en ChatGPT y Codex, alcanzará los topes de uso hasta un 40 % más rápido que antes .",
-        "Según OpenAI, los límites actualizados todavía deberían permitirte hacer más de lo que podías lograr antes con GPT-6 Astra y 6.1 Sol. No obstante, la modificación no deja de ser una pésima noticia para quienes ya estaban acostumbrados a un cierto tipo de uso de los modelos más modernos de la compañía.",
-        "La buena noticia es que OpenAI no piensa cobrarte el excedente de GPT-6.2 Astra y Sol que hayas consumido . Una decisión lógica, considerando que el error fue de la propia compañía y que los usuarios no tenían nada que ver.",
-        "OpenAI se ha disculpado por el fallo original y por la actualización que modifica la velocidad de consumo de los planes en GPT-6.2. La firma que lidera Sam Altman va a ofrecer un restablecimiento acumulado de los límites a quienes pagan por ChatGPT Go, Plus, Pro y Business como un “pequeño gesto” para enmendar la equivocación."
+        "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
+        "Lo más curioso de este anuncio es que Claude se ha adelantado a ChatGPT a la hora de lanzar una app para el Apple Watch. Esto sorprende, considerando la alianza que OpenAI firmó con Apple para integrar su IA en los sistemas operativos de la compañía. Claro que la relación entre los de Cupertino y la startup de inteligencia artificial se ha enfriado de forma notoria, con conflictos legales de por medio, pero no deja de ser un caso bastante llamativo.",
+        "La app de Claude para Apple Watch permite conversar con el chatbot a través de su modo de voz . Asimismo, incluye el historial de las conversaciones previas con la IA, pudiendo retomar cualquiera de estas con sus correspondientes contextos. También hay opciones para cambiar la voz del bot, como también la velocidad y el idioma. Asimismo, se pueden manejar permisos y aceptar o rechazar acciones desde el reloj.",
+        "Es importante mencionar que Claude se puede usar desde el Apple Watch tanto con el plan gratuito como con cualquiera de las suscripciones de pago que ofrece Anthropic. Los desarrolladores de la IA indican que la app puede configurarse para leer el calendario y los recordatorios, como también para ver la ubicación del reloj.",
+        "La app de Claude está disponible para todos los Apple Watch compatibles con iOS 26 o superior . Esto significa que se puede usar con un Apple Watch Series 6, Apple Watch Ultra o Apple Watch SE 2 o modelos más recientes.",
+        "Para usar Claude desde el smartwatch de Apple es necesario descargar la versión más reciente de la app del chatbot para iPhone. Una vez que esta se encuentra instalada, aparece automáticamente en el Apple Watch, o se puede descargar desde la app de Watch en el móvil."
       ],
-      "full_voice_script": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido. Noticia publicada por Hipertextual IA. Si eres un ávido usuario de ChatGPT , esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido . Lo más curioso de todo es que la modificación no responde a la finalización de un período promocional, o algo por el estilo, sino a la corrección de un error que hacía que el uso de los modelos no se descontara correctamente. Desde la compañía indicaron que cometieron un equívoco en la facturación de GPT-6.2 que provocaba que su uso no descontara tanto de la cuota como correspondía. Ese fallo ya se ha resuelto, lo que significa que, para desgracia de los usuarios, los límites de sus planes se alcanzarán en menos tiempo. El cambio en tal sentido es bastante notorio. Comparados con la semana anterior, GPT-6.2 Sol ahora consume los límites hasta un 25 % más rápido . Y si usas Astra, la versión más potente de la IA disponible en ChatGPT y Codex, alcanzará los topes de uso hasta un 40 % más rápido que antes . Según OpenAI, los límites actualizados todavía deberían permitirte hacer más de lo que podías lograr antes con GPT-6 Astra y 6.1 Sol. No obstante, la modificación no deja de ser una pésima noticia para quienes ya estaban acostumbrados a un cierto tipo de uso de los modelos más modernos de la compañía. La buena noticia es que OpenAI no piensa cobrarte el excedente de GPT-6.2 Astra y Sol que hayas consumido . Una decisión lógica, considerando que el error fue de la propia compañía y que los usuarios no tenían nada que ver. OpenAI se ha disculpado por el fallo original y por la actualización que modifica la velocidad de consumo de los planes en GPT-6.2. La firma que lidera Sam Altman va a ofrecer un restablecimiento acumulado de los límites a quienes pagan por ChatGPT Go, Plus, Pro y Business como un “pequeño gesto” para enmendar la equivocación.",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+      "full_voice_script": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch. Noticia publicada por Hipertextual IA. Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz. Lo más curioso de este anuncio es que Claude se ha adelantado a ChatGPT a la hora de lanzar una app para el Apple Watch. Esto sorprende, considerando la alianza que OpenAI firmó con Apple para integrar su IA en los sistemas operativos de la compañía. Claro que la relación entre los de Cupertino y la startup de inteligencia artificial se ha enfriado de forma notoria, con conflictos legales de por medio, pero no deja de ser un caso bastante llamativo. La app de Claude para Apple Watch permite conversar con el chatbot a través de su modo de voz . Asimismo, incluye el historial de las conversaciones previas con la IA, pudiendo retomar cualquiera de estas con sus correspondientes contextos. También hay opciones para cambiar la voz del bot, como también la velocidad y el idioma. Asimismo, se pueden manejar permisos y aceptar o rechazar acciones desde el reloj. Es importante mencionar que Claude se puede usar desde el Apple Watch tanto con el plan gratuito como con cualquiera de las suscripciones de pago que ofrece Anthropic. Los desarrolladores de la IA indican que la app puede configurarse para leer el calendario y los recordatorios, como también para ver la ubicación del reloj. La app de Claude está disponible para todos los Apple Watch compatibles con iOS 26 o superior . Esto significa que se puede usar con un Apple Watch Series 6, Apple Watch Ultra o Apple Watch SE 2 o modelos más recientes. Para usar Claude desde el smartwatch de Apple es necesario descargar la versión más reciente de la app del chatbot para iPhone. Una vez que esta se encuentra instalada, aparece automáticamente en el Apple Watch, o se puede descargar desde la app de Watch en el móvil.",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Claude-en-el-Apple-Watch.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
       "source": "Hipertextual IA",
-      "link": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
-      "published": "2026-11-29T10:00:00+00:00"
+      "link": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+      "published": "2026-12-02T13:56:37+00:00"
     },
     {
       "id": "news_2",
-      "title": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
-      "summary": "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo.",
-      "voice_extra": "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo.",
+      "title": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+      "summary": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub .",
+      "voice_extra": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub .",
       "full_paragraphs": [
-        "Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo. Por eso la conexión con los agentes es el paso siguiente para las aplicaciones de este tipo: puede simplificar la gestión de lo que se llama un segundo cerebro . Obsidian acaba de darlo.",
-        "Puerta abierta a los agentes . Notion y Obsidian, dos de los representantes más populares de las apps de notas vitaminadas, ya hace tiempo que se conectan con la IA. Notion lo hace por partida doble: Notion 3.0 estrenó sus propios agentes y la compañía mantiene un servidor MCP oficial para que Claude, ChatGPT o Cursor lean y escriban en las páginas. Obsidian seguía sin IA integrada y dependía de plugins de la comunidad: lo que le faltaba eran conectores oficiales creados a tal fin. Con ellos, ahora es mucho más ágil gestionar todo lo guardado en las bóvedas.",
-        "Obsidian ha anunciado el lanzamiento de conectores para los principales agentes del mercado, tanto comerciales y en la nube como autoalojados. Basta con añadirlos a la herramienta habitual desde su directorio de plugins o desde el GitHub de dichos conectores. Pese al nombre, no son un servidor MCP como el de Notion: son siete skills de código abierto , gratuitas y con licencia MIT, que enseñan a la IA los formatos de Obsidian y a manejar la app desde su línea de comandos. No hace falta iniciar sesión: basta con que el agente pueda leer y escribir en la carpeta de la bóveda. Como es obvio, hay que ir con cuidado con lo que le pidamos.",
-        "Por qué es importante . Si me pusiera a mí mismo como ejemplo, diría que soy un desastre en lo que respecta al almacenamiento de información. Tengo mi Notion plagado de notas con datos que debo recordar, documentos, macros, prompts... Y seguro que haría lo mismo en Obsidian (tengo planteado pasarme). Que estas plataformas faciliten el acceso a los agentes permite que quienes los usamos integremos ese segundo cerebro en el flujo diario de tareas.",
-        "Un agente conectado a Obsidian puede utilizar todo el conocimiento almacenado para agilizar las tareas y sacarle más provecho a la información en favor del usuario. Además, el agente tiene un mejor acceso a la gestión del contenido y a cómo lo organiza el usuario. Incluso puede optimizar dicho contenido para que sea más sencillo de leer. Cuantas más opciones existan, mejor.",
-        "Lo que conviene vigilar . Según Obsidian , los conectores no envían nada por sí mismos. Pero en cuanto un agente lee una nota, su contenido lo procesa el modelo en uso. Si la bóveda guarda diarios, datos de salud o documentos de trabajo, toca revisar la política de privacidad del agente antes de darle acceso, sobre todo si es uno de los que funcionan en la nube . Además, un agente con permiso para ejecutar comandos en el ordenador es una vía más para los ataques de inyección de prompts . Lo sensato es extremar las precauciones."
+        "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub . Según la prestigiosa revista académica Nature, de ser cierto, estaríamos ante uno de los mayores problemas que la IA ha resuelto este año, junto a la hipótesis de Riemann y el desafío de Navier-Stokes .",
+        "Qué dice, en pocas palabras . Esta conjetura de topología propuesta en 1904 plantea si, en cuatro dimensiones, todo objeto con la forma básica de una esfera es en realidad la esfera normal cuando solo se permiten transformaciones suaves, sin pliegues. OpenAI afirma que no.",
+        "Según OpenAI, su IA construyó infinitos espacios de cuatro dimensiones que parecen esferas, pero que no se pueden transformar unos en otros sin crear pliegues. O lo que es lo mismo, serían esferas exóticas, diferentes a las esferas normales. El artículo principal distingue esas esferas con una herramienta de teoría de nudos que Mikhail Khovanov desarrolló en los años 90. Según OpenAI, a este resultado se llega a través de dos rutas independientes.",
+        "Por qué importa . Porque la conjetura de Poincaré es uno de los grandes retos de las matemáticas: su versión original en 3D forma parte de los siete Problemas del Milenio planteados por el Clay Mathematics Institute , con un millón de dólares de premio. De hecho, esa la resolvió Perelman a principios de los 2000 (le dieron la medalla Fields por ello, aunque la rechazó ). La versión topológica de la conjetura en 4D se sabe que es cierta desde 1982 y el caso suave en 4D era el único que quedaba pendiente, precisamente la que OpenAI dice haber resuelto (spoiler: esta no opta al millón de euros, que tan bien le vendría a OpenAI ).",
+        "Si se confirma, estamos ante un hallazgo histórico para las matemáticas y también para la IA, ya que es mucho más que un problema de concurso: es un problema de matemática profunda que demostraría su potencial para la investigación abierta. Obviamente, no de la nada: sin ir más lejos, el matemático Ciprian Manolescu de Stanford explica para Nature que está emocionado porque la prueba de OpenAI aporta nuevas ideas, pero también porque se construye con parte de su investigación como base. Además, desplaza el cuello de botella: cada vez más, el reto no es solo generar pruebas, sino verificarlas y entenderlas.",
+        "Qué tiene de raro . Lo que llama la atención del artículo principal, titulado \" Exotic four-spheres detected by Khovanov homology \" es que no lo firma una persona, la autoría corre a cargo de OpenAI, son 177 páginas y se integra dentro de un repositorio que ya acumula 736 preprints (ojo, es jerga académica para los textos que aún no han sido publicados ni revisado por pares , esencial para una publicación). Según el pull request de GitHub, Lean y Comparator no se ejecutaron al prepararlo. ¿Qué significa esto? Que la prueba no pasó por las herramientas que verifican automáticamente que es correcta y que, en pocas palabras, demuestra lo que dice demostrar."
       ],
-      "full_voice_script": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida. Noticia publicada por Xataka IA & Tech. Empiezas guardando notas en una app de ese estilo y al final terminas en un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí, pero también más complejo. Por eso la conexión con los agentes es el paso siguiente para las aplicaciones de este tipo: puede simplificar la gestión de lo que se llama un segundo cerebro . Obsidian acaba de darlo. Puerta abierta a los agentes . Notion y Obsidian, dos de los representantes más populares de las apps de notas vitaminadas, ya hace tiempo que se conectan con la IA. Notion lo hace por partida doble: Notion 3.0 estrenó sus propios agentes y la compañía mantiene un servidor MCP oficial para que Claude, ChatGPT o Cursor lean y escriban en las páginas. Obsidian seguía sin IA integrada y dependía de plugins de la comunidad: lo que le faltaba eran conectores oficiales creados a tal fin. Con ellos, ahora es mucho más ágil gestionar todo lo guardado en las bóvedas. Obsidian ha anunciado el lanzamiento de conectores para los principales agentes del mercado, tanto comerciales y en la nube como autoalojados. Basta con añadirlos a la herramienta habitual desde su directorio de plugins o desde el GitHub de dichos conectores. Pese al nombre, no son un servidor MCP como el de Notion: son siete skills de código abierto , gratuitas y con licencia MIT, que enseñan a la IA los formatos de Obsidian y a manejar la app desde su línea de comandos. No hace falta iniciar sesión: basta con que el agente pueda leer y escribir en la carpeta de la bóveda. Como es obvio, hay que ir con cuidado con lo que le pidamos. Por qué es importante . Si me pusiera a mí mismo como ejemplo, diría que soy un desastre en lo que respecta al almacenamiento de información. Tengo mi Notion plagado de notas con datos que debo recordar, documentos, macros, prompts... Y seguro que haría lo mismo en Obsidian (tengo planteado pasarme). Que estas plataformas faciliten el acceso a los agentes permite que quienes los usamos integremos ese segundo cerebro en el flujo diario de tareas. Un agente conectado a Obsidian puede utilizar todo el conocimiento almacenado para agilizar las tareas y sacarle más provecho a la información en favor del usuario. Además, el agente tiene un mejor acceso a la gestión del contenido y a cómo lo organiza el usuario. Incluso puede optimizar dicho contenido para que sea más sencillo de leer. Cuantas más opciones existan, mejor. Lo que conviene vigilar . Según Obsidian , los conectores no envían nada por sí mismos. Pero en cuanto un agente lee una nota, su contenido lo procesa el modelo en uso. Si la bóveda guarda diarios, datos de salud o documentos de trabajo, toca revisar la política de privacidad del agente antes de darle acceso, sobre todo si es uno de los que funcionan en la nube . Además, un agente con permiso para ejecutar comandos en el ordenador es una vía más para los ataques de inyección de prompts . Lo sensato es extremar las precauciones.",
-      "image": "https://i.blogs.es/68806d/obsidian-agentes-ia-portada/1024_2000.jpeg",
+      "full_voice_script": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA. Noticia publicada por Xataka IA & Tech. El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub . Según la prestigiosa revista académica Nature, de ser cierto, estaríamos ante uno de los mayores problemas que la IA ha resuelto este año, junto a la hipótesis de Riemann y el desafío de Navier-Stokes . Qué dice, en pocas palabras . Esta conjetura de topología propuesta en 1904 plantea si, en cuatro dimensiones, todo objeto con la forma básica de una esfera es en realidad la esfera normal cuando solo se permiten transformaciones suaves, sin pliegues. OpenAI afirma que no. Según OpenAI, su IA construyó infinitos espacios de cuatro dimensiones que parecen esferas, pero que no se pueden transformar unos en otros sin crear pliegues. O lo que es lo mismo, serían esferas exóticas, diferentes a las esferas normales. El artículo principal distingue esas esferas con una herramienta de teoría de nudos que Mikhail Khovanov desarrolló en los años 90. Según OpenAI, a este resultado se llega a través de dos rutas independientes. Por qué importa . Porque la conjetura de Poincaré es uno de los grandes retos de las matemáticas: su versión original en 3D forma parte de los siete Problemas del Milenio planteados por el Clay Mathematics Institute , con un millón de dólares de premio. De hecho, esa la resolvió Perelman a principios de los 2000 (le dieron la medalla Fields por ello, aunque la rechazó ). La versión topológica de la conjetura en 4D se sabe que es cierta desde 1982 y el caso suave en 4D era el único que quedaba pendiente, precisamente la que OpenAI dice haber resuelto (spoiler: esta no opta al millón de euros, que tan bien le vendría a OpenAI ). Si se confirma, estamos ante un hallazgo histórico para las matemáticas y también para la IA, ya que es mucho más que un problema de concurso: es un problema de matemática profunda que demostraría su potencial para la investigación abierta. Obviamente, no de la nada: sin ir más lejos, el matemático Ciprian Manolescu de Stanford explica para Nature que está emocionado porque la prueba de OpenAI aporta nuevas ideas, pero también porque se construye con parte de su investigación como base. Además, desplaza el cuello de botella: cada vez más, el reto no es solo generar pruebas, sino verificarlas y entenderlas. Qué tiene de raro . Lo que llama la atención del artículo principal, titulado \" Exotic four-spheres detected by Khovanov homology \" es que no lo firma una persona, la autoría corre a cargo de OpenAI, son 177 páginas y se integra dentro de un repositorio que ya acumula 736 preprints (ojo, es jerga académica para los textos que aún no han sido publicados ni revisado por pares , esencial para una publicación). Según el pull request de GitHub, Lean y Comparator no se ejecutaron al prepararlo. ¿Qué significa esto? Que la prueba no pasó por las herramientas que verifican automáticamente que es correcta y que, en pocas palabras, demuestra lo que dice demostrar.",
+      "image": "https://i.blogs.es/a8ab39/esfera-iridiscente-con-red-neuronal/1024_2000.jpeg",
       "source": "Xataka IA & Tech",
-      "link": "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
-      "published": "2026-11-30T14:30:22+00:00"
+      "link": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "published": "2026-12-07T12:30:00+00:00"
     },
     {
       "id": "news_3",
-      "title": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.",
-      "summary": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares.",
-      "voice_extra": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares.",
+      "title": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”",
+      "summary": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial .",
+      "voice_extra": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial .",
       "full_paragraphs": [
-        "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares. Asha Sharma ha recuperado esa diferencia con motivo del 25 aniversario de Xbox, aunque no precisamente para celebrar lo mucho que ha crecido la industria: la CEO considera que desarrollar grandes juegos se ha vuelto demasiado caro y arriesgado .",
-        "En una carta publicada en Xbox Wire , Sharma reconoce que muchas ideas nunca llegan a convertirse en videojuegos y que otros proyectos terminan lejos de lo que sus creadores habían imaginado. Durante décadas, explica, la ambición de un estudio dependía del dinero, las personas y los recursos que podía reunir. Ahora cree que esa relación está empezando a romperse, hasta el punto de que “una sola persona pronto podrá disponer de capacidades que antes requerían naciones enteras”.",
-        "La directiva va incluso más allá y asegura que un grupo reducido de desarrolladores podrá crear mundos que actualmente necesitan cientos de trabajadores y cientos de millones de dólares. Para explicar hasta dónde puede llegar ese cambio utiliza Microsoft Flight Simulator, cuya primera entrega apareció en 1982. Sharma imagina que los grandes estudios podrán desarrollar proyectos tan alejados de los juegos actuales como lo está Flight Simulator 2024 de aquella primera versión.",
-        "Aunque sus palabras apuntan hacia las posibilidades de la inteligencia artificial generativa, Sharma no menciona expresamente la IA en su carta . No es la primera vez que habla de cambios importantes en la creación de videojuegos sin utilizar ese término: en octubre ya había presentado Xbox Labs, un experimento relacionado con nuevas formas de desarrollar y modificar juegos.",
-        "La carta también recupera otra cifra del aniversario. Microsoft todavía cuenta con 111 trabajadores de Xbox y sus estudios que llevan al menos 25 años en la compañía. Son empleados que han vivido desde el lanzamiento de la primera consola, en noviembre de 2001, hasta una etapa en la que su máxima responsable plantea que los próximos grandes videojuegos podrían salir de equipos mucho más pequeños.",
-        "En Xataka | Xbox celebra su 25 cumpleaños con una Xbox Series X muy especial. Prepara 900 euros"
+        "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial . Jorge Bustos ha recordado la polémica que han generado las novelas premiadas que han sido prácticamente escritas por estas herramientas. En este contexto de cambio, ha dicho: “Fui educado para un mundo que ya no existe hace muchísimo tiempo” .",
+        "En Herrera en COPE (28 de octubre de 2026) se presentaba “La hipótesis más peligrosa” . Pérez-Reverte ha comentado que él ve cómo se derrumba ese mundo con cierta “curiosidad científica” . Es decir, mira desde fuera el cambio que está teniendo lugar . También en el caso de su oficio de escritor.",
+        "Por ejemplo, cuando Bustos le pregunta sobre la IA, él responde: “Es el mundo que viene” . De nuevo habla de cómo el Occidente va hacia el caos y en eso también entra en juego la cuestión de la fiabilidad. Considera que esto es parte del proceso.",
+        "Defiende que hay que buscar la serenidad como método de supervivencia en este caos . Es algo que tiene que ver también con su experiencia y con su visión de la historia. Sabe lo que es otro momento histórico y eso le permite tener una visión de conjunto de los cambios que están teniendo lugar. Ha sido reportero de guerra y ha vivido situaciones extremas, por lo que sabe cómo mantener la calma en momentos de cambio.",
+        "En la entrevista con Jorge Bustos habla de cómo está viendo cómo ocurre todo. Como en los últimos tiempos de Troya, Roma y Bizancio, reconoce que hay un mecanismo histórico similar . No es algo que le sirva de consuelo. Al contrario, le parece triste e interesante.",
+        "También se habló de los videojuegos . Un formato narrativo que en alguna ocasión hemos comentado, para Pérez-Reverte es interesante porque pasa de la contemplación a la participación."
       ],
-      "full_voice_script": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.. Noticia publicada por Genbeta IA. Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos que necesitan cientos de desarrolladores y presupuestos de cientos de millones de dólares. Asha Sharma ha recuperado esa diferencia con motivo del 25 aniversario de Xbox, aunque no precisamente para celebrar lo mucho que ha crecido la industria: la CEO considera que desarrollar grandes juegos se ha vuelto demasiado caro y arriesgado . En una carta publicada en Xbox Wire , Sharma reconoce que muchas ideas nunca llegan a convertirse en videojuegos y que otros proyectos terminan lejos de lo que sus creadores habían imaginado. Durante décadas, explica, la ambición de un estudio dependía del dinero, las personas y los recursos que podía reunir. Ahora cree que esa relación está empezando a romperse, hasta el punto de que “una sola persona pronto podrá disponer de capacidades que antes requerían naciones enteras”. La directiva va incluso más allá y asegura que un grupo reducido de desarrolladores podrá crear mundos que actualmente necesitan cientos de trabajadores y cientos de millones de dólares. Para explicar hasta dónde puede llegar ese cambio utiliza Microsoft Flight Simulator, cuya primera entrega apareció en 1982. Sharma imagina que los grandes estudios podrán desarrollar proyectos tan alejados de los juegos actuales como lo está Flight Simulator 2024 de aquella primera versión. Aunque sus palabras apuntan hacia las posibilidades de la inteligencia artificial generativa, Sharma no menciona expresamente la IA en su carta . No es la primera vez que habla de cambios importantes en la creación de videojuegos sin utilizar ese término: en octubre ya había presentado Xbox Labs, un experimento relacionado con nuevas formas de desarrollar y modificar juegos. La carta también recupera otra cifra del aniversario. Microsoft todavía cuenta con 111 trabajadores de Xbox y sus estudios que llevan al menos 25 años en la compañía. Son empleados que han vivido desde el lanzamiento de la primera consola, en noviembre de 2001, hasta una etapa en la que su máxima responsable plantea que los próximos grandes videojuegos podrían salir de equipos mucho más pequeños. En Xataka | Xbox celebra su 25 cumpleaños con una Xbox Series X muy especial. Prepara 900 euros",
-      "image": "https://i.blogs.es/42c5e4/asha-sharma/1024_2000.jpeg",
+      "full_voice_script": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”. Noticia publicada por Genbeta IA. Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial . Jorge Bustos ha recordado la polémica que han generado las novelas premiadas que han sido prácticamente escritas por estas herramientas. En este contexto de cambio, ha dicho: “Fui educado para un mundo que ya no existe hace muchísimo tiempo” . En Herrera en COPE (28 de octubre de 2026) se presentaba “La hipótesis más peligrosa” . Pérez-Reverte ha comentado que él ve cómo se derrumba ese mundo con cierta “curiosidad científica” . Es decir, mira desde fuera el cambio que está teniendo lugar . También en el caso de su oficio de escritor. Por ejemplo, cuando Bustos le pregunta sobre la IA, él responde: “Es el mundo que viene” . De nuevo habla de cómo el Occidente va hacia el caos y en eso también entra en juego la cuestión de la fiabilidad. Considera que esto es parte del proceso. Defiende que hay que buscar la serenidad como método de supervivencia en este caos . Es algo que tiene que ver también con su experiencia y con su visión de la historia. Sabe lo que es otro momento histórico y eso le permite tener una visión de conjunto de los cambios que están teniendo lugar. Ha sido reportero de guerra y ha vivido situaciones extremas, por lo que sabe cómo mantener la calma en momentos de cambio. En la entrevista con Jorge Bustos habla de cómo está viendo cómo ocurre todo. Como en los últimos tiempos de Troya, Roma y Bizancio, reconoce que hay un mecanismo histórico similar . No es algo que le sirva de consuelo. Al contrario, le parece triste e interesante. También se habló de los videojuegos . Un formato narrativo que en alguna ocasión hemos comentado, para Pérez-Reverte es interesante porque pasa de la contemplación a la participación.",
+      "image": "https://i.blogs.es/db0566/arturo-perez-reverte/1024_2000.png",
       "source": "Genbeta IA",
-      "link": "https://www.genbeta.com/actualidad/a-medida-que-xbox-cumple-25-anos-ceo-asha-sharma-dice-pronto-sola-persona-podra-ejercer-capacidades-que-antes-requerian-naciones-enteras",
-      "published": "2026-11-24T17:01:03+00:00"
+      "link": "https://www.genbeta.com/inteligencia-artificial/arturo-perez-reverte-escritor-ia-fui-educado-para-mundo-que-no-existe-veo-ahora-como-se-derrumba-curiosidad-cientifica",
+      "published": "2026-12-02T10:00:28+00:00"
     },
     {
       "id": "news_4",
-      "title": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros",
-      "summary": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
-      "voice_extra": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
+      "title": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
+      "summary": "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron.",
+      "voice_extra": "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron.",
       "full_paragraphs": [
-        "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico.",
-        "El Google Pixel 10a es un móvil de gama media que destaca principalmente por su apartado fotográfico, sobre todo en lo relacionado con su software. Pero también lo hace por ser un smartphone compacto al contar con una pantalla de 6,3 pulgadas .",
-        "Su panel pOLED ofrece una resolución Full HD+ , además de un brillo máximo de 2.000 nits y una tasa de refresco de hasta 120 Hz. Quizás no sea el móvil más potente de Google al contar con el procesador Google Tensor G4, pero sí que ofrece un buen rendimiento en el día a día y estará actualizado durante siete años a contar desde la fecha de su lanzamiento (2026).",
-        "Incorpora una batería de 5.100 mAh que soporta tanto carga rápida de 30W como carga inalámbrica de 10W. Ofrece resistencia al agua y al polvo gracias a su certificación IP68 , cuenta con lector de huellas bajo la pantalla y además monta un sensor principal de 48 MP con zoom x8.",
-        "💡 CÓMPRALO SI... Buscas un móvil pequeño con buena pantalla, que vaya a estar actualizado durante muchos años y que cuente con un solvente apartado fotográfico para el precio que tiene ahora mismo.",
-        "⛔ NO LO COMPRES SI... Quieres guardar muchas fotos, pero sobre todo muchos vídeos, en local, ya que los 128 GB se te pueden quedar muy justitos en poco tiempo."
+        "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron. Sin embargo, los familiares de los fallecidos no perdieron la esperanza y en 2019 lograron que Macron desclasificara el expediente y reactivara la operación . Esta vez, la búsqueda fue un éxito. Gracias, en una parte, a una pista que estuvo ahí desde el primer día del incidente.",
+        "No se miró en el lugar correcto. El 21 de julio de 2019, el buque Seabed Constructor, de la empresa de robótica marina Ocean Infinity , localizó los restos de La Minerve a 2.235 metros de profundidad, al sur de Tolón, al cabo de cuatro días de búsqueda, confirmando que hasta entonces las labores de rastreo se habían guiado por unos datos que situaban el hundimiento en una zona equivocada, el \"punto Rocard\", calculada a partir del registro sísmico de la implosión, descartando otros sitios.",
+        "Con el nuevo proceso de búsqueda, se decidió recuperar entonces las grabaciones originales y se reprocesaron, lo que dio una zona probable en lugar de un punto único. Al cruzarla con otros indicios, con la corriente ligur y con la distancia máxima que pudo recorrer el submarino, la búsqueda se desplazó hacia el suroeste y allí lo encontraron. Hay que reconocer que en 1969 se llegó a sondear justo encima del pecio sin detectarlo: a esa profundidad los instrumentos eran imprecisos y los sondeos se espaciaban cada vez más al alejarse del punto Rocard.",
+        "Pero, ¿qué provocó el hundimiento? Según el análisis publicado en la Revue Maritime, las imágenes del pecio excluyen la avería del timón de profundidad trasero, que era la hipótesis oficial de 1968. Tampoco se hallaron rastros de incendio. Sí muestras que la tripulación reaccionó: recogió antenas y periscopios, pero no pudo frenar el descenso del submarino, que se hundió hasta implosionar hacia los 750 metros.",
+        "Esa falta de claridad, deja la puerta abierta a dos hipótesis en el estudio : una colisión con un buque no identificado, que habría arrancado la cúpula del esnórquel mientras La Minerve se sumergía en plena tempestad, o que esa cúpula no se cerrara. En ambos casos habría entrado mucha agua. Sea como fuere, lo más probable es que se sucedieran una cadena de dos o tres incidente en un corto espacio de tiempo, siempre según este análisis.",
+        "Hay que mencionar también que la meteorología tampoco acompañó el día del incidente. Se reportaron fuertes vientos en la zona y un estado en la mar bastante complicado. Y aunque no se sabe si el temporal contribuyó directamente al hundimiento, sí formó parte de las difíciles condiciones en las que se desarrollaron los últimos momentos de La Minerve."
       ],
-      "full_voice_script": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros. Noticia publicada por Xataka. El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico. El Google Pixel 10a es un móvil de gama media que destaca principalmente por su apartado fotográfico, sobre todo en lo relacionado con su software. Pero también lo hace por ser un smartphone compacto al contar con una pantalla de 6,3 pulgadas . Su panel pOLED ofrece una resolución Full HD+ , además de un brillo máximo de 2.000 nits y una tasa de refresco de hasta 120 Hz. Quizás no sea el móvil más potente de Google al contar con el procesador Google Tensor G4, pero sí que ofrece un buen rendimiento en el día a día y estará actualizado durante siete años a contar desde la fecha de su lanzamiento (2026). Incorpora una batería de 5.100 mAh que soporta tanto carga rápida de 30W como carga inalámbrica de 10W. Ofrece resistencia al agua y al polvo gracias a su certificación IP68 , cuenta con lector de huellas bajo la pantalla y además monta un sensor principal de 48 MP con zoom x8. 💡 CÓMPRALO SI... Buscas un móvil pequeño con buena pantalla, que vaya a estar actualizado durante muchos años y que cuente con un solvente apartado fotográfico para el precio que tiene ahora mismo. ⛔ NO LO COMPRES SI... Quieres guardar muchas fotos, pero sobre todo muchos vídeos, en local, ya que los 128 GB se te pueden quedar muy justitos en poco tiempo.",
-      "image": "https://i.blogs.es/185de0/google-pixel-10a/840_560.jpeg",
+      "full_voice_script": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día. Noticia publicada por Xataka. Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron. Sin embargo, los familiares de los fallecidos no perdieron la esperanza y en 2019 lograron que Macron desclasificara el expediente y reactivara la operación . Esta vez, la búsqueda fue un éxito. Gracias, en una parte, a una pista que estuvo ahí desde el primer día del incidente. No se miró en el lugar correcto. El 21 de julio de 2019, el buque Seabed Constructor, de la empresa de robótica marina Ocean Infinity , localizó los restos de La Minerve a 2.235 metros de profundidad, al sur de Tolón, al cabo de cuatro días de búsqueda, confirmando que hasta entonces las labores de rastreo se habían guiado por unos datos que situaban el hundimiento en una zona equivocada, el \"punto Rocard\", calculada a partir del registro sísmico de la implosión, descartando otros sitios. Con el nuevo proceso de búsqueda, se decidió recuperar entonces las grabaciones originales y se reprocesaron, lo que dio una zona probable en lugar de un punto único. Al cruzarla con otros indicios, con la corriente ligur y con la distancia máxima que pudo recorrer el submarino, la búsqueda se desplazó hacia el suroeste y allí lo encontraron. Hay que reconocer que en 1969 se llegó a sondear justo encima del pecio sin detectarlo: a esa profundidad los instrumentos eran imprecisos y los sondeos se espaciaban cada vez más al alejarse del punto Rocard. Pero, ¿qué provocó el hundimiento? Según el análisis publicado en la Revue Maritime, las imágenes del pecio excluyen la avería del timón de profundidad trasero, que era la hipótesis oficial de 1968. Tampoco se hallaron rastros de incendio. Sí muestras que la tripulación reaccionó: recogió antenas y periscopios, pero no pudo frenar el descenso del submarino, que se hundió hasta implosionar hacia los 750 metros. Esa falta de claridad, deja la puerta abierta a dos hipótesis en el estudio : una colisión con un buque no identificado, que habría arrancado la cúpula del esnórquel mientras La Minerve se sumergía en plena tempestad, o que esa cúpula no se cerrara. En ambos casos habría entrado mucha agua. Sea como fuere, lo más probable es que se sucedieran una cadena de dos o tres incidente en un corto espacio de tiempo, siempre según este análisis. Hay que mencionar también que la meteorología tampoco acompañó el día del incidente. Se reportaron fuertes vientos en la zona y un estado en la mar bastante complicado. Y aunque no se sabe si el temporal contribuyó directamente al hundimiento, sí formó parte de las difíciles condiciones en las que se desarrollaron los últimos momentos de La Minerve.",
+      "image": "https://i.blogs.es/79937a/en-1968-francia-perdio-un-submarino-con-52-hombres.-51-anos-despues-la-pista-para-encontrarlo-la-tenian-delante-desde-el-primer-dia/1024_2000.jpeg",
       "source": "Xataka",
-      "link": "https://www.xataka.com/seleccion/cyber-monday-buena-ocasion-para-comprar-este-google-pixel-400-euros",
-      "published": "2026-11-30T15:46:21+01:00"
+      "link": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
+      "published": "2026-12-07T15:30:23+01:00"
     },
     {
       "id": "news_5",
-      "title": "Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\"",
-      "summary": "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo .",
-      "voice_extra": "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo .",
+      "title": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación",
+      "summary": "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación.",
+      "voice_extra": "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación.",
       "full_paragraphs": [
-        "Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid.",
-        "El vinagre como ejemplo . Adrià centró la crítica en los hoteles de categoría superior y la resumió con un ejemplo que se entiende a la primera: “No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles. Que haya vinagre de Módena... ¿Tú te imaginas que en un hotel italiano hubiera vinagre de Jerez? Vamos, ni en películas”.",
-        "Y es que el cocinero plantea el asunto dándole la vuelta: del mismo modo que en un hotel italiano no tendría cabida un vinagre de Jerez, tampoco entiende que en uno español el elegido sea el de Módena en lugar de un producto de la despensa local.",
-        "También con tres estrellas . Eso sí, su reflexión no se limita a los hoteles de lujo. Adrià también asegura que le interesa más “que en los hoteles de tres estrellas se desayune muy bien, se come bien, dentro del precio”, porque, en sus palabras, eso “es lo que hace un país”. Por lo tanto, lo que reclama es una calidad acorde con lo que se paga, sea cual sea la categoría del establecimiento.",
-        "Un premio a la trayectoria . Adrià acudió al foro para recoger el Turium Connecting Excellence Award 2026 , un galardón que en ediciones anteriores recibieron Antonio Banderas y Sara Baras “por su contribución a la proyección internacional del talento, la cultura y la excelencia españolas”, tal y como explica la propia organización. En el caso del cocinero, el mismo Turium destaca una carrera que “ha convertido la creatividad, el conocimiento y la excelencia en motores de transformación”.",
-        "Ese recorrido está ligado a elBulli, el restaurante de Cala Montjoi que Adrià dirigió junto a Juli Soler, y que cerró sus puertas el 30 de julio de 2011 para convertirse en elBullifoundation . Desde entonces, el chef ha vivido una etapa centrada en “la investigación, la divulgación y la gestión del conocimiento”."
+        "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación. Y es que el 1 de enero de 2027 se cierra el calendario transitorio que lleva desde 2013 retrasando poco a poco la edad de retiro, y lo que decidirá si te jubilas a los 65 o a los 67 pasará a ser el tiempo que hayas cotizado.",
+        "Las dos edades que quedan . A partir del año que viene el sistema se queda con dos referencias fijas, tal y como recoge la tabla de edades de la Seguridad Social : quien acredite 38 años y 6 meses cotizados podrá jubilarse a los 65, mientras que quien no llegue a ese periodo se jubilará a los 67 años.",
+        "Pero hasta el 31 de diciembre de 2026 sigue vigente el calendario actual, que permite jubilarse a los 65 con 38 años y 3 meses cotizados, mientras que quien no los reúne tiene que esperar hasta los 66 años y 10 meses.",
+        "Quién cae a cada lado . Los nacidos en 1961 cumplen 65 años en 2026, de modo que si a esa edad ya suman 38 años y 3 meses cotizados pueden jubilarse con las condiciones actuales. Pero los que hayan nacido de 1962 en adelante ya tendrán el sistema definitivo que comienza en 2027. Entonces, para saber cuándo te jubilas simplemente tendrás que mirar tu vida laboral.",
+        "Misma quinta, distinta fecha . Esto hace que dos personas nacidas el mismo año acaben jubilándose con edades diferentes, porque la carrera laboral y los años cotizados pesan más que el año de nacimiento. Quien empezó a cotizar muy joven puede llegar a los 65 con los 38 años y 6 meses superados con margen, mientras que alguien de su misma quinta que se incorporó más tarde al mercado laboral o tuvo periodos sin cotizar puede quedarse por debajo y tener que esperar hasta dos años.",
+        "Vamos, que la jubilación a los 65 no desaparece en 2027, simplemente queda reservada para quienes cumplan el periodo de cotización exigido, y los 67 pasan a ser la referencia para el resto."
       ],
-      "full_voice_script": "Ferran Adrià, chef: \"No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles\". Noticia publicada por Genbeta. Ferran Adrià no entiende que los bufés de desayuno de los hoteles españoles de cuatro y cinco estrellas estén llenos de productos que no son de aquí, y lo dijo durante el Foro Internacional Turium celebrado el pasado junio en la sede de Vocento en Madrid. El vinagre como ejemplo . Adrià centró la crítica en los hoteles de categoría superior y la resumió con un ejemplo que se entiende a la primera: “No entiendo cómo en hoteles de cuatro o cinco estrellas, en el desayuno, la mayoría de los productos no son españoles. Que haya vinagre de Módena... ¿Tú te imaginas que en un hotel italiano hubiera vinagre de Jerez? Vamos, ni en películas”. Y es que el cocinero plantea el asunto dándole la vuelta: del mismo modo que en un hotel italiano no tendría cabida un vinagre de Jerez, tampoco entiende que en uno español el elegido sea el de Módena en lugar de un producto de la despensa local. También con tres estrellas . Eso sí, su reflexión no se limita a los hoteles de lujo. Adrià también asegura que le interesa más “que en los hoteles de tres estrellas se desayune muy bien, se come bien, dentro del precio”, porque, en sus palabras, eso “es lo que hace un país”. Por lo tanto, lo que reclama es una calidad acorde con lo que se paga, sea cual sea la categoría del establecimiento. Un premio a la trayectoria . Adrià acudió al foro para recoger el Turium Connecting Excellence Award 2026 , un galardón que en ediciones anteriores recibieron Antonio Banderas y Sara Baras “por su contribución a la proyección internacional del talento, la cultura y la excelencia españolas”, tal y como explica la propia organización. En el caso del cocinero, el mismo Turium destaca una carrera que “ha convertido la creatividad, el conocimiento y la excelencia en motores de transformación”. Ese recorrido está ligado a elBulli, el restaurante de Cala Montjoi que Adrià dirigió junto a Juli Soler, y que cerró sus puertas el 30 de julio de 2011 para convertirse en elBullifoundation . Desde entonces, el chef ha vivido una etapa centrada en “la investigación, la divulgación y la gestión del conocimiento”.",
-      "image": "https://i.blogs.es/8e8e5b/retrato-de-chef-en-interior-moderno/1024_2000.png",
+      "full_voice_script": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación. Noticia publicada por Genbeta. Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación. Y es que el 1 de enero de 2027 se cierra el calendario transitorio que lleva desde 2013 retrasando poco a poco la edad de retiro, y lo que decidirá si te jubilas a los 65 o a los 67 pasará a ser el tiempo que hayas cotizado. Las dos edades que quedan . A partir del año que viene el sistema se queda con dos referencias fijas, tal y como recoge la tabla de edades de la Seguridad Social : quien acredite 38 años y 6 meses cotizados podrá jubilarse a los 65, mientras que quien no llegue a ese periodo se jubilará a los 67 años. Pero hasta el 31 de diciembre de 2026 sigue vigente el calendario actual, que permite jubilarse a los 65 con 38 años y 3 meses cotizados, mientras que quien no los reúne tiene que esperar hasta los 66 años y 10 meses. Quién cae a cada lado . Los nacidos en 1961 cumplen 65 años en 2026, de modo que si a esa edad ya suman 38 años y 3 meses cotizados pueden jubilarse con las condiciones actuales. Pero los que hayan nacido de 1962 en adelante ya tendrán el sistema definitivo que comienza en 2027. Entonces, para saber cuándo te jubilas simplemente tendrás que mirar tu vida laboral. Misma quinta, distinta fecha . Esto hace que dos personas nacidas el mismo año acaben jubilándose con edades diferentes, porque la carrera laboral y los años cotizados pesan más que el año de nacimiento. Quien empezó a cotizar muy joven puede llegar a los 65 con los 38 años y 6 meses superados con margen, mientras que alguien de su misma quinta que se incorporó más tarde al mercado laboral o tuvo periodos sin cotizar puede quedarse por debajo y tener que esperar hasta dos años. Vamos, que la jubilación a los 65 no desaparece en 2027, simplemente queda reservada para quienes cumplan el periodo de cotización exigido, y los 67 pasan a ser la referencia para el resto.",
+      "image": "https://i.blogs.es/d8df6e/james-hose-jr-6d58t6uzt5m-unsplash/1024_2000.jpeg",
       "source": "Genbeta",
-      "link": "https://www.genbeta.com/actualidad/ferran-adria-chef-no-entiendo-como-hoteles-cuatro-cinco-estrellas-desayuno-mayoria-productos-no-espanoles",
-      "published": "2026-11-30T16:00:27+01:00"
+      "link": "https://www.genbeta.com/pensiones/cambio-oficial-pensiones-trabajadores-nacidos-1961-1965-deberan-prestar-atencion-a-su-edad-jubilacion",
+      "published": "2026-12-07T15:30:23+01:00"
     }
   ],
   "vip_hack_of_the_week": {
-    "tag": "Secreto de IA & Celular",
-    "title": "Cómo activar el Modo Ultra-Velocidad de Red DNS Privado sin instalar apps",
-    "body": "Entra en Ajustes > Conexiones > Más ajustes de conexión > DNS Privado y escribe 'dns.adguard.com' o 'one.one.one.one'. Tu teléfono resolverá páginas y juegos hasta un 35% más rápido y bloqueará rastreadores pesados automáticamente."
+    "tag": "Truco Oculto WhatsApp",
+    "title": "Enviar fotos y videos en calidad 4K original sin que WhatsApp los pixele",
+    "body": "Antes de enviar cualquier foto o video, toca el botón 'HD' arriba en el editor, o adjúntalo como 'Documento' si quieres cero compresión. ¡La diferencia de nitidez es abismal!"
   },
   "weekly_jokes": [
-    "El que inventó 'Posponer alarma' sabía perfectamente lo que hacía. Le doy las gracias y las quejas.",
-    "El Wi-Fi de mi casa tiene tres rayitas de señal y aun así la página tarda una eternidad. Mucha actitud y poca conexión.",
-    "Actualización disponible: 2 GB. Mi almacenamiento: 40 MB. Mi paciencia: agotada.",
-    "Programador: 'En mi computadora funciona'.<br>Cliente: 'Pero en la mía no'.<br>Programador: 'Entonces te mando mi computadora'.",
-    "Instalé un antivirus tan potente que ahora mi computadora no deja pasar ni mis propios archivos.",
-    "La tía del grupo familiar: 'Cuidado con el 5G'. La misma tía a las 5 a.m.: reenvía 45 bendiciones con fotos de flores.",
-    "Yo: 'Voy a usar el teléfono 5 minutos'. El teléfono, 2 horas después: 'Hola de nuevo'.",
-    "Mi contraseña tiene mayúsculas, números y símbolos... y aun así soy el único que no se la sabe.",
-    "Dicen que el dinero no da la felicidad, pero tener 100% de batería a las 11 de la noche se le parece muchísimo.",
-    "Mi laptop tiene 47 pestañas abiertas y yo solo recuerdo por qué abrí dos."
+    "— Hijo, ¿por qué llevas tanto tiempo en el teléfono?<br>— Estudiando, mamá.<br>— ¿Y por qué es un video de gatos?<br>— Biología felina avanzada.",
+    "Mi modo 'No molestar' lleva activado desde 2021. A veces alguien se acuerda de mí por correo.",
+    "Descargué una app para meditar. Me desconecté tan bien que olvidé abrirla.",
+    "Mi cámara frontal es muy honesta; por eso le dejé de hablar.",
+    "El GPS dijo 'a 200 metros gire a la derecha'. Doblé a la derecha. Ahora vivo en un campo de maíz.",
+    "— Tengo una idea genial para una app.<br>— ¿Cuál?<br>— Una que avise cuando el vecino cambie la clave del Wi-Fi.",
+    "El corrector automático tiene vida propia: escribo 'llego en cinco' y envía 'llevo un cinco en matemática'.",
+    "Antes uno buscaba pareja; ahora busca un enchufe. Y a veces el segundo aparece primero.",
+    "Mi hijo me explicó qué es un meme. Llevo tres semanas explicándoselo a mi familia y nadie se ríe.",
+    "Mi compu hace un ruido como de avión despegando. Dice el técnico que es normal: 'está pensando muy fuerte'."
   ],
   "weekly_truths": [
     {
-      "emoji": "🛒",
-      "color": "emerald",
-      "title": "Compras por Internet",
-      "body": "<strong>En la foto:</strong> Camiseta ajustada estilo cyberpunk.<br><strong>Lo que llega:</strong> Un mantel de cocina transparente con dos huecos para los brazos."
+      "emoji": "🔋",
+      "color": "pink",
+      "title": "El Milagro del 1%",
+      "body": "Mi teléfono con <strong>99%</strong>: se descarga en un parpadeo si abro Instagram.<br>Mi teléfono con <strong>1%</strong>: aguanta 3 horas, 2 llamadas de emergencia y una alarma."
     },
     {
-      "emoji": "📱",
-      "color": "blue",
-      "title": "La Pantalla Rota",
-      "body": "Nivel 1: una rajadura pequeña.<br>Nivel 2: 'ya me acostumbré'.<br>Nivel 3: lees el mensaje en forma de rompecabezas."
+      "emoji": "🔔",
+      "color": "pink",
+      "title": "Notificaciones",
+      "body": "<strong>Importante:</strong> 1 mensaje de tu jefe.<br><strong>Urgentísimo:</strong> 47 avisos de apps que no recuerdas haber instalado."
     },
     {
-      "emoji": "💻",
-      "color": "cyan",
-      "title": "La Regla de las Pestañas",
-      "body": "Una pestaña para trabajar. Cuarenta y seis para 'leer luego'. Cero lecturas posteriores."
+      "emoji": "🔌",
+      "color": "amber",
+      "title": "El Cargador Sagrado",
+      "body": "Todos tenemos <strong>un</strong> cargador que sí funciona. Se presta con ceremonia y se devuelve bajo juramento."
     },
     {
-      "emoji": "🤖",
+      "emoji": "🧑‍💻",
       "color": "purple",
-      "title": "La IA: Expectativa vs Realidad",
-      "body": "<strong>La gente:</strong> <em>\"La IA va a dominar el mundo con robots asesinos...\"</em><br><strong>La IA en la vida real:</strong> Dibuja personas con 7 dedos en una mano y confunde un chihuahua con un muffin."
+      "title": "Soporte Técnico",
+      "body": "—¿Ya lo apagó y lo volvió a encender?<br>—Sí.<br>—¿Seguro?<br>—...<strong>Ahora sí</strong>. Y funciona. Nadie sabe por qué."
     }
   ],
   "game_layout": {
@@ -247,7 +247,7 @@
   ],
   "seo": {
     "title": "ByteZone Arcade | Juegos Gratis, Ranking Semanal y Noticias de IA",
-    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 %…",
+    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
     "keywords": [
       "juegos arcade online gratis",
       "juegos sin descargar",
@@ -261,35 +261,35 @@
       "mini juegos para Telegram",
       "juegos para celular",
       "retos entre amigos",
-      "gpt-6",
+      "claude",
       "chatgpt",
-      "obsidian",
-      "xbox",
-      "asha",
-      "sharma",
-      "pronto",
-      "cyber"
+      "apple",
+      "watch",
+      "openai",
+      "poincaré",
+      "arturo",
+      "pérez-reverte"
     ],
     "trending_terms": [
-      "GPT-6",
+      "Claude",
       "ChatGPT",
-      "Obsidian",
-      "Xbox",
-      "Asha",
-      "Sharma",
-      "Pronto",
-      "Cyber"
+      "Apple",
+      "Watch",
+      "OpenAI",
+      "Poincaré",
+      "Arturo",
+      "Pérez-Reverte"
     ],
-    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
-    "lastmod": "2026-11-30"
+    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Claude-en-el-Apple-Watch.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
+    "lastmod": "2026-12-07"
   },
   "promo_kit": {
     "whatsapp_status": [
       "🎮 Torneo semanal nuevo en ByteZone: ranking reiniciado, ¡todos empiezan de cero! ⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo? Juega gratis 👉 https://megabotp2p.github.io/bytezone/",
-      "🏆 Campeones de la semana pasada → Neon Stacker Pro: RATG (48 pisos) | Test de Reflejos: Adrian el bueno (44 ms)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
-      "🤖 Noticia IA de la semana: Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
+      "🏆 Campeones de la semana pasada → Neon Stacker Pro: ***** (16 pisos)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
+      "🤖 Noticia IA de la semana: Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
     ],
-    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #GPT6 #ChatGPT #Obsidian",
+    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Claude #ChatGPT #Apple",
     "hashtags": [
       "#juegosgratis",
       "#arcade",
@@ -298,25 +298,20 @@
       "#IA",
       "#tecnologia",
       "#telegram",
-      "#GPT6",
+      "#Claude",
       "#ChatGPT",
-      "#Obsidian"
+      "#Apple"
     ],
     "challenge_lines": [
       "⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo?",
       "🏗️ Récord de Neon Stacker: 48 pisos (RATG). ¿Llegas más alto?"
     ],
-    "last_week_champions_text": "🏆 Campeones de la semana pasada → Neon Stacker Pro: RATG (48 pisos) | Test de Reflejos: Adrian el bueno (44 ms)"
+    "last_week_champions_text": "🏆 Campeones de la semana pasada → Neon Stacker Pro: ***** (16 pisos)"
   },
   "last_week_champions": {
     "stacker": {
-      "name": "RATG",
-      "score": 48,
-      "country": "VE"
-    },
-    "reflex": {
-      "name": "Adrian el bueno",
-      "score": 44,
+      "name": "*****",
+      "score": 16,
       "country": "VE"
     }
   },
@@ -338,8 +333,8 @@
     }
   },
   "agent_report": {
-    "generated_at": "2026-11-30T11:10:38.657917-04:00",
-    "week_id": "W2026-11-30",
+    "generated_at": "2026-12-07T10:59:37.926607-04:00",
+    "week_id": "W2026-12-07",
     "traffic_status": "bajo",
     "traffic": {
       "devices_7d": 0,
@@ -381,7 +376,7 @@
     "actions": [
       "Noticias renovadas: 5 historias nuevas (se evitaron los titulares de la semana anterior).",
       "Humor renovado: 10 chistes y 4 'verdades tech' nuevas.",
-      "SEO: meta-tags actualizados con palabras clave de la semana (GPT-6, ChatGPT, Obsidian, Xbox, Asha), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
+      "SEO: meta-tags actualizados con palabras clave de la semana (Claude, ChatGPT, Apple, Watch, OpenAI), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
       "Kit de promoción listo (textos para WhatsApp/Telegram/redes con los récords actuales).",
       "Telegram: sin token/chat configurados (envío automático desactivado).",
       "Sin rotación: 0 partidas registradas en 7 días (se necesitan 30 para rotar titulares automáticamente). Todos los juegos siguen disponibles entre Portada y Baúl.",
