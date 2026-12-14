@@ -1,8 +1,8 @@
 {
   "version": 14,
-  "week_id": "W2026-12-07",
-  "updated_at": "2026-12-07T10:59:37.926607-04:00",
-  "updated_human": "07/12/2026",
+  "week_id": "W2026-12-14",
+  "updated_at": "2026-12-14T16:40:09.721788-04:00",
+  "updated_human": "14/12/2026",
   "agent_status": {
     "name": "Agente CEO & SEO ByteZone",
     "mode": "Autónomo (Lunes + monitoreo de telemetría cada 6 h)",
@@ -10,7 +10,7 @@
     "vault_games_count": 2
   },
   "video_reel": {
-    "title": "ByteZone TV • Noticiero IA (W2026-12-07)",
+    "title": "ByteZone TV • Noticiero IA (W2026-12-14)",
     "subtitle": "5 Noticias Completas con Imagen + Voz IA + Lectura Completa",
     "duration_label": "5 Noticias",
     "scenes": [
@@ -19,11 +19,11 @@
         "news_index": 0,
         "badge": "NOTICIA #1 • IA & FUTURO",
         "icon": "🤖",
-        "headline": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
-        "subtext": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
-        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Claude-en-el-Apple-Watch.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
+        "headline": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
+        "subtext": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
+        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
         "source": "Hipertextual IA",
-        "voice_script": "Noticia número 1: Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch. Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 1: Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA. Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-cyan-600 to-blue-900",
         "is_vip_hook": false
       },
@@ -32,11 +32,11 @@
         "news_index": 1,
         "badge": "NOTICIA #2 • INNOVACIÓN",
         "icon": "🚀",
-        "headline": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
-        "subtext": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub .",
-        "image": "https://i.blogs.es/a8ab39/esfera-iridiscente-con-red-neuronal/1024_2000.jpeg",
+        "headline": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+        "subtext": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
+        "image": "https://i.blogs.es/c63eeb/yann-lecunn-y-jordan/1024_2000.jpeg",
         "source": "Xataka IA & Tech",
-        "voice_script": "Noticia número 2: OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA. El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub . Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 2: \"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei. Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-purple-600 to-indigo-900",
         "is_vip_hook": false
       },
@@ -45,11 +45,11 @@
         "news_index": 2,
         "badge": "NOTICIA #3 • TENDENCIA GLOBAL",
         "icon": "⚡",
-        "headline": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”",
-        "subtext": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial .",
-        "image": "https://i.blogs.es/db0566/arturo-perez-reverte/1024_2000.png",
+        "headline": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
+        "subtext": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
+        "image": "https://i.blogs.es/c1caad/ia-trabajo-ayuda/1024_2000.jpeg",
         "source": "Genbeta IA",
-        "voice_script": "Noticia número 3: Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”. Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial . Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 3: Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores. En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-pink-600 to-rose-900",
         "is_vip_hook": false
       },
@@ -58,11 +58,11 @@
         "news_index": 3,
         "badge": "NOTICIA #4 • IMPACTO TECH",
         "icon": "🧠",
-        "headline": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
-        "subtext": "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron.",
-        "image": "https://i.blogs.es/79937a/en-1968-francia-perdio-un-submarino-con-52-hombres.-51-anos-despues-la-pista-para-encontrarlo-la-tenian-delante-desde-el-primer-dia/1024_2000.jpeg",
+        "headline": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
+        "subtext": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares.",
+        "image": "https://i.blogs.es/bc3d2c/american-public-power-association-fm5_vcua-bc-unsplash/1024_2000.jpeg",
         "source": "Xataka",
-        "voice_script": "Noticia número 4: En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día. Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 4: España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red. Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-emerald-600 to-teal-900",
         "is_vip_hook": false
       },
@@ -71,11 +71,11 @@
         "news_index": 4,
         "badge": "NOTICIA #5 • CIERRE SEMANAL",
         "icon": "🔥",
-        "headline": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación",
-        "subtext": "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación.",
-        "image": "https://i.blogs.es/d8df6e/james-hose-jr-6d58t6uzt5m-unsplash/1024_2000.jpeg",
+        "headline": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen",
+        "subtext": "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda.",
+        "image": "https://i.blogs.es/cfcfa3/luces-led-coche/1024_2000.jpeg",
         "source": "Genbeta",
-        "voice_script": "Noticia número 5: Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación. Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
+        "voice_script": "Noticia número 5: Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen. Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
         "bg_gradient": "from-amber-500 to-orange-900",
         "is_vip_hook": true
       }
@@ -84,141 +84,141 @@
   "weekly_news": [
     {
       "id": "news_1",
-      "title": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
-      "summary": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
-      "voice_extra": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
+      "title": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
+      "summary": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
+      "voice_extra": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
       "full_paragraphs": [
-        "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz.",
-        "Lo más curioso de este anuncio es que Claude se ha adelantado a ChatGPT a la hora de lanzar una app para el Apple Watch. Esto sorprende, considerando la alianza que OpenAI firmó con Apple para integrar su IA en los sistemas operativos de la compañía. Claro que la relación entre los de Cupertino y la startup de inteligencia artificial se ha enfriado de forma notoria, con conflictos legales de por medio, pero no deja de ser un caso bastante llamativo.",
-        "La app de Claude para Apple Watch permite conversar con el chatbot a través de su modo de voz . Asimismo, incluye el historial de las conversaciones previas con la IA, pudiendo retomar cualquiera de estas con sus correspondientes contextos. También hay opciones para cambiar la voz del bot, como también la velocidad y el idioma. Asimismo, se pueden manejar permisos y aceptar o rechazar acciones desde el reloj.",
-        "Es importante mencionar que Claude se puede usar desde el Apple Watch tanto con el plan gratuito como con cualquiera de las suscripciones de pago que ofrece Anthropic. Los desarrolladores de la IA indican que la app puede configurarse para leer el calendario y los recordatorios, como también para ver la ubicación del reloj.",
-        "La app de Claude está disponible para todos los Apple Watch compatibles con iOS 26 o superior . Esto significa que se puede usar con un Apple Watch Series 6, Apple Watch Ultra o Apple Watch SE 2 o modelos más recientes.",
-        "Para usar Claude desde el smartwatch de Apple es necesario descargar la versión más reciente de la app del chatbot para iPhone. Una vez que esta se encuentra instalada, aparece automáticamente en el Apple Watch, o se puede descargar desde la app de Watch en el móvil."
+        "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. A diferencia de la versión habitual, que responde preguntas y te ayuda a encontrar cosas, esta variante puede trabajar en segundo plano.",
+        "De acuerdo con una publicación en su blog , Gemini Agent combina conversación, automatización y acceso a los servicios de Google en una única experiencia. En lugar de abrir un nuevo chat para cada tarea, el agente funciona dentro de una conversación persistente en donde recuerda el contexto y puede trabajar en tareas iniciadas anteriormente. Google pone como ejemplo consultar el horario de un museo y pedirle a la IA que busque entradas mientras el usuario sigue con sus actividades del día.",
+        "Para conseguirlo, el agente aprovecha la información disponible en los servicios de Google , como Gmail, Calendario, Drive o Fotos. Gemini Agent hace uso de la inteligencia personal (o Ayuda Personalizada ), una función que permite al modelo conectarse con diferentes aplicaciones y servicios que utilizan tu cuenta para obtener más contexto sobre tus gustos. Una vez que se habilita, Gemini entenderá mejor la agenda, planes pendientes y preferencias personales.",
+        "Uno de los pilares del nuevo Gemini Agent es su carácter proactivo . Si bien la IA de Google ya había comenzado a dar sus primeros pasos en este campo a mediados de año , el agente lleva las funciones al siguiente nivel. La tecnológica afirma que Gemini puede generar resúmenes personalizados con prioridades , actualizaciones de correo o calendario y gestionar conflictos de agenda cada mañana. El agente también avisará cuando detecte situaciones que requieran la atención del usuario , como una factura sin pagar o mensajes urgentes.",
+        "En el caso del funcionamiento, Gemini Agent puede ejecutar tareas como investigar productos en la web, preparar borradores de correo electrónico, añadir eventos al calendario o realizar búsquedas complejas sin que el usuario tenga que saltar entre múltiples aplicaciones. En ciertos casos, la IA puede iniciar sesión con las credenciales del usuario y realizar una compra mediante Google Pay , aunque estos escenarios requerirán mayor atención para evitar alguna sorpresa desagradable.",
+        "Google menciona que estas acciones se ejecutan en máquinas virtuales seguras y aisladas dentro de Google Cloud. Gemini Agent no tendrá luz verde para ejecutar todas las tareas , ya que habrá algunas que requieran la aprobación del usuario mediante un toque o comando de voz. En todos los casos es posible mirar lo que hace el agente e intervenir o tomar el control manual si se considera necesario."
       ],
-      "full_voice_script": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch. Noticia publicada por Hipertextual IA. Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar con este de forma fácil y usando la voz. Lo más curioso de este anuncio es que Claude se ha adelantado a ChatGPT a la hora de lanzar una app para el Apple Watch. Esto sorprende, considerando la alianza que OpenAI firmó con Apple para integrar su IA en los sistemas operativos de la compañía. Claro que la relación entre los de Cupertino y la startup de inteligencia artificial se ha enfriado de forma notoria, con conflictos legales de por medio, pero no deja de ser un caso bastante llamativo. La app de Claude para Apple Watch permite conversar con el chatbot a través de su modo de voz . Asimismo, incluye el historial de las conversaciones previas con la IA, pudiendo retomar cualquiera de estas con sus correspondientes contextos. También hay opciones para cambiar la voz del bot, como también la velocidad y el idioma. Asimismo, se pueden manejar permisos y aceptar o rechazar acciones desde el reloj. Es importante mencionar que Claude se puede usar desde el Apple Watch tanto con el plan gratuito como con cualquiera de las suscripciones de pago que ofrece Anthropic. Los desarrolladores de la IA indican que la app puede configurarse para leer el calendario y los recordatorios, como también para ver la ubicación del reloj. La app de Claude está disponible para todos los Apple Watch compatibles con iOS 26 o superior . Esto significa que se puede usar con un Apple Watch Series 6, Apple Watch Ultra o Apple Watch SE 2 o modelos más recientes. Para usar Claude desde el smartwatch de Apple es necesario descargar la versión más reciente de la app del chatbot para iPhone. Una vez que esta se encuentra instalada, aparece automáticamente en el Apple Watch, o se puede descargar desde la app de Watch en el móvil.",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Claude-en-el-Apple-Watch.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
+      "full_voice_script": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA. Noticia publicada por Hipertextual IA. Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. A diferencia de la versión habitual, que responde preguntas y te ayuda a encontrar cosas, esta variante puede trabajar en segundo plano. De acuerdo con una publicación en su blog , Gemini Agent combina conversación, automatización y acceso a los servicios de Google en una única experiencia. En lugar de abrir un nuevo chat para cada tarea, el agente funciona dentro de una conversación persistente en donde recuerda el contexto y puede trabajar en tareas iniciadas anteriormente. Google pone como ejemplo consultar el horario de un museo y pedirle a la IA que busque entradas mientras el usuario sigue con sus actividades del día. Para conseguirlo, el agente aprovecha la información disponible en los servicios de Google , como Gmail, Calendario, Drive o Fotos. Gemini Agent hace uso de la inteligencia personal (o Ayuda Personalizada ), una función que permite al modelo conectarse con diferentes aplicaciones y servicios que utilizan tu cuenta para obtener más contexto sobre tus gustos. Una vez que se habilita, Gemini entenderá mejor la agenda, planes pendientes y preferencias personales. Uno de los pilares del nuevo Gemini Agent es su carácter proactivo . Si bien la IA de Google ya había comenzado a dar sus primeros pasos en este campo a mediados de año , el agente lleva las funciones al siguiente nivel. La tecnológica afirma que Gemini puede generar resúmenes personalizados con prioridades , actualizaciones de correo o calendario y gestionar conflictos de agenda cada mañana. El agente también avisará cuando detecte situaciones que requieran la atención del usuario , como una factura sin pagar o mensajes urgentes. En el caso del funcionamiento, Gemini Agent puede ejecutar tareas como investigar productos en la web, preparar borradores de correo electrónico, añadir eventos al calendario o realizar búsquedas complejas sin que el usuario tenga que saltar entre múltiples aplicaciones. En ciertos casos, la IA puede iniciar sesión con las credenciales del usuario y realizar una compra mediante Google Pay , aunque estos escenarios requerirán mayor atención para evitar alguna sorpresa desagradable. Google menciona que estas acciones se ejecutan en máquinas virtuales seguras y aisladas dentro de Google Cloud. Gemini Agent no tendrá luz verde para ejecutar todas las tareas , ya que habrá algunas que requieran la aprobación del usuario mediante un toque o comando de voz. En todos los casos es posible mirar lo que hace el agente e intervenir o tomar el control manual si se considera necesario.",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "source": "Hipertextual IA",
-      "link": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
-      "published": "2026-12-02T13:56:37+00:00"
+      "link": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+      "published": "2026-12-14T18:56:34+00:00"
     },
     {
       "id": "news_2",
-      "title": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
-      "summary": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub .",
-      "voice_extra": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub .",
+      "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+      "summary": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
+      "voice_extra": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
       "full_paragraphs": [
-        "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub . Según la prestigiosa revista académica Nature, de ser cierto, estaríamos ante uno de los mayores problemas que la IA ha resuelto este año, junto a la hipótesis de Riemann y el desafío de Navier-Stokes .",
-        "Qué dice, en pocas palabras . Esta conjetura de topología propuesta en 1904 plantea si, en cuatro dimensiones, todo objeto con la forma básica de una esfera es en realidad la esfera normal cuando solo se permiten transformaciones suaves, sin pliegues. OpenAI afirma que no.",
-        "Según OpenAI, su IA construyó infinitos espacios de cuatro dimensiones que parecen esferas, pero que no se pueden transformar unos en otros sin crear pliegues. O lo que es lo mismo, serían esferas exóticas, diferentes a las esferas normales. El artículo principal distingue esas esferas con una herramienta de teoría de nudos que Mikhail Khovanov desarrolló en los años 90. Según OpenAI, a este resultado se llega a través de dos rutas independientes.",
-        "Por qué importa . Porque la conjetura de Poincaré es uno de los grandes retos de las matemáticas: su versión original en 3D forma parte de los siete Problemas del Milenio planteados por el Clay Mathematics Institute , con un millón de dólares de premio. De hecho, esa la resolvió Perelman a principios de los 2000 (le dieron la medalla Fields por ello, aunque la rechazó ). La versión topológica de la conjetura en 4D se sabe que es cierta desde 1982 y el caso suave en 4D era el único que quedaba pendiente, precisamente la que OpenAI dice haber resuelto (spoiler: esta no opta al millón de euros, que tan bien le vendría a OpenAI ).",
-        "Si se confirma, estamos ante un hallazgo histórico para las matemáticas y también para la IA, ya que es mucho más que un problema de concurso: es un problema de matemática profunda que demostraría su potencial para la investigación abierta. Obviamente, no de la nada: sin ir más lejos, el matemático Ciprian Manolescu de Stanford explica para Nature que está emocionado porque la prueba de OpenAI aporta nuevas ideas, pero también porque se construye con parte de su investigación como base. Además, desplaza el cuello de botella: cada vez más, el reto no es solo generar pruebas, sino verificarlas y entenderlas.",
-        "Qué tiene de raro . Lo que llama la atención del artículo principal, titulado \" Exotic four-spheres detected by Khovanov homology \" es que no lo firma una persona, la autoría corre a cargo de OpenAI, son 177 páginas y se integra dentro de un repositorio que ya acumula 736 preprints (ojo, es jerga académica para los textos que aún no han sido publicados ni revisado por pares , esencial para una publicación). Según el pull request de GitHub, Lean y Comparator no se ejecutaron al prepararlo. ¿Qué significa esto? Que la prueba no pasó por las herramientas que verifican automáticamente que es correcta y que, en pocas palabras, demuestra lo que dice demostrar."
+        "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
+        "Michael I. Jordan, profesor de la Universidad de California en Berkeley, y Yann LeCun , ganador del Premio Turing 2018 , llevan casi cuarenta años investigando la IA y acusaron a ambos directivos de aprovechar ese trabajo en su propio beneficio. Ambos expertos mostraron su enfado por la hipocresía demostrada por Sam Altman, Dario Amodei y otros millonarios al frente de la IA, cuando por la mañana aseguraban que había que frenar el avance descontrolado de la IA , mientras por la tarde lanzaban un modelo de IA todavía más potente que el anterior.",
+        "Se han adueñado de un campo que no construyeron. En su intervención en la cumbre AI Frontiers Summit 2026 celebrada en París, el profesor Jordan respondió a preguntas de la prensa que: \"estamos bastante molestos con los titulares y con los Sam Altman y los Dario\", a los que describió como \"gente que no son líderes de opinión en nuestro campo, que han venido, se lo han llevado y lo han usado para sus propios fines\".",
+        "LeCun los considera puro marketing. Por su parte, Yann LeCun tiró de un tono más irónico y consideró que la actitud de los fundadores de OpenAI y Anthropic responde a \"la campaña de marketing más estúpida\" y parodió el discurso de Altman y Amodei durante los últimos meses: \"Sí, es una tecnología muy poderosa, pero existe el riesgo de que los mate a todos. Y tal vez incluso les quite el trabajo antes\".",
+        "Jordan cogió el testigo de su colega investigador y siguió con una pregunta que les ponía frente al espejo: \"¿Qué clase de disonancia cognitiva hace falta para levantarse por la mañana e ir a trabajar en algo, y por la noche beber y hablar del fin de la humanidad?\".",
+        "Yann LeCun, padrino de la IA: \"Si bloqueas una IA porque crees que es peligrosa, estás en el oscurantismo medieval\" Los equilibrios de Altman y Amodei . Tal y como señalan los expertos, tanto OpenAI como Anthropic llevan años avisando de los riesgos que implica desarrollar una IA sin la debida supervisión ética , al mientras sus empresas crecen a costa de lanzar modelos cada vez más capaces."
       ],
-      "full_voice_script": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA. Noticia publicada por Xataka IA & Tech. El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub . Según la prestigiosa revista académica Nature, de ser cierto, estaríamos ante uno de los mayores problemas que la IA ha resuelto este año, junto a la hipótesis de Riemann y el desafío de Navier-Stokes . Qué dice, en pocas palabras . Esta conjetura de topología propuesta en 1904 plantea si, en cuatro dimensiones, todo objeto con la forma básica de una esfera es en realidad la esfera normal cuando solo se permiten transformaciones suaves, sin pliegues. OpenAI afirma que no. Según OpenAI, su IA construyó infinitos espacios de cuatro dimensiones que parecen esferas, pero que no se pueden transformar unos en otros sin crear pliegues. O lo que es lo mismo, serían esferas exóticas, diferentes a las esferas normales. El artículo principal distingue esas esferas con una herramienta de teoría de nudos que Mikhail Khovanov desarrolló en los años 90. Según OpenAI, a este resultado se llega a través de dos rutas independientes. Por qué importa . Porque la conjetura de Poincaré es uno de los grandes retos de las matemáticas: su versión original en 3D forma parte de los siete Problemas del Milenio planteados por el Clay Mathematics Institute , con un millón de dólares de premio. De hecho, esa la resolvió Perelman a principios de los 2000 (le dieron la medalla Fields por ello, aunque la rechazó ). La versión topológica de la conjetura en 4D se sabe que es cierta desde 1982 y el caso suave en 4D era el único que quedaba pendiente, precisamente la que OpenAI dice haber resuelto (spoiler: esta no opta al millón de euros, que tan bien le vendría a OpenAI ). Si se confirma, estamos ante un hallazgo histórico para las matemáticas y también para la IA, ya que es mucho más que un problema de concurso: es un problema de matemática profunda que demostraría su potencial para la investigación abierta. Obviamente, no de la nada: sin ir más lejos, el matemático Ciprian Manolescu de Stanford explica para Nature que está emocionado porque la prueba de OpenAI aporta nuevas ideas, pero también porque se construye con parte de su investigación como base. Además, desplaza el cuello de botella: cada vez más, el reto no es solo generar pruebas, sino verificarlas y entenderlas. Qué tiene de raro . Lo que llama la atención del artículo principal, titulado \" Exotic four-spheres detected by Khovanov homology \" es que no lo firma una persona, la autoría corre a cargo de OpenAI, son 177 páginas y se integra dentro de un repositorio que ya acumula 736 preprints (ojo, es jerga académica para los textos que aún no han sido publicados ni revisado por pares , esencial para una publicación). Según el pull request de GitHub, Lean y Comparator no se ejecutaron al prepararlo. ¿Qué significa esto? Que la prueba no pasó por las herramientas que verifican automáticamente que es correcta y que, en pocas palabras, demuestra lo que dice demostrar.",
-      "image": "https://i.blogs.es/a8ab39/esfera-iridiscente-con-red-neuronal/1024_2000.jpeg",
+      "full_voice_script": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei. Noticia publicada por Xataka IA & Tech. Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran. Michael I. Jordan, profesor de la Universidad de California en Berkeley, y Yann LeCun , ganador del Premio Turing 2018 , llevan casi cuarenta años investigando la IA y acusaron a ambos directivos de aprovechar ese trabajo en su propio beneficio. Ambos expertos mostraron su enfado por la hipocresía demostrada por Sam Altman, Dario Amodei y otros millonarios al frente de la IA, cuando por la mañana aseguraban que había que frenar el avance descontrolado de la IA , mientras por la tarde lanzaban un modelo de IA todavía más potente que el anterior. Se han adueñado de un campo que no construyeron. En su intervención en la cumbre AI Frontiers Summit 2026 celebrada en París, el profesor Jordan respondió a preguntas de la prensa que: \"estamos bastante molestos con los titulares y con los Sam Altman y los Dario\", a los que describió como \"gente que no son líderes de opinión en nuestro campo, que han venido, se lo han llevado y lo han usado para sus propios fines\". LeCun los considera puro marketing. Por su parte, Yann LeCun tiró de un tono más irónico y consideró que la actitud de los fundadores de OpenAI y Anthropic responde a \"la campaña de marketing más estúpida\" y parodió el discurso de Altman y Amodei durante los últimos meses: \"Sí, es una tecnología muy poderosa, pero existe el riesgo de que los mate a todos. Y tal vez incluso les quite el trabajo antes\". Jordan cogió el testigo de su colega investigador y siguió con una pregunta que les ponía frente al espejo: \"¿Qué clase de disonancia cognitiva hace falta para levantarse por la mañana e ir a trabajar en algo, y por la noche beber y hablar del fin de la humanidad?\". Yann LeCun, padrino de la IA: \"Si bloqueas una IA porque crees que es peligrosa, estás en el oscurantismo medieval\" Los equilibrios de Altman y Amodei . Tal y como señalan los expertos, tanto OpenAI como Anthropic llevan años avisando de los riesgos que implica desarrollar una IA sin la debida supervisión ética , al mientras sus empresas crecen a costa de lanzar modelos cada vez más capaces.",
+      "image": "https://i.blogs.es/c63eeb/yann-lecunn-y-jordan/1024_2000.jpeg",
       "source": "Xataka IA & Tech",
-      "link": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
-      "published": "2026-12-07T12:30:00+00:00"
+      "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
+      "published": "2026-12-14T19:10:20+00:00"
     },
     {
       "id": "news_3",
-      "title": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”",
-      "summary": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial .",
-      "voice_extra": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial .",
+      "title": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
+      "summary": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
+      "voice_extra": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
       "full_paragraphs": [
-        "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial . Jorge Bustos ha recordado la polémica que han generado las novelas premiadas que han sido prácticamente escritas por estas herramientas. En este contexto de cambio, ha dicho: “Fui educado para un mundo que ya no existe hace muchísimo tiempo” .",
-        "En Herrera en COPE (28 de octubre de 2026) se presentaba “La hipótesis más peligrosa” . Pérez-Reverte ha comentado que él ve cómo se derrumba ese mundo con cierta “curiosidad científica” . Es decir, mira desde fuera el cambio que está teniendo lugar . También en el caso de su oficio de escritor.",
-        "Por ejemplo, cuando Bustos le pregunta sobre la IA, él responde: “Es el mundo que viene” . De nuevo habla de cómo el Occidente va hacia el caos y en eso también entra en juego la cuestión de la fiabilidad. Considera que esto es parte del proceso.",
-        "Defiende que hay que buscar la serenidad como método de supervivencia en este caos . Es algo que tiene que ver también con su experiencia y con su visión de la historia. Sabe lo que es otro momento histórico y eso le permite tener una visión de conjunto de los cambios que están teniendo lugar. Ha sido reportero de guerra y ha vivido situaciones extremas, por lo que sabe cómo mantener la calma en momentos de cambio.",
-        "En la entrevista con Jorge Bustos habla de cómo está viendo cómo ocurre todo. Como en los últimos tiempos de Troya, Roma y Bizancio, reconoce que hay un mecanismo histórico similar . No es algo que le sirva de consuelo. Al contrario, le parece triste e interesante.",
-        "También se habló de los videojuegos . Un formato narrativo que en alguna ocasión hemos comentado, para Pérez-Reverte es interesante porque pasa de la contemplación a la participación."
+        "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. La compañía mantuvo esta prohibición durante dos años, hasta que en junio de 2025 permitió a sus empleados recurrir a ellas siempre que contasen con una autorización.",
+        "Uno de sus programadores tenía entre sus tareas adaptar el software a la normativa Verifactu. Ante los retrasos en la entrega del proyecto, el 15 de julio de 2025 la empresa decidió consultar el historial de navegación de los tres meses anteriores de su ordenador corporativo para comprobar a qué estaba dedicando su jornada laboral.",
+        "La empresa descubrió que el trabajador había dedicado parte de su jornada a realizar trabajos ajenos a la compañía, además de gestionar compras personales. Como recoge Mundo Deportivo , entre enero y mayo de 2025 también había utilizado herramientas de inteligencia artificial.",
+        "Tras ser despedido, el programador acudió a los tribunales alegando que la empresa había vulnerado su derecho a la intimidad al consultar el historial. Sin embargo, el trabajador conocía las restricciones de uso de los equipos informáticos y los magistrados consideraron justificada la revisión.",
+        "El 25 de mayo de 2026, el Tribunal Superior de Justicia de Castilla y León confirmó la procedencia del despido. Para ello tuvo en cuenta el conjunto de incumplimientos del trabajador , amparándose en el artículo 54.2.d del Estatuto de los Trabajadores , relativo a la transgresión de la buena fe contractual y al abuso de confianza.",
+        "En Xataka | La justicia de Castilla y León lo deja claro: Mercadona puede despedirte por visitar más de 7.000 webs en el trabajo"
       ],
-      "full_voice_script": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”. Noticia publicada por Genbeta IA. Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial . Jorge Bustos ha recordado la polémica que han generado las novelas premiadas que han sido prácticamente escritas por estas herramientas. En este contexto de cambio, ha dicho: “Fui educado para un mundo que ya no existe hace muchísimo tiempo” . En Herrera en COPE (28 de octubre de 2026) se presentaba “La hipótesis más peligrosa” . Pérez-Reverte ha comentado que él ve cómo se derrumba ese mundo con cierta “curiosidad científica” . Es decir, mira desde fuera el cambio que está teniendo lugar . También en el caso de su oficio de escritor. Por ejemplo, cuando Bustos le pregunta sobre la IA, él responde: “Es el mundo que viene” . De nuevo habla de cómo el Occidente va hacia el caos y en eso también entra en juego la cuestión de la fiabilidad. Considera que esto es parte del proceso. Defiende que hay que buscar la serenidad como método de supervivencia en este caos . Es algo que tiene que ver también con su experiencia y con su visión de la historia. Sabe lo que es otro momento histórico y eso le permite tener una visión de conjunto de los cambios que están teniendo lugar. Ha sido reportero de guerra y ha vivido situaciones extremas, por lo que sabe cómo mantener la calma en momentos de cambio. En la entrevista con Jorge Bustos habla de cómo está viendo cómo ocurre todo. Como en los últimos tiempos de Troya, Roma y Bizancio, reconoce que hay un mecanismo histórico similar . No es algo que le sirva de consuelo. Al contrario, le parece triste e interesante. También se habló de los videojuegos . Un formato narrativo que en alguna ocasión hemos comentado, para Pérez-Reverte es interesante porque pasa de la contemplación a la participación.",
-      "image": "https://i.blogs.es/db0566/arturo-perez-reverte/1024_2000.png",
+      "full_voice_script": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores. Noticia publicada por Genbeta IA. En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. La compañía mantuvo esta prohibición durante dos años, hasta que en junio de 2025 permitió a sus empleados recurrir a ellas siempre que contasen con una autorización. Uno de sus programadores tenía entre sus tareas adaptar el software a la normativa Verifactu. Ante los retrasos en la entrega del proyecto, el 15 de julio de 2025 la empresa decidió consultar el historial de navegación de los tres meses anteriores de su ordenador corporativo para comprobar a qué estaba dedicando su jornada laboral. La empresa descubrió que el trabajador había dedicado parte de su jornada a realizar trabajos ajenos a la compañía, además de gestionar compras personales. Como recoge Mundo Deportivo , entre enero y mayo de 2025 también había utilizado herramientas de inteligencia artificial. Tras ser despedido, el programador acudió a los tribunales alegando que la empresa había vulnerado su derecho a la intimidad al consultar el historial. Sin embargo, el trabajador conocía las restricciones de uso de los equipos informáticos y los magistrados consideraron justificada la revisión. El 25 de mayo de 2026, el Tribunal Superior de Justicia de Castilla y León confirmó la procedencia del despido. Para ello tuvo en cuenta el conjunto de incumplimientos del trabajador , amparándose en el artículo 54.2.d del Estatuto de los Trabajadores , relativo a la transgresión de la buena fe contractual y al abuso de confianza. En Xataka | La justicia de Castilla y León lo deja claro: Mercadona puede despedirte por visitar más de 7.000 webs en el trabajo",
+      "image": "https://i.blogs.es/c1caad/ia-trabajo-ayuda/1024_2000.jpeg",
       "source": "Genbeta IA",
-      "link": "https://www.genbeta.com/inteligencia-artificial/arturo-perez-reverte-escritor-ia-fui-educado-para-mundo-que-no-existe-veo-ahora-como-se-derrumba-curiosidad-cientifica",
-      "published": "2026-12-02T10:00:28+00:00"
+      "link": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores-1",
+      "published": "2026-12-14T19:01:23+00:00"
     },
     {
       "id": "news_4",
-      "title": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
-      "summary": "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron.",
-      "voice_extra": "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron.",
+      "title": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
+      "summary": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares.",
+      "voice_extra": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares.",
       "full_paragraphs": [
-        "Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron. Sin embargo, los familiares de los fallecidos no perdieron la esperanza y en 2019 lograron que Macron desclasificara el expediente y reactivara la operación . Esta vez, la búsqueda fue un éxito. Gracias, en una parte, a una pista que estuvo ahí desde el primer día del incidente.",
-        "No se miró en el lugar correcto. El 21 de julio de 2019, el buque Seabed Constructor, de la empresa de robótica marina Ocean Infinity , localizó los restos de La Minerve a 2.235 metros de profundidad, al sur de Tolón, al cabo de cuatro días de búsqueda, confirmando que hasta entonces las labores de rastreo se habían guiado por unos datos que situaban el hundimiento en una zona equivocada, el \"punto Rocard\", calculada a partir del registro sísmico de la implosión, descartando otros sitios.",
-        "Con el nuevo proceso de búsqueda, se decidió recuperar entonces las grabaciones originales y se reprocesaron, lo que dio una zona probable en lugar de un punto único. Al cruzarla con otros indicios, con la corriente ligur y con la distancia máxima que pudo recorrer el submarino, la búsqueda se desplazó hacia el suroeste y allí lo encontraron. Hay que reconocer que en 1969 se llegó a sondear justo encima del pecio sin detectarlo: a esa profundidad los instrumentos eran imprecisos y los sondeos se espaciaban cada vez más al alejarse del punto Rocard.",
-        "Pero, ¿qué provocó el hundimiento? Según el análisis publicado en la Revue Maritime, las imágenes del pecio excluyen la avería del timón de profundidad trasero, que era la hipótesis oficial de 1968. Tampoco se hallaron rastros de incendio. Sí muestras que la tripulación reaccionó: recogió antenas y periscopios, pero no pudo frenar el descenso del submarino, que se hundió hasta implosionar hacia los 750 metros.",
-        "Esa falta de claridad, deja la puerta abierta a dos hipótesis en el estudio : una colisión con un buque no identificado, que habría arrancado la cúpula del esnórquel mientras La Minerve se sumergía en plena tempestad, o que esa cúpula no se cerrara. En ambos casos habría entrado mucha agua. Sea como fuere, lo más probable es que se sucedieran una cadena de dos o tres incidente en un corto espacio de tiempo, siempre según este análisis.",
-        "Hay que mencionar también que la meteorología tampoco acompañó el día del incidente. Se reportaron fuertes vientos en la zona y un estado en la mar bastante complicado. Y aunque no se sabe si el temporal contribuyó directamente al hundimiento, sí formó parte de las difíciles condiciones en las que se desarrollaron los últimos momentos de La Minerve."
+        "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares. Entre las medidas que se adoptaron, Red Eléctrica implantó una operación reforzada que exige recurrir más a menudo a las centrales convencionales, especialmente a los ciclos combinados de gas, para poder garantizar la seguridad del suministro. Sin embargo, esta operación tiene un coste considerable . Este parche técnico ha disparado el coste de los servicios de ajuste del sistema eléctrico hasta casi alcanzar los 800 millones de euros, un sobrecoste que ha terminado trasladándose al recibo de la luz de hogares y empresas, como explica eldiario.es .",
+        "Para poner fin a esta situación y poder mitigar el impacto de este coste, las plantas fotovoltaicas empezarán a asumir parte de las funciones que se habían reservado a esas centrales convencionales, gracias a una tecnología que permite controlar la tensión de red .",
+        "Entendiendo la tensión eléctrica . La electricidad que circula por la red y que acabamos consumiendo necesita mantener unos niveles de tensión , dentro de unos márgenes determinados. Cuando estos valores suben o bajan notablemente, pueden aparecer problemas en el funcionamiento de las instalaciones y comprometer la seguridad del sistema.",
+        "Para evitarlo, se establecieron medidas como el Procedimiento Operativo 7.4 . Aprobada en junio de 2025, esta norma regula el servicio de control de tensión para mantener la estabilidad de la red ante una alta presencia de energías renovables. Está supervisada por la CNMC y operada por Red Eléctrica y abre la participación a instalaciones renovables (por ejemplo, superiores a 5 MW conectadas a la red de transporte), aprovechando la rapidez y flexibilidad de la electrónica de potencia .",
+        "Las fotovoltaicas, al rescate . Para evitar problemas, las centrales convencionales han aportado sus diferentes servicios para mantener las condiciones eléctricas de la red. Ahora, la idea es que las instalaciones renovables participen en la regulación de esta tensión y puedan contribuir a mantener la estabilidad de la red. Concretamente, mediante sistemas electrónicos de control, las plantas fotovoltaicas podrán modificar la potencia reactiva que intercambian con la red para ayudar a mantener la tensión dentro de los valores adecuados.",
+        "Más de 16 GW habilitados . Según los datos que comparte El Español , desde el pasado mes de noviembre ya hay más de 16 GW de capacidad fotovoltaica habilitada para participar en el control de tensión. Para los próximos meses, las previsiones sugieren que se alcanzarán entre 20 y 30 GW antes de marzo de 2027. Una cifra nada desdeñable, si tenemos en cuenta el peso que está adquiriendo la generación solar en el sistema eléctrico español ."
       ],
-      "full_voice_script": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día. Noticia publicada por Xataka. Durante más de medio siglo, el paradero de La Minerve , un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasaron. Sin embargo, los familiares de los fallecidos no perdieron la esperanza y en 2019 lograron que Macron desclasificara el expediente y reactivara la operación . Esta vez, la búsqueda fue un éxito. Gracias, en una parte, a una pista que estuvo ahí desde el primer día del incidente. No se miró en el lugar correcto. El 21 de julio de 2019, el buque Seabed Constructor, de la empresa de robótica marina Ocean Infinity , localizó los restos de La Minerve a 2.235 metros de profundidad, al sur de Tolón, al cabo de cuatro días de búsqueda, confirmando que hasta entonces las labores de rastreo se habían guiado por unos datos que situaban el hundimiento en una zona equivocada, el \"punto Rocard\", calculada a partir del registro sísmico de la implosión, descartando otros sitios. Con el nuevo proceso de búsqueda, se decidió recuperar entonces las grabaciones originales y se reprocesaron, lo que dio una zona probable en lugar de un punto único. Al cruzarla con otros indicios, con la corriente ligur y con la distancia máxima que pudo recorrer el submarino, la búsqueda se desplazó hacia el suroeste y allí lo encontraron. Hay que reconocer que en 1969 se llegó a sondear justo encima del pecio sin detectarlo: a esa profundidad los instrumentos eran imprecisos y los sondeos se espaciaban cada vez más al alejarse del punto Rocard. Pero, ¿qué provocó el hundimiento? Según el análisis publicado en la Revue Maritime, las imágenes del pecio excluyen la avería del timón de profundidad trasero, que era la hipótesis oficial de 1968. Tampoco se hallaron rastros de incendio. Sí muestras que la tripulación reaccionó: recogió antenas y periscopios, pero no pudo frenar el descenso del submarino, que se hundió hasta implosionar hacia los 750 metros. Esa falta de claridad, deja la puerta abierta a dos hipótesis en el estudio : una colisión con un buque no identificado, que habría arrancado la cúpula del esnórquel mientras La Minerve se sumergía en plena tempestad, o que esa cúpula no se cerrara. En ambos casos habría entrado mucha agua. Sea como fuere, lo más probable es que se sucedieran una cadena de dos o tres incidente en un corto espacio de tiempo, siempre según este análisis. Hay que mencionar también que la meteorología tampoco acompañó el día del incidente. Se reportaron fuertes vientos en la zona y un estado en la mar bastante complicado. Y aunque no se sabe si el temporal contribuyó directamente al hundimiento, sí formó parte de las difíciles condiciones en las que se desarrollaron los últimos momentos de La Minerve.",
-      "image": "https://i.blogs.es/79937a/en-1968-francia-perdio-un-submarino-con-52-hombres.-51-anos-despues-la-pista-para-encontrarlo-la-tenian-delante-desde-el-primer-dia/1024_2000.jpeg",
+      "full_voice_script": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red. Noticia publicada por Xataka. Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares. Entre las medidas que se adoptaron, Red Eléctrica implantó una operación reforzada que exige recurrir más a menudo a las centrales convencionales, especialmente a los ciclos combinados de gas, para poder garantizar la seguridad del suministro. Sin embargo, esta operación tiene un coste considerable . Este parche técnico ha disparado el coste de los servicios de ajuste del sistema eléctrico hasta casi alcanzar los 800 millones de euros, un sobrecoste que ha terminado trasladándose al recibo de la luz de hogares y empresas, como explica eldiario.es . Para poner fin a esta situación y poder mitigar el impacto de este coste, las plantas fotovoltaicas empezarán a asumir parte de las funciones que se habían reservado a esas centrales convencionales, gracias a una tecnología que permite controlar la tensión de red . Entendiendo la tensión eléctrica . La electricidad que circula por la red y que acabamos consumiendo necesita mantener unos niveles de tensión , dentro de unos márgenes determinados. Cuando estos valores suben o bajan notablemente, pueden aparecer problemas en el funcionamiento de las instalaciones y comprometer la seguridad del sistema. Para evitarlo, se establecieron medidas como el Procedimiento Operativo 7.4 . Aprobada en junio de 2025, esta norma regula el servicio de control de tensión para mantener la estabilidad de la red ante una alta presencia de energías renovables. Está supervisada por la CNMC y operada por Red Eléctrica y abre la participación a instalaciones renovables (por ejemplo, superiores a 5 MW conectadas a la red de transporte), aprovechando la rapidez y flexibilidad de la electrónica de potencia . Las fotovoltaicas, al rescate . Para evitar problemas, las centrales convencionales han aportado sus diferentes servicios para mantener las condiciones eléctricas de la red. Ahora, la idea es que las instalaciones renovables participen en la regulación de esta tensión y puedan contribuir a mantener la estabilidad de la red. Concretamente, mediante sistemas electrónicos de control, las plantas fotovoltaicas podrán modificar la potencia reactiva que intercambian con la red para ayudar a mantener la tensión dentro de los valores adecuados. Más de 16 GW habilitados . Según los datos que comparte El Español , desde el pasado mes de noviembre ya hay más de 16 GW de capacidad fotovoltaica habilitada para participar en el control de tensión. Para los próximos meses, las previsiones sugieren que se alcanzarán entre 20 y 30 GW antes de marzo de 2027. Una cifra nada desdeñable, si tenemos en cuenta el peso que está adquiriendo la generación solar en el sistema eléctrico español .",
+      "image": "https://i.blogs.es/bc3d2c/american-public-power-association-fm5_vcua-bc-unsplash/1024_2000.jpeg",
       "source": "Xataka",
-      "link": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
-      "published": "2026-12-07T15:30:23+01:00"
+      "link": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
+      "published": "2026-12-14T21:31:21+01:00"
     },
     {
       "id": "news_5",
-      "title": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación",
-      "summary": "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación.",
-      "voice_extra": "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación.",
+      "title": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen",
+      "summary": "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda.",
+      "voice_extra": "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda.",
       "full_paragraphs": [
-        "Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación. Y es que el 1 de enero de 2027 se cierra el calendario transitorio que lleva desde 2013 retrasando poco a poco la edad de retiro, y lo que decidirá si te jubilas a los 65 o a los 67 pasará a ser el tiempo que hayas cotizado.",
-        "Las dos edades que quedan . A partir del año que viene el sistema se queda con dos referencias fijas, tal y como recoge la tabla de edades de la Seguridad Social : quien acredite 38 años y 6 meses cotizados podrá jubilarse a los 65, mientras que quien no llegue a ese periodo se jubilará a los 67 años.",
-        "Pero hasta el 31 de diciembre de 2026 sigue vigente el calendario actual, que permite jubilarse a los 65 con 38 años y 3 meses cotizados, mientras que quien no los reúne tiene que esperar hasta los 66 años y 10 meses.",
-        "Quién cae a cada lado . Los nacidos en 1961 cumplen 65 años en 2026, de modo que si a esa edad ya suman 38 años y 3 meses cotizados pueden jubilarse con las condiciones actuales. Pero los que hayan nacido de 1962 en adelante ya tendrán el sistema definitivo que comienza en 2027. Entonces, para saber cuándo te jubilas simplemente tendrás que mirar tu vida laboral.",
-        "Misma quinta, distinta fecha . Esto hace que dos personas nacidas el mismo año acaben jubilándose con edades diferentes, porque la carrera laboral y los años cotizados pesan más que el año de nacimiento. Quien empezó a cotizar muy joven puede llegar a los 65 con los 38 años y 6 meses superados con margen, mientras que alguien de su misma quinta que se incorporó más tarde al mercado laboral o tuvo periodos sin cotizar puede quedarse por debajo y tener que esperar hasta dos años.",
-        "Vamos, que la jubilación a los 65 no desaparece en 2027, simplemente queda reservada para quienes cumplan el periodo de cotización exigido, y los 67 pasan a ser la referencia para el resto."
+        "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda. De esta forma pudieron instalar una cámara en el asiento del copiloto, justo donde quedarían los ojos del conductor de un coche británico. En el techo colocaron otra cámara para identificar los vehículos con los que se cruzaban.",
+        "Durante las más de 50 horas de pruebas nocturnas, un observador se encargó de pulsar un botón cada vez que percibía un deslumbramiento que consideraba suficientemente molesto como para interferir en la conducción. Los investigadores disponían así de dos registros que podían comparar: las mediciones de luz y las impresiones del propio observador.",
+        "Los resultados del estudio , publicados en octubre de 2025 y recogidos por Xataka , mostraron que los deslumbramientos eran más probables cuando el Ford Focus circulaba cuesta arriba o tomaba una curva hacia la derecha. En esas circunstancias, resulta más fácil que los ojos del conductor queden expuestos al haz luminoso del vehículo que viene de frente.",
+        "Los investigadores también realizaron una encuesta a 1.850 conductores. El 70% asociaba el problema con las luces más blancas y cerca de la mitad señalaba a los vehículos más altos. Sin embargo, las dificultades para identificar algunos coches durante las pruebas impidieron determinar con precisión cuánto influían características como la altura o la tecnología de sus faros.",
+        "El asunto sigue pendiente de resolverse. El pasado 18 de noviembre de 2026, el Gobierno británico confirmó en una respuesta parlamentaria que había encargado nuevas investigaciones para contribuir a la revisión internacional de las normas de iluminación de los vehículos.",
+        "En Motorpasión | Ni micro-LED ni sensores: un ingeniero vallisoletano eliminó los deslumbramientos en 1966 con una malla de aluminio"
       ],
-      "full_voice_script": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación. Noticia publicada por Genbeta. Si naciste entre 1961 y 1965, tu año de nacimiento dejará de determinar tu edad de jubilación. Y es que el 1 de enero de 2027 se cierra el calendario transitorio que lleva desde 2013 retrasando poco a poco la edad de retiro, y lo que decidirá si te jubilas a los 65 o a los 67 pasará a ser el tiempo que hayas cotizado. Las dos edades que quedan . A partir del año que viene el sistema se queda con dos referencias fijas, tal y como recoge la tabla de edades de la Seguridad Social : quien acredite 38 años y 6 meses cotizados podrá jubilarse a los 65, mientras que quien no llegue a ese periodo se jubilará a los 67 años. Pero hasta el 31 de diciembre de 2026 sigue vigente el calendario actual, que permite jubilarse a los 65 con 38 años y 3 meses cotizados, mientras que quien no los reúne tiene que esperar hasta los 66 años y 10 meses. Quién cae a cada lado . Los nacidos en 1961 cumplen 65 años en 2026, de modo que si a esa edad ya suman 38 años y 3 meses cotizados pueden jubilarse con las condiciones actuales. Pero los que hayan nacido de 1962 en adelante ya tendrán el sistema definitivo que comienza en 2027. Entonces, para saber cuándo te jubilas simplemente tendrás que mirar tu vida laboral. Misma quinta, distinta fecha . Esto hace que dos personas nacidas el mismo año acaben jubilándose con edades diferentes, porque la carrera laboral y los años cotizados pesan más que el año de nacimiento. Quien empezó a cotizar muy joven puede llegar a los 65 con los 38 años y 6 meses superados con margen, mientras que alguien de su misma quinta que se incorporó más tarde al mercado laboral o tuvo periodos sin cotizar puede quedarse por debajo y tener que esperar hasta dos años. Vamos, que la jubilación a los 65 no desaparece en 2027, simplemente queda reservada para quienes cumplan el periodo de cotización exigido, y los 67 pasan a ser la referencia para el resto.",
-      "image": "https://i.blogs.es/d8df6e/james-hose-jr-6d58t6uzt5m-unsplash/1024_2000.jpeg",
+      "full_voice_script": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen. Noticia publicada por Genbeta. Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda. De esta forma pudieron instalar una cámara en el asiento del copiloto, justo donde quedarían los ojos del conductor de un coche británico. En el techo colocaron otra cámara para identificar los vehículos con los que se cruzaban. Durante las más de 50 horas de pruebas nocturnas, un observador se encargó de pulsar un botón cada vez que percibía un deslumbramiento que consideraba suficientemente molesto como para interferir en la conducción. Los investigadores disponían así de dos registros que podían comparar: las mediciones de luz y las impresiones del propio observador. Los resultados del estudio , publicados en octubre de 2025 y recogidos por Xataka , mostraron que los deslumbramientos eran más probables cuando el Ford Focus circulaba cuesta arriba o tomaba una curva hacia la derecha. En esas circunstancias, resulta más fácil que los ojos del conductor queden expuestos al haz luminoso del vehículo que viene de frente. Los investigadores también realizaron una encuesta a 1.850 conductores. El 70% asociaba el problema con las luces más blancas y cerca de la mitad señalaba a los vehículos más altos. Sin embargo, las dificultades para identificar algunos coches durante las pruebas impidieron determinar con precisión cuánto influían características como la altura o la tecnología de sus faros. El asunto sigue pendiente de resolverse. El pasado 18 de noviembre de 2026, el Gobierno británico confirmó en una respuesta parlamentaria que había encargado nuevas investigaciones para contribuir a la revisión internacional de las normas de iluminación de los vehículos. En Motorpasión | Ni micro-LED ni sensores: un ingeniero vallisoletano eliminó los deslumbramientos en 1966 con una malla de aluminio",
+      "image": "https://i.blogs.es/cfcfa3/luces-led-coche/1024_2000.jpeg",
       "source": "Genbeta",
-      "link": "https://www.genbeta.com/pensiones/cambio-oficial-pensiones-trabajadores-nacidos-1961-1965-deberan-prestar-atencion-a-su-edad-jubilacion",
-      "published": "2026-12-07T15:30:23+01:00"
+      "link": "https://www.genbeta.com/actualidad/estudio-analizo-potencia-faros-led-coches-conclusion-que-todos-conductores-conocen",
+      "published": "2026-12-14T18:31:28+01:00"
     }
   ],
   "vip_hack_of_the_week": {
-    "tag": "Truco Oculto WhatsApp",
-    "title": "Enviar fotos y videos en calidad 4K original sin que WhatsApp los pixele",
-    "body": "Antes de enviar cualquier foto o video, toca el botón 'HD' arriba en el editor, o adjúntalo como 'Documento' si quieres cero compresión. ¡La diferencia de nitidez es abismal!"
+    "tag": "Optimización Gamer",
+    "title": "Liberar memoria RAM oculta en 5 segundos antes de jugar",
+    "body": "En Chrome o Telegram, cierra las pestañas en segundo plano y activa el modo 'No Molestar' durante tu partida: evita micro-tirones de pantalla cuando buscas récords de menos de 100 milisegundos."
   },
   "weekly_jokes": [
-    "— Hijo, ¿por qué llevas tanto tiempo en el teléfono?<br>— Estudiando, mamá.<br>— ¿Y por qué es un video de gatos?<br>— Biología felina avanzada.",
-    "Mi modo 'No molestar' lleva activado desde 2021. A veces alguien se acuerda de mí por correo.",
-    "Descargué una app para meditar. Me desconecté tan bien que olvidé abrirla.",
-    "Mi cámara frontal es muy honesta; por eso le dejé de hablar.",
-    "El GPS dijo 'a 200 metros gire a la derecha'. Doblé a la derecha. Ahora vivo en un campo de maíz.",
-    "— Tengo una idea genial para una app.<br>— ¿Cuál?<br>— Una que avise cuando el vecino cambie la clave del Wi-Fi.",
-    "El corrector automático tiene vida propia: escribo 'llego en cinco' y envía 'llevo un cinco en matemática'.",
-    "Antes uno buscaba pareja; ahora busca un enchufe. Y a veces el segundo aparece primero.",
-    "Mi hijo me explicó qué es un meme. Llevo tres semanas explicándoselo a mi familia y nadie se ríe.",
-    "Mi compu hace un ruido como de avión despegando. Dice el técnico que es normal: 'está pensando muy fuerte'."
+    "Mi cargador original lo perdí hace años. El que uso carga 1% por hora, pero le tengo cariño: me enseñó paciencia.",
+    "Si el Wi-Fi fuera una persona, sería ese amigo que promete ir a la fiesta y aparece cuando ya te fuiste.",
+    "Mi cuenta de ahorros y mi batería tienen algo en común: las dos llegan al 5% a mitad de mes.",
+    "Si grabas un video vertical te dirán 'ponlo horizontal'; si lo grabas horizontal, 'ponlo vertical'. La tecnología es una dictadura.",
+    "Dormir 8 horas es fácil. Lo difícil es que el celular no te avise a las 3 a.m. que 'tu almacenamiento está casi lleno'.",
+    "Cuando el celular dice 'almacenamiento casi lleno' yo borro dos fotos repetidas y una app que nunca abrí. Dolor mínimo, espacio máximo.",
+    "La tía del grupo familiar: 'Cuidado con el 5G'. La misma tía a las 5 a.m.: reenvía 45 bendiciones con fotos de flores.",
+    "Le pedí a una IA que dibujara un gato. Me dio un gato con siete patas y cara de ofendido. Igualito a mi jefe un lunes.",
+    "Los términos y condiciones son el único libro que todos hemos 'leído' y nadie ha abierto.",
+    "— Papá, ¿qué es la nube?<br>— Es donde el celular guarda lo que yo no quiero que mamá vea."
   ],
   "weekly_truths": [
     {
-      "emoji": "🔋",
-      "color": "pink",
-      "title": "El Milagro del 1%",
-      "body": "Mi teléfono con <strong>99%</strong>: se descarga en un parpadeo si abro Instagram.<br>Mi teléfono con <strong>1%</strong>: aguanta 3 horas, 2 llamadas de emergencia y una alarma."
+      "emoji": "📶",
+      "color": "blue",
+      "title": "El Wi-Fi del Vecino",
+      "body": "<strong>Señal:</strong> 5 rayitas.<br><strong>Velocidad:</strong> la de una tortuga con sueño.<br><strong>Clave:</strong> recién cambiada."
     },
     {
-      "emoji": "🔔",
-      "color": "pink",
-      "title": "Notificaciones",
-      "body": "<strong>Importante:</strong> 1 mensaje de tu jefe.<br><strong>Urgentísimo:</strong> 47 avisos de apps que no recuerdas haber instalado."
+      "emoji": "🛒",
+      "color": "emerald",
+      "title": "Compras por Internet",
+      "body": "<strong>En la foto:</strong> Camiseta ajustada estilo cyberpunk.<br><strong>Lo que llega:</strong> Un mantel de cocina transparente con dos huecos para los brazos."
     },
     {
-      "emoji": "🔌",
+      "emoji": "📸",
       "color": "amber",
-      "title": "El Cargador Sagrado",
-      "body": "Todos tenemos <strong>un</strong> cargador que sí funciona. Se presta con ceremonia y se devuelve bajo juramento."
+      "title": "La Galería del Celular",
+      "body": "10.000 fotos: 9.800 son capturas de pantalla, 150 son la misma selfie y ninguna es la que estás buscando."
     },
     {
-      "emoji": "🧑‍💻",
-      "color": "purple",
-      "title": "Soporte Técnico",
-      "body": "—¿Ya lo apagó y lo volvió a encender?<br>—Sí.<br>—¿Seguro?<br>—...<strong>Ahora sí</strong>. Y funciona. Nadie sabe por qué."
+      "emoji": "📱",
+      "color": "blue",
+      "title": "La Pantalla Rota",
+      "body": "Nivel 1: una rajadura pequeña.<br>Nivel 2: 'ya me acostumbré'.<br>Nivel 3: lees el mensaje en forma de rompecabezas."
     }
   ],
   "game_layout": {
@@ -247,7 +247,7 @@
   ],
   "seo": {
     "title": "ByteZone Arcade | Juegos Gratis, Ranking Semanal y Noticias de IA",
-    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Google presenta un Gemini mucho más ambicioso: así funciona su…",
     "keywords": [
       "juegos arcade online gratis",
       "juegos sin descargar",
@@ -261,35 +261,35 @@
       "mini juegos para Telegram",
       "juegos para celular",
       "retos entre amigos",
-      "claude",
-      "chatgpt",
-      "apple",
-      "watch",
-      "openai",
-      "poincaré",
-      "arturo",
-      "pérez-reverte"
+      "google",
+      "gemini",
+      "altman",
+      "amodei",
+      "trabajo",
+      "confirmado",
+      "justicia",
+      "estatuto"
     ],
     "trending_terms": [
-      "Claude",
-      "ChatGPT",
-      "Apple",
-      "Watch",
-      "OpenAI",
-      "Poincaré",
-      "Arturo",
-      "Pérez-Reverte"
+      "Google",
+      "Gemini",
+      "Altman",
+      "Amodei",
+      "trabajo",
+      "Confirmado",
+      "Justicia",
+      "Estatuto"
     ],
-    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Claude-en-el-Apple-Watch.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
-    "lastmod": "2026-12-07"
+    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+    "lastmod": "2026-12-14"
   },
   "promo_kit": {
     "whatsapp_status": [
       "🎮 Torneo semanal nuevo en ByteZone: ranking reiniciado, ¡todos empiezan de cero! ⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo? Juega gratis 👉 https://megabotp2p.github.io/bytezone/",
-      "🏆 Campeones de la semana pasada → Neon Stacker Pro: ***** (16 pisos)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
-      "🤖 Noticia IA de la semana: Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
+      "🔥 ¿Cuánto duras en Neon Stacker? Reta a tus amigos en el ranking semanal 👉 https://megabotp2p.github.io/bytezone/",
+      "🤖 Noticia IA de la semana: Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
     ],
-    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Claude #ChatGPT #Apple",
+    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Google #Gemini #Altman",
     "hashtags": [
       "#juegosgratis",
       "#arcade",
@@ -298,23 +298,17 @@
       "#IA",
       "#tecnologia",
       "#telegram",
-      "#Claude",
-      "#ChatGPT",
-      "#Apple"
+      "#Google",
+      "#Gemini",
+      "#Altman"
     ],
     "challenge_lines": [
       "⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo?",
       "🏗️ Récord de Neon Stacker: 48 pisos (RATG). ¿Llegas más alto?"
     ],
-    "last_week_champions_text": "🏆 Campeones de la semana pasada → Neon Stacker Pro: ***** (16 pisos)"
+    "last_week_champions_text": ""
   },
-  "last_week_champions": {
-    "stacker": {
-      "name": "*****",
-      "score": 16,
-      "country": "VE"
-    }
-  },
+  "last_week_champions": {},
   "all_time_records": {
     "stacker": {
       "name": "RATG",
@@ -333,8 +327,8 @@
     }
   },
   "agent_report": {
-    "generated_at": "2026-12-07T10:59:37.926607-04:00",
-    "week_id": "W2026-12-07",
+    "generated_at": "2026-12-14T16:40:09.721788-04:00",
+    "week_id": "W2026-12-14",
     "traffic_status": "bajo",
     "traffic": {
       "devices_7d": 0,
@@ -376,7 +370,7 @@
     "actions": [
       "Noticias renovadas: 5 historias nuevas (se evitaron los titulares de la semana anterior).",
       "Humor renovado: 10 chistes y 4 'verdades tech' nuevas.",
-      "SEO: meta-tags actualizados con palabras clave de la semana (Claude, ChatGPT, Apple, Watch, OpenAI), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
+      "SEO: meta-tags actualizados con palabras clave de la semana (Google, Gemini, Altman, Amodei, trabajo), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
       "Kit de promoción listo (textos para WhatsApp/Telegram/redes con los récords actuales).",
       "Telegram: sin token/chat configurados (envío automático desactivado).",
       "Sin rotación: 0 partidas registradas en 7 días (se necesitan 30 para rotar titulares automáticamente). Todos los juegos siguen disponibles entre Portada y Baúl.",
