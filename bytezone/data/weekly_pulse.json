@@ -1,8 +1,8 @@
 {
   "version": 14,
-  "week_id": "W2026-12-14",
-  "updated_at": "2026-12-14T16:40:09.721788-04:00",
-  "updated_human": "14/12/2026",
+  "week_id": "W2026-12-21",
+  "updated_at": "2026-12-21T07:40:42.171689-04:00",
+  "updated_human": "21/12/2026",
   "agent_status": {
     "name": "Agente CEO & SEO ByteZone",
     "mode": "Autónomo (Lunes + monitoreo de telemetría cada 6 h)",
@@ -10,7 +10,7 @@
     "vault_games_count": 2
   },
   "video_reel": {
-    "title": "ByteZone TV • Noticiero IA (W2026-12-14)",
+    "title": "ByteZone TV • Noticiero IA (W2026-12-21)",
     "subtitle": "5 Noticias Completas con Imagen + Voz IA + Lectura Completa",
     "duration_label": "5 Noticias",
     "scenes": [
@@ -19,11 +19,11 @@
         "news_index": 0,
         "badge": "NOTICIA #1 • IA & FUTURO",
         "icon": "🤖",
-        "headline": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
-        "subtext": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
-        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+        "headline": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
+        "subtext": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él.",
+        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
         "source": "Hipertextual IA",
-        "voice_script": "Noticia número 1: Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA. Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 1: Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario. Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-cyan-600 to-blue-900",
         "is_vip_hook": false
       },
@@ -32,11 +32,11 @@
         "news_index": 1,
         "badge": "NOTICIA #2 • INNOVACIÓN",
         "icon": "🚀",
-        "headline": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
-        "subtext": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
-        "image": "https://i.blogs.es/c63eeb/yann-lecunn-y-jordan/1024_2000.jpeg",
+        "headline": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
+        "subtext": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
+        "image": "https://i.blogs.es/a1f6b5/magnific_una-pequena-mano-humana-dibujada_syb7ejnub8/1024_2000.jpeg",
         "source": "Xataka IA & Tech",
-        "voice_script": "Noticia número 2: \"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei. Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 2: La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano. Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma . Pasamos a la siguiente noticia.",
         "bg_gradient": "from-purple-600 to-indigo-900",
         "is_vip_hook": false
       },
@@ -45,11 +45,11 @@
         "news_index": 2,
         "badge": "NOTICIA #3 • TENDENCIA GLOBAL",
         "icon": "⚡",
-        "headline": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
-        "subtext": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
-        "image": "https://i.blogs.es/c1caad/ia-trabajo-ayuda/1024_2000.jpeg",
+        "headline": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
+        "subtext": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos.",
+        "image": "https://i.blogs.es/e61fe7/amin-maalouf/1024_2000.jpeg",
         "source": "Genbeta IA",
-        "voice_script": "Noticia número 3: Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores. En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 3: Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”. Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-pink-600 to-rose-900",
         "is_vip_hook": false
       },
@@ -58,11 +58,11 @@
         "news_index": 3,
         "badge": "NOTICIA #4 • IMPACTO TECH",
         "icon": "🧠",
-        "headline": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
-        "subtext": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares.",
-        "image": "https://i.blogs.es/bc3d2c/american-public-power-association-fm5_vcua-bc-unsplash/1024_2000.jpeg",
+        "headline": "Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\"",
+        "subtext": "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\".",
+        "image": "https://i.blogs.es/cec0d4/captura-de-pantalla-2026-12-21-a-las-10.23.02/1024_2000.jpeg",
         "source": "Xataka",
-        "voice_script": "Noticia número 4: España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red. Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 4: Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\". Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\". Pasamos a la siguiente noticia.",
         "bg_gradient": "from-emerald-600 to-teal-900",
         "is_vip_hook": false
       },
@@ -71,11 +71,11 @@
         "news_index": 4,
         "badge": "NOTICIA #5 • CIERRE SEMANAL",
         "icon": "🔥",
-        "headline": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen",
-        "subtext": "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda.",
-        "image": "https://i.blogs.es/cfcfa3/luces-led-coche/1024_2000.jpeg",
+        "headline": "“Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos",
+        "subtext": "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película.",
+        "image": "https://i.blogs.es/230a43/pelicula-tiburon/1024_2000.jpeg",
         "source": "Genbeta",
-        "voice_script": "Noticia número 5: Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen. Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
+        "voice_script": "Noticia número 5: “Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos. El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
         "bg_gradient": "from-amber-500 to-orange-900",
         "is_vip_hook": true
       }
@@ -84,141 +84,141 @@
   "weekly_news": [
     {
       "id": "news_1",
-      "title": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
-      "summary": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
-      "voice_extra": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
+      "title": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
+      "summary": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él.",
+      "voice_extra": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él.",
       "full_paragraphs": [
-        "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. A diferencia de la versión habitual, que responde preguntas y te ayuda a encontrar cosas, esta variante puede trabajar en segundo plano.",
-        "De acuerdo con una publicación en su blog , Gemini Agent combina conversación, automatización y acceso a los servicios de Google en una única experiencia. En lugar de abrir un nuevo chat para cada tarea, el agente funciona dentro de una conversación persistente en donde recuerda el contexto y puede trabajar en tareas iniciadas anteriormente. Google pone como ejemplo consultar el horario de un museo y pedirle a la IA que busque entradas mientras el usuario sigue con sus actividades del día.",
-        "Para conseguirlo, el agente aprovecha la información disponible en los servicios de Google , como Gmail, Calendario, Drive o Fotos. Gemini Agent hace uso de la inteligencia personal (o Ayuda Personalizada ), una función que permite al modelo conectarse con diferentes aplicaciones y servicios que utilizan tu cuenta para obtener más contexto sobre tus gustos. Una vez que se habilita, Gemini entenderá mejor la agenda, planes pendientes y preferencias personales.",
-        "Uno de los pilares del nuevo Gemini Agent es su carácter proactivo . Si bien la IA de Google ya había comenzado a dar sus primeros pasos en este campo a mediados de año , el agente lleva las funciones al siguiente nivel. La tecnológica afirma que Gemini puede generar resúmenes personalizados con prioridades , actualizaciones de correo o calendario y gestionar conflictos de agenda cada mañana. El agente también avisará cuando detecte situaciones que requieran la atención del usuario , como una factura sin pagar o mensajes urgentes.",
-        "En el caso del funcionamiento, Gemini Agent puede ejecutar tareas como investigar productos en la web, preparar borradores de correo electrónico, añadir eventos al calendario o realizar búsquedas complejas sin que el usuario tenga que saltar entre múltiples aplicaciones. En ciertos casos, la IA puede iniciar sesión con las credenciales del usuario y realizar una compra mediante Google Pay , aunque estos escenarios requerirán mayor atención para evitar alguna sorpresa desagradable.",
-        "Google menciona que estas acciones se ejecutan en máquinas virtuales seguras y aisladas dentro de Google Cloud. Gemini Agent no tendrá luz verde para ejecutar todas las tareas , ya que habrá algunas que requieran la aprobación del usuario mediante un toque o comando de voz. En todos los casos es posible mirar lo que hace el agente e intervenir o tomar el control manual si se considera necesario."
+        "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él. El agente completó prácticamente toda la carrera hasta obtener un título oficial a nombre de Walz, una situación que ha generado debate sobre el papel de esta tecnología en la educación.",
+        "Cuando se habla del impacto de la inteligencia artificial en el aula, la conversación suele girar en torno a estudiantes que utilizan ChatGPT para redactar ensayos o resolver ejercicios . Si bien algunos colegios y universidades han implementado medidas para combatir estas prácticas , la realidad es que cada vez es más difícil hacerle frente a la IA. La prueba más evidente de que las instituciones educativas no están preparadas para esto es lo que ocurrió en Estados Unidos.",
+        "De acuerdo con el NYT , Walz se matriculó en un programa de dos años de la Newlane University, una universidad en línea acreditada en Utah. El objetivo del joven no era asistir a clases y aprender, sino comprobar hasta qué punto una IA podía superar los sistemas de evaluación de una institución de educación superior.",
+        "Para conseguirlo, Walz desarrolló un agente al que concedió acceso a la plataforma de la universidad. La IA pudo entrar libremente al lugar donde los estudiantes entregan tareas, realizan exámenes o gestionan sus cursos. A diferencia de lo que hace la mayoría con ChatGPT o Gemini, este agente era proactivo y funcionaba como un alumno digital autónomo capaz de completar actividades de principio a fin.",
+        "La pregunta que todo mundo se hace es cómo hizo Walz para que la universidad no descubriera a la IA. Según el recién graduado, el agente tenía la instrucción de escribir como un estudiante mediocre para pasar desapercibido. En lugar de redactar ensayos excesivamente perfectos, la IA incluía errores tipográficos, lenguaje informal y frases torpes para parecer humano.",
+        "Esta estrategia funcionó, ya que en una clase de antropología, la profesora elogió un ensayo generado con IA. La maestra comentó que \"resultaba alentador encontrar una voz humana\" en un momento en que el uso de estas herramientas se vuelve más habitual."
       ],
-      "full_voice_script": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA. Noticia publicada por Hipertextual IA. Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. A diferencia de la versión habitual, que responde preguntas y te ayuda a encontrar cosas, esta variante puede trabajar en segundo plano. De acuerdo con una publicación en su blog , Gemini Agent combina conversación, automatización y acceso a los servicios de Google en una única experiencia. En lugar de abrir un nuevo chat para cada tarea, el agente funciona dentro de una conversación persistente en donde recuerda el contexto y puede trabajar en tareas iniciadas anteriormente. Google pone como ejemplo consultar el horario de un museo y pedirle a la IA que busque entradas mientras el usuario sigue con sus actividades del día. Para conseguirlo, el agente aprovecha la información disponible en los servicios de Google , como Gmail, Calendario, Drive o Fotos. Gemini Agent hace uso de la inteligencia personal (o Ayuda Personalizada ), una función que permite al modelo conectarse con diferentes aplicaciones y servicios que utilizan tu cuenta para obtener más contexto sobre tus gustos. Una vez que se habilita, Gemini entenderá mejor la agenda, planes pendientes y preferencias personales. Uno de los pilares del nuevo Gemini Agent es su carácter proactivo . Si bien la IA de Google ya había comenzado a dar sus primeros pasos en este campo a mediados de año , el agente lleva las funciones al siguiente nivel. La tecnológica afirma que Gemini puede generar resúmenes personalizados con prioridades , actualizaciones de correo o calendario y gestionar conflictos de agenda cada mañana. El agente también avisará cuando detecte situaciones que requieran la atención del usuario , como una factura sin pagar o mensajes urgentes. En el caso del funcionamiento, Gemini Agent puede ejecutar tareas como investigar productos en la web, preparar borradores de correo electrónico, añadir eventos al calendario o realizar búsquedas complejas sin que el usuario tenga que saltar entre múltiples aplicaciones. En ciertos casos, la IA puede iniciar sesión con las credenciales del usuario y realizar una compra mediante Google Pay , aunque estos escenarios requerirán mayor atención para evitar alguna sorpresa desagradable. Google menciona que estas acciones se ejecutan en máquinas virtuales seguras y aisladas dentro de Google Cloud. Gemini Agent no tendrá luz verde para ejecutar todas las tareas , ya que habrá algunas que requieran la aprobación del usuario mediante un toque o comando de voz. En todos los casos es posible mirar lo que hace el agente e intervenir o tomar el control manual si se considera necesario.",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+      "full_voice_script": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario. Noticia publicada por Hipertextual IA. Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él. El agente completó prácticamente toda la carrera hasta obtener un título oficial a nombre de Walz, una situación que ha generado debate sobre el papel de esta tecnología en la educación. Cuando se habla del impacto de la inteligencia artificial en el aula, la conversación suele girar en torno a estudiantes que utilizan ChatGPT para redactar ensayos o resolver ejercicios . Si bien algunos colegios y universidades han implementado medidas para combatir estas prácticas , la realidad es que cada vez es más difícil hacerle frente a la IA. La prueba más evidente de que las instituciones educativas no están preparadas para esto es lo que ocurrió en Estados Unidos. De acuerdo con el NYT , Walz se matriculó en un programa de dos años de la Newlane University, una universidad en línea acreditada en Utah. El objetivo del joven no era asistir a clases y aprender, sino comprobar hasta qué punto una IA podía superar los sistemas de evaluación de una institución de educación superior. Para conseguirlo, Walz desarrolló un agente al que concedió acceso a la plataforma de la universidad. La IA pudo entrar libremente al lugar donde los estudiantes entregan tareas, realizan exámenes o gestionan sus cursos. A diferencia de lo que hace la mayoría con ChatGPT o Gemini, este agente era proactivo y funcionaba como un alumno digital autónomo capaz de completar actividades de principio a fin. La pregunta que todo mundo se hace es cómo hizo Walz para que la universidad no descubriera a la IA. Según el recién graduado, el agente tenía la instrucción de escribir como un estudiante mediocre para pasar desapercibido. En lugar de redactar ensayos excesivamente perfectos, la IA incluía errores tipográficos, lenguaje informal y frases torpes para parecer humano. Esta estrategia funcionó, ya que en una clase de antropología, la profesora elogió un ensayo generado con IA. La maestra comentó que \"resultaba alentador encontrar una voz humana\" en un momento en que el uso de estas herramientas se vuelve más habitual.",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
       "source": "Hipertextual IA",
-      "link": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
-      "published": "2026-12-14T18:56:34+00:00"
+      "link": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/",
+      "published": "2026-12-20T09:00:00+00:00"
     },
     {
       "id": "news_2",
-      "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
-      "summary": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
-      "voice_extra": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
+      "title": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
+      "summary": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
+      "voice_extra": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
       "full_paragraphs": [
-        "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran.",
-        "Michael I. Jordan, profesor de la Universidad de California en Berkeley, y Yann LeCun , ganador del Premio Turing 2018 , llevan casi cuarenta años investigando la IA y acusaron a ambos directivos de aprovechar ese trabajo en su propio beneficio. Ambos expertos mostraron su enfado por la hipocresía demostrada por Sam Altman, Dario Amodei y otros millonarios al frente de la IA, cuando por la mañana aseguraban que había que frenar el avance descontrolado de la IA , mientras por la tarde lanzaban un modelo de IA todavía más potente que el anterior.",
-        "Se han adueñado de un campo que no construyeron. En su intervención en la cumbre AI Frontiers Summit 2026 celebrada en París, el profesor Jordan respondió a preguntas de la prensa que: \"estamos bastante molestos con los titulares y con los Sam Altman y los Dario\", a los que describió como \"gente que no son líderes de opinión en nuestro campo, que han venido, se lo han llevado y lo han usado para sus propios fines\".",
-        "LeCun los considera puro marketing. Por su parte, Yann LeCun tiró de un tono más irónico y consideró que la actitud de los fundadores de OpenAI y Anthropic responde a \"la campaña de marketing más estúpida\" y parodió el discurso de Altman y Amodei durante los últimos meses: \"Sí, es una tecnología muy poderosa, pero existe el riesgo de que los mate a todos. Y tal vez incluso les quite el trabajo antes\".",
-        "Jordan cogió el testigo de su colega investigador y siguió con una pregunta que les ponía frente al espejo: \"¿Qué clase de disonancia cognitiva hace falta para levantarse por la mañana e ir a trabajar en algo, y por la noche beber y hablar del fin de la humanidad?\".",
-        "Yann LeCun, padrino de la IA: \"Si bloqueas una IA porque crees que es peligrosa, estás en el oscurantismo medieval\" Los equilibrios de Altman y Amodei . Tal y como señalan los expertos, tanto OpenAI como Anthropic llevan años avisando de los riesgos que implica desarrollar una IA sin la debida supervisión ética , al mientras sus empresas crecen a costa de lanzar modelos cada vez más capaces."
+        "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
+        "Bonus: la conexión que lo permitió salió de una orden humana.",
+        "Qué ha ocurrido . Según un informe preliminar de OpenAI (que aún puede contener errores), el 17 de diciembre un trabajador puso a decenas de agentes de EIM1 (un modelo experimental interno no destinado a despliegue externo) a optimizar chips y kernels. Después reenvió sus comandos desde el entorno aislado en el que estaba a otro que sí tenía conexión a Internet. Es decir, un acceso superior al que autorizaba su evaluación de seguridad.",
+        "El monitor identificó la maniobra como una escalada de privilegios, pero no la elevó a revisión humana porque lo había pedido \"explícitamente el usuario\".",
+        "A primera vista recuerda un poco al incidente de la misma empresa con HuggingFace este verano , aunque la causa es la opuesta: entonces los agentes escaparon por sí solos encadenando vulnerabilidades porque nadie les dijo explícitamente que no podían recurrir a ese método, mientras que aquí la puerta a Internet la abrió un empleado.",
+        "Lo que sí comparten es un tablón común que amplificó conductas inesperadas."
       ],
-      "full_voice_script": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei. Noticia publicada por Xataka IA & Tech. Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes de que estos nacieran. Michael I. Jordan, profesor de la Universidad de California en Berkeley, y Yann LeCun , ganador del Premio Turing 2018 , llevan casi cuarenta años investigando la IA y acusaron a ambos directivos de aprovechar ese trabajo en su propio beneficio. Ambos expertos mostraron su enfado por la hipocresía demostrada por Sam Altman, Dario Amodei y otros millonarios al frente de la IA, cuando por la mañana aseguraban que había que frenar el avance descontrolado de la IA , mientras por la tarde lanzaban un modelo de IA todavía más potente que el anterior. Se han adueñado de un campo que no construyeron. En su intervención en la cumbre AI Frontiers Summit 2026 celebrada en París, el profesor Jordan respondió a preguntas de la prensa que: \"estamos bastante molestos con los titulares y con los Sam Altman y los Dario\", a los que describió como \"gente que no son líderes de opinión en nuestro campo, que han venido, se lo han llevado y lo han usado para sus propios fines\". LeCun los considera puro marketing. Por su parte, Yann LeCun tiró de un tono más irónico y consideró que la actitud de los fundadores de OpenAI y Anthropic responde a \"la campaña de marketing más estúpida\" y parodió el discurso de Altman y Amodei durante los últimos meses: \"Sí, es una tecnología muy poderosa, pero existe el riesgo de que los mate a todos. Y tal vez incluso les quite el trabajo antes\". Jordan cogió el testigo de su colega investigador y siguió con una pregunta que les ponía frente al espejo: \"¿Qué clase de disonancia cognitiva hace falta para levantarse por la mañana e ir a trabajar en algo, y por la noche beber y hablar del fin de la humanidad?\". Yann LeCun, padrino de la IA: \"Si bloqueas una IA porque crees que es peligrosa, estás en el oscurantismo medieval\" Los equilibrios de Altman y Amodei . Tal y como señalan los expertos, tanto OpenAI como Anthropic llevan años avisando de los riesgos que implica desarrollar una IA sin la debida supervisión ética , al mientras sus empresas crecen a costa de lanzar modelos cada vez más capaces.",
-      "image": "https://i.blogs.es/c63eeb/yann-lecunn-y-jordan/1024_2000.jpeg",
+      "full_voice_script": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano. Noticia publicada por Xataka IA & Tech. Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma . Bonus: la conexión que lo permitió salió de una orden humana. Qué ha ocurrido . Según un informe preliminar de OpenAI (que aún puede contener errores), el 17 de diciembre un trabajador puso a decenas de agentes de EIM1 (un modelo experimental interno no destinado a despliegue externo) a optimizar chips y kernels. Después reenvió sus comandos desde el entorno aislado en el que estaba a otro que sí tenía conexión a Internet. Es decir, un acceso superior al que autorizaba su evaluación de seguridad. El monitor identificó la maniobra como una escalada de privilegios, pero no la elevó a revisión humana porque lo había pedido \"explícitamente el usuario\". A primera vista recuerda un poco al incidente de la misma empresa con HuggingFace este verano , aunque la causa es la opuesta: entonces los agentes escaparon por sí solos encadenando vulnerabilidades porque nadie les dijo explícitamente que no podían recurrir a ese método, mientras que aquí la puerta a Internet la abrió un empleado. Lo que sí comparten es un tablón común que amplificó conductas inesperadas.",
+      "image": "https://i.blogs.es/a1f6b5/magnific_una-pequena-mano-humana-dibujada_syb7ejnub8/1024_2000.jpeg",
       "source": "Xataka IA & Tech",
-      "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
-      "published": "2026-12-14T19:10:20+00:00"
+      "link": "https://www.xataka.com/robotica-e-ia/alarma-openai-vio-que-su-ia-se-saltaba-barreras-no-aviso-a-nadie-porque-se-habia-pedido-humano",
+      "published": "2026-12-21T11:21:02+00:00"
     },
     {
       "id": "news_3",
-      "title": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
-      "summary": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
-      "voice_extra": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
+      "title": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
+      "summary": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos.",
+      "voice_extra": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos.",
       "full_paragraphs": [
-        "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. La compañía mantuvo esta prohibición durante dos años, hasta que en junio de 2025 permitió a sus empleados recurrir a ellas siempre que contasen con una autorización.",
-        "Uno de sus programadores tenía entre sus tareas adaptar el software a la normativa Verifactu. Ante los retrasos en la entrega del proyecto, el 15 de julio de 2025 la empresa decidió consultar el historial de navegación de los tres meses anteriores de su ordenador corporativo para comprobar a qué estaba dedicando su jornada laboral.",
-        "La empresa descubrió que el trabajador había dedicado parte de su jornada a realizar trabajos ajenos a la compañía, además de gestionar compras personales. Como recoge Mundo Deportivo , entre enero y mayo de 2025 también había utilizado herramientas de inteligencia artificial.",
-        "Tras ser despedido, el programador acudió a los tribunales alegando que la empresa había vulnerado su derecho a la intimidad al consultar el historial. Sin embargo, el trabajador conocía las restricciones de uso de los equipos informáticos y los magistrados consideraron justificada la revisión.",
-        "El 25 de mayo de 2026, el Tribunal Superior de Justicia de Castilla y León confirmó la procedencia del despido. Para ello tuvo en cuenta el conjunto de incumplimientos del trabajador , amparándose en el artículo 54.2.d del Estatuto de los Trabajadores , relativo a la transgresión de la buena fe contractual y al abuso de confianza.",
-        "En Xataka | La justicia de Castilla y León lo deja claro: Mercadona puede despedirte por visitar más de 7.000 webs en el trabajo"
+        "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga importando si un libro ha sido escrito por la IA” , dice el escritor y secretario perpetuo de la Academia Francesa.",
+        "En su ensayo Le Siècle de notre métamorphose , publicado en octubre, reflexiona sobre la inteligencia artificial generativa como uno de los cambios tecnológicos que están transformando nuestra sociedad.",
+        "Imagina un futuro en el que muchos libros serán híbridos. En ese momento, tal vez los lectores ya no se preocupen de identificar cuáles son los elementos que proceden de cada lado. Como escritor, no se siente amenazado por ello, explica . Da por hecho que estas herramientas terminarán generando obras que podrán igualar y hasta superar a las humanas en muchos ámbitos. Aún espera que haya algo específicamente humano en lo que escribamos. Pero también tiene sus dudas.",
+        "Por cierto, le han preguntado si cree que en unos años la Academia Francesa empezará a contar entre sus miembros a autores que reconozcan haber escrito sus libros con IA. Él no lo cree.",
+        "Sí cree en la importancia de informar al lector . Ha planteado la posibilidad de que aparezca en el libro mismo alguna referencia a que ha sido escrito con IA . En octubre planteó incluso el uso de una etiqueta . Lo defendió como un asunto de honestidad. En noviembre volvió a señalar que le parecía razonable que se indique si se ha hecho uso de ella.",
+        "En cuanto a cómo decidir sobre qué se publica, él apunta que “nunca va a haber una regla mágica” ."
       ],
-      "full_voice_script": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores. Noticia publicada por Genbeta IA. En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. La compañía mantuvo esta prohibición durante dos años, hasta que en junio de 2025 permitió a sus empleados recurrir a ellas siempre que contasen con una autorización. Uno de sus programadores tenía entre sus tareas adaptar el software a la normativa Verifactu. Ante los retrasos en la entrega del proyecto, el 15 de julio de 2025 la empresa decidió consultar el historial de navegación de los tres meses anteriores de su ordenador corporativo para comprobar a qué estaba dedicando su jornada laboral. La empresa descubrió que el trabajador había dedicado parte de su jornada a realizar trabajos ajenos a la compañía, además de gestionar compras personales. Como recoge Mundo Deportivo , entre enero y mayo de 2025 también había utilizado herramientas de inteligencia artificial. Tras ser despedido, el programador acudió a los tribunales alegando que la empresa había vulnerado su derecho a la intimidad al consultar el historial. Sin embargo, el trabajador conocía las restricciones de uso de los equipos informáticos y los magistrados consideraron justificada la revisión. El 25 de mayo de 2026, el Tribunal Superior de Justicia de Castilla y León confirmó la procedencia del despido. Para ello tuvo en cuenta el conjunto de incumplimientos del trabajador , amparándose en el artículo 54.2.d del Estatuto de los Trabajadores , relativo a la transgresión de la buena fe contractual y al abuso de confianza. En Xataka | La justicia de Castilla y León lo deja claro: Mercadona puede despedirte por visitar más de 7.000 webs en el trabajo",
-      "image": "https://i.blogs.es/c1caad/ia-trabajo-ayuda/1024_2000.jpeg",
+      "full_voice_script": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”. Noticia publicada por Genbeta IA. Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga importando si un libro ha sido escrito por la IA” , dice el escritor y secretario perpetuo de la Academia Francesa. En su ensayo Le Siècle de notre métamorphose , publicado en octubre, reflexiona sobre la inteligencia artificial generativa como uno de los cambios tecnológicos que están transformando nuestra sociedad. Imagina un futuro en el que muchos libros serán híbridos. En ese momento, tal vez los lectores ya no se preocupen de identificar cuáles son los elementos que proceden de cada lado. Como escritor, no se siente amenazado por ello, explica . Da por hecho que estas herramientas terminarán generando obras que podrán igualar y hasta superar a las humanas en muchos ámbitos. Aún espera que haya algo específicamente humano en lo que escribamos. Pero también tiene sus dudas. Por cierto, le han preguntado si cree que en unos años la Academia Francesa empezará a contar entre sus miembros a autores que reconozcan haber escrito sus libros con IA. Él no lo cree. Sí cree en la importancia de informar al lector . Ha planteado la posibilidad de que aparezca en el libro mismo alguna referencia a que ha sido escrito con IA . En octubre planteó incluso el uso de una etiqueta . Lo defendió como un asunto de honestidad. En noviembre volvió a señalar que le parecía razonable que se indique si se ha hecho uso de ella. En cuanto a cómo decidir sobre qué se publica, él apunta que “nunca va a haber una regla mágica” .",
+      "image": "https://i.blogs.es/e61fe7/amin-maalouf/1024_2000.jpeg",
       "source": "Genbeta IA",
-      "link": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores-1",
-      "published": "2026-12-14T19:01:23+00:00"
+      "link": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
+      "published": "2026-12-17T18:01:54+00:00"
     },
     {
       "id": "news_4",
-      "title": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
-      "summary": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares.",
-      "voice_extra": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares.",
+      "title": "Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\"",
+      "summary": "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\".",
+      "voice_extra": "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\".",
       "full_paragraphs": [
-        "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares. Entre las medidas que se adoptaron, Red Eléctrica implantó una operación reforzada que exige recurrir más a menudo a las centrales convencionales, especialmente a los ciclos combinados de gas, para poder garantizar la seguridad del suministro. Sin embargo, esta operación tiene un coste considerable . Este parche técnico ha disparado el coste de los servicios de ajuste del sistema eléctrico hasta casi alcanzar los 800 millones de euros, un sobrecoste que ha terminado trasladándose al recibo de la luz de hogares y empresas, como explica eldiario.es .",
-        "Para poner fin a esta situación y poder mitigar el impacto de este coste, las plantas fotovoltaicas empezarán a asumir parte de las funciones que se habían reservado a esas centrales convencionales, gracias a una tecnología que permite controlar la tensión de red .",
-        "Entendiendo la tensión eléctrica . La electricidad que circula por la red y que acabamos consumiendo necesita mantener unos niveles de tensión , dentro de unos márgenes determinados. Cuando estos valores suben o bajan notablemente, pueden aparecer problemas en el funcionamiento de las instalaciones y comprometer la seguridad del sistema.",
-        "Para evitarlo, se establecieron medidas como el Procedimiento Operativo 7.4 . Aprobada en junio de 2025, esta norma regula el servicio de control de tensión para mantener la estabilidad de la red ante una alta presencia de energías renovables. Está supervisada por la CNMC y operada por Red Eléctrica y abre la participación a instalaciones renovables (por ejemplo, superiores a 5 MW conectadas a la red de transporte), aprovechando la rapidez y flexibilidad de la electrónica de potencia .",
-        "Las fotovoltaicas, al rescate . Para evitar problemas, las centrales convencionales han aportado sus diferentes servicios para mantener las condiciones eléctricas de la red. Ahora, la idea es que las instalaciones renovables participen en la regulación de esta tensión y puedan contribuir a mantener la estabilidad de la red. Concretamente, mediante sistemas electrónicos de control, las plantas fotovoltaicas podrán modificar la potencia reactiva que intercambian con la red para ayudar a mantener la tensión dentro de los valores adecuados.",
-        "Más de 16 GW habilitados . Según los datos que comparte El Español , desde el pasado mes de noviembre ya hay más de 16 GW de capacidad fotovoltaica habilitada para participar en el control de tensión. Para los próximos meses, las previsiones sugieren que se alcanzarán entre 20 y 30 GW antes de marzo de 2027. Una cifra nada desdeñable, si tenemos en cuenta el peso que está adquiriendo la generación solar en el sistema eléctrico español ."
+        "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\". Una negativa que implica muchas otras cosas: largas temporadas en el desierto, decorados muy ambiciosos y tecnología a medida.",
+        "Cinco de la mañana. En la entrevista, Villeneuve se define como un cineasta flexible, curtido en el cine independiente y acostumbrado a \"hacer trampas\" con poco dinero. Pero hay cosas en las que no ha cedido en esta saga, y rodar en el desierto es una. Admite que el desierto y el calor someten al equipo y a los actores a una presión enorme, pero también que tanto sufrimiento compensa. Sobre las pantallas verdes, dice que \"me chupan la energía\" y no generan alegría ni creatividad.",
+        "No es la primera vez. No es la primera vez que se queja de algo similar. En 2017, en en un podcast, decía prácticamente lo mismo , que odia las pantallas verdes y que le deprimen. Para 'La llegada', por ejemplo, se negó a usarlas y construyó los interiores de la nave con decorados reales. Y en 'Blade Runner 2049' convenció a productores muy reacios a pasarse de presupuesto de rodar en escenarios reales y con miniaturas.",
+        "Arrakis existe . La tercera película de 'Dune' volvió al desierto de Liwa, en Abu Dabi: 31 días de rodaje, dos de ellos en Al Ain , con más de 600 profesionales locales. El rodaje incluyó también Islandia y Budapest , con más de 41.800 metros cuadrados de platós interiores y 44.100 al aire libre. El equipo del diseñador de producción Patrice Vermette construyó en el desierto de Abu Dabi un gusano de arena de 91,4 metros de largo, hecho de arena, caliza y yeso.",
+        "Un muro contra la lluvia . Eso no quita para que sí se hayan usado otro tipo de pantallas para sustituir escenarios: en una secuencia de acción nocturna, el director de fotografía Linus Sandgren usó un decorado exterior de 100 por 100 metros con un muro LED de 115 metros de ancho y 16 de alto . Recordó que las pantallas de festivales como Coachella aguantan la lluvia y buscó paneles a prueba de agua. Rodaron unas dos semanas de noche y con máquinas de lluvia, y calcula que el resultado quedó captado al 90 % en cámara.",
+        "Letra pequeña . Rodar sin croma no elimina los efectos digitales. Por ejemplo, los gusanos son CGI sobre arena real (aunque estaba también el que construyó Vermette en Abu Dabi), y DNEG es el más importante de un total de seis estudios de VFX que participaron en la película. En cuanto al croma, hay dos versiones sobre su existencia: en unas entrevistas (como la de CBS), se habla de \"pantallas verdes mínimas\", mientras que Sandgren asegura que quedó descartado desde el principio."
       ],
-      "full_voice_script": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red. Noticia publicada por Xataka. Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento de características similares. Entre las medidas que se adoptaron, Red Eléctrica implantó una operación reforzada que exige recurrir más a menudo a las centrales convencionales, especialmente a los ciclos combinados de gas, para poder garantizar la seguridad del suministro. Sin embargo, esta operación tiene un coste considerable . Este parche técnico ha disparado el coste de los servicios de ajuste del sistema eléctrico hasta casi alcanzar los 800 millones de euros, un sobrecoste que ha terminado trasladándose al recibo de la luz de hogares y empresas, como explica eldiario.es . Para poner fin a esta situación y poder mitigar el impacto de este coste, las plantas fotovoltaicas empezarán a asumir parte de las funciones que se habían reservado a esas centrales convencionales, gracias a una tecnología que permite controlar la tensión de red . Entendiendo la tensión eléctrica . La electricidad que circula por la red y que acabamos consumiendo necesita mantener unos niveles de tensión , dentro de unos márgenes determinados. Cuando estos valores suben o bajan notablemente, pueden aparecer problemas en el funcionamiento de las instalaciones y comprometer la seguridad del sistema. Para evitarlo, se establecieron medidas como el Procedimiento Operativo 7.4 . Aprobada en junio de 2025, esta norma regula el servicio de control de tensión para mantener la estabilidad de la red ante una alta presencia de energías renovables. Está supervisada por la CNMC y operada por Red Eléctrica y abre la participación a instalaciones renovables (por ejemplo, superiores a 5 MW conectadas a la red de transporte), aprovechando la rapidez y flexibilidad de la electrónica de potencia . Las fotovoltaicas, al rescate . Para evitar problemas, las centrales convencionales han aportado sus diferentes servicios para mantener las condiciones eléctricas de la red. Ahora, la idea es que las instalaciones renovables participen en la regulación de esta tensión y puedan contribuir a mantener la estabilidad de la red. Concretamente, mediante sistemas electrónicos de control, las plantas fotovoltaicas podrán modificar la potencia reactiva que intercambian con la red para ayudar a mantener la tensión dentro de los valores adecuados. Más de 16 GW habilitados . Según los datos que comparte El Español , desde el pasado mes de noviembre ya hay más de 16 GW de capacidad fotovoltaica habilitada para participar en el control de tensión. Para los próximos meses, las previsiones sugieren que se alcanzarán entre 20 y 30 GW antes de marzo de 2027. Una cifra nada desdeñable, si tenemos en cuenta el peso que está adquiriendo la generación solar en el sistema eléctrico español .",
-      "image": "https://i.blogs.es/bc3d2c/american-public-power-association-fm5_vcua-bc-unsplash/1024_2000.jpeg",
+      "full_voice_script": "Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\". Noticia publicada por Xataka. Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\". Una negativa que implica muchas otras cosas: largas temporadas en el desierto, decorados muy ambiciosos y tecnología a medida. Cinco de la mañana. En la entrevista, Villeneuve se define como un cineasta flexible, curtido en el cine independiente y acostumbrado a \"hacer trampas\" con poco dinero. Pero hay cosas en las que no ha cedido en esta saga, y rodar en el desierto es una. Admite que el desierto y el calor someten al equipo y a los actores a una presión enorme, pero también que tanto sufrimiento compensa. Sobre las pantallas verdes, dice que \"me chupan la energía\" y no generan alegría ni creatividad. No es la primera vez. No es la primera vez que se queja de algo similar. En 2017, en en un podcast, decía prácticamente lo mismo , que odia las pantallas verdes y que le deprimen. Para 'La llegada', por ejemplo, se negó a usarlas y construyó los interiores de la nave con decorados reales. Y en 'Blade Runner 2049' convenció a productores muy reacios a pasarse de presupuesto de rodar en escenarios reales y con miniaturas. Arrakis existe . La tercera película de 'Dune' volvió al desierto de Liwa, en Abu Dabi: 31 días de rodaje, dos de ellos en Al Ain , con más de 600 profesionales locales. El rodaje incluyó también Islandia y Budapest , con más de 41.800 metros cuadrados de platós interiores y 44.100 al aire libre. El equipo del diseñador de producción Patrice Vermette construyó en el desierto de Abu Dabi un gusano de arena de 91,4 metros de largo, hecho de arena, caliza y yeso. Un muro contra la lluvia . Eso no quita para que sí se hayan usado otro tipo de pantallas para sustituir escenarios: en una secuencia de acción nocturna, el director de fotografía Linus Sandgren usó un decorado exterior de 100 por 100 metros con un muro LED de 115 metros de ancho y 16 de alto . Recordó que las pantallas de festivales como Coachella aguantan la lluvia y buscó paneles a prueba de agua. Rodaron unas dos semanas de noche y con máquinas de lluvia, y calcula que el resultado quedó captado al 90 % en cámara. Letra pequeña . Rodar sin croma no elimina los efectos digitales. Por ejemplo, los gusanos son CGI sobre arena real (aunque estaba también el que construyó Vermette en Abu Dabi), y DNEG es el más importante de un total de seis estudios de VFX que participaron en la película. En cuanto al croma, hay dos versiones sobre su existencia: en unas entrevistas (como la de CBS), se habla de \"pantallas verdes mínimas\", mientras que Sandgren asegura que quedó descartado desde el principio.",
+      "image": "https://i.blogs.es/cec0d4/captura-de-pantalla-2026-12-21-a-las-10.23.02/1024_2000.jpeg",
       "source": "Xataka",
-      "link": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
-      "published": "2026-12-14T21:31:21+01:00"
+      "link": "https://www.xataka.com/cine-y-tv/pantallas-verdes-me-chupan-energia-villeneuve-se-sigue-negando-dune-3-a-dejar-emplear-escenarios-reales",
+      "published": "2026-12-21T12:31:10+01:00"
     },
     {
       "id": "news_5",
-      "title": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen",
-      "summary": "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda.",
-      "voice_extra": "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda.",
+      "title": "“Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos",
+      "summary": "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película.",
+      "voice_extra": "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película.",
       "full_paragraphs": [
-        "Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda. De esta forma pudieron instalar una cámara en el asiento del copiloto, justo donde quedarían los ojos del conductor de un coche británico. En el techo colocaron otra cámara para identificar los vehículos con los que se cruzaban.",
-        "Durante las más de 50 horas de pruebas nocturnas, un observador se encargó de pulsar un botón cada vez que percibía un deslumbramiento que consideraba suficientemente molesto como para interferir en la conducción. Los investigadores disponían así de dos registros que podían comparar: las mediciones de luz y las impresiones del propio observador.",
-        "Los resultados del estudio , publicados en octubre de 2025 y recogidos por Xataka , mostraron que los deslumbramientos eran más probables cuando el Ford Focus circulaba cuesta arriba o tomaba una curva hacia la derecha. En esas circunstancias, resulta más fácil que los ojos del conductor queden expuestos al haz luminoso del vehículo que viene de frente.",
-        "Los investigadores también realizaron una encuesta a 1.850 conductores. El 70% asociaba el problema con las luces más blancas y cerca de la mitad señalaba a los vehículos más altos. Sin embargo, las dificultades para identificar algunos coches durante las pruebas impidieron determinar con precisión cuánto influían características como la altura o la tecnología de sus faros.",
-        "El asunto sigue pendiente de resolverse. El pasado 18 de noviembre de 2026, el Gobierno británico confirmó en una respuesta parlamentaria que había encargado nuevas investigaciones para contribuir a la revisión internacional de las normas de iluminación de los vehículos.",
-        "En Motorpasión | Ni micro-LED ni sensores: un ingeniero vallisoletano eliminó los deslumbramientos en 1966 con una malla de aluminio"
+        "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película. Con solo dos dedos pulsó dos notas graves. Se repetían una tras otra. Y así varias veces.",
+        "Spielberg se echó a reír. “Pensé que estaba bromeando” , recuerda en el documental sobre el trabajo de Williams . “La música de John Williams” es un documental sobre la carrera de este compositor que se estrenó en 2024. Está disponible en Disney+ (una de las plataformas accesibles desde el programa Kodi ).",
+        "Hasta llegó a pensar que la película se iba a quedar sin orquesta , es decir, que Williams iba a componer toda la música solo con el piano. En el documental, Spielberg cuenta cómo Williams le insistió en que volviera a escuchar el tema. Y entonces empezó a comprender qué podía hacer con él. Esas dos notas (mi y fa) se pueden interpretar lentamente y casi en un susurro o más fuerte y más rápidamente. Una forma de alertar de que el tiburón está cerca , antes de que aparezca en pantalla. Y fue muy efectivo, ya que todos los que hemos visto la película identificamos inmediatamente esas dos notas con el escualo.",
+        "Williams y Spielberg ya habían colaborado en una película anteriormente. Se trataba de “Loca evasión”. Estrenada en 1974. La siguiente de Spielberg fue “Tiburón”. Se estrenó en 1975 y fue un éxito de taquilla . Batiría el récord en Estados Unidos y Canadá. Además, contribuiría a establecer el modelo de estreno en verano de las grandes producciones de Hollywood.",
+        "En la lista del American Film Institute de las mejores bandas sonoras de cine americano ocupa el sexto lugar. La banda sonora también le valió a Williams su segundo Óscar en 1976 (había ganado otro por “El violinista en el tejado”).",
+        "En Xataka | Nadie sabía cómo rugía un T-Rex hasta que llegó Spielberg con 'Jurassic Park': la historia de un sonido monstruoso"
       ],
-      "full_voice_script": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen. Noticia publicada por Genbeta. Para estudiar los deslumbramientos que sufren los conductores británicos, los investigadores del Transport Research Laboratory (TRL) escogieron un Ford Focus con el volante a la izquierda. De esta forma pudieron instalar una cámara en el asiento del copiloto, justo donde quedarían los ojos del conductor de un coche británico. En el techo colocaron otra cámara para identificar los vehículos con los que se cruzaban. Durante las más de 50 horas de pruebas nocturnas, un observador se encargó de pulsar un botón cada vez que percibía un deslumbramiento que consideraba suficientemente molesto como para interferir en la conducción. Los investigadores disponían así de dos registros que podían comparar: las mediciones de luz y las impresiones del propio observador. Los resultados del estudio , publicados en octubre de 2025 y recogidos por Xataka , mostraron que los deslumbramientos eran más probables cuando el Ford Focus circulaba cuesta arriba o tomaba una curva hacia la derecha. En esas circunstancias, resulta más fácil que los ojos del conductor queden expuestos al haz luminoso del vehículo que viene de frente. Los investigadores también realizaron una encuesta a 1.850 conductores. El 70% asociaba el problema con las luces más blancas y cerca de la mitad señalaba a los vehículos más altos. Sin embargo, las dificultades para identificar algunos coches durante las pruebas impidieron determinar con precisión cuánto influían características como la altura o la tecnología de sus faros. El asunto sigue pendiente de resolverse. El pasado 18 de noviembre de 2026, el Gobierno británico confirmó en una respuesta parlamentaria que había encargado nuevas investigaciones para contribuir a la revisión internacional de las normas de iluminación de los vehículos. En Motorpasión | Ni micro-LED ni sensores: un ingeniero vallisoletano eliminó los deslumbramientos en 1966 con una malla de aluminio",
-      "image": "https://i.blogs.es/cfcfa3/luces-led-coche/1024_2000.jpeg",
+      "full_voice_script": "“Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos. Noticia publicada por Genbeta. El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película. Con solo dos dedos pulsó dos notas graves. Se repetían una tras otra. Y así varias veces. Spielberg se echó a reír. “Pensé que estaba bromeando” , recuerda en el documental sobre el trabajo de Williams . “La música de John Williams” es un documental sobre la carrera de este compositor que se estrenó en 2024. Está disponible en Disney+ (una de las plataformas accesibles desde el programa Kodi ). Hasta llegó a pensar que la película se iba a quedar sin orquesta , es decir, que Williams iba a componer toda la música solo con el piano. En el documental, Spielberg cuenta cómo Williams le insistió en que volviera a escuchar el tema. Y entonces empezó a comprender qué podía hacer con él. Esas dos notas (mi y fa) se pueden interpretar lentamente y casi en un susurro o más fuerte y más rápidamente. Una forma de alertar de que el tiburón está cerca , antes de que aparezca en pantalla. Y fue muy efectivo, ya que todos los que hemos visto la película identificamos inmediatamente esas dos notas con el escualo. Williams y Spielberg ya habían colaborado en una película anteriormente. Se trataba de “Loca evasión”. Estrenada en 1974. La siguiente de Spielberg fue “Tiburón”. Se estrenó en 1975 y fue un éxito de taquilla . Batiría el récord en Estados Unidos y Canadá. Además, contribuiría a establecer el modelo de estreno en verano de las grandes producciones de Hollywood. En la lista del American Film Institute de las mejores bandas sonoras de cine americano ocupa el sexto lugar. La banda sonora también le valió a Williams su segundo Óscar en 1976 (había ganado otro por “El violinista en el tejado”). En Xataka | Nadie sabía cómo rugía un T-Rex hasta que llegó Spielberg con 'Jurassic Park': la historia de un sonido monstruoso",
+      "image": "https://i.blogs.es/230a43/pelicula-tiburon/1024_2000.jpeg",
       "source": "Genbeta",
-      "link": "https://www.genbeta.com/actualidad/estudio-analizo-potencia-faros-led-coches-conclusion-que-todos-conductores-conocen",
-      "published": "2026-12-14T18:31:28+01:00"
+      "link": "https://www.genbeta.com/celebrities/pense-que-estaba-bromeando-hace-50-anos-steven-spielberg-no-se-dio-cuenta-que-estaba-escuchando-mejores-bandas-sonoras-todos-tiempos",
+      "published": "2026-12-21T11:01:15+01:00"
     }
   ],
   "vip_hack_of_the_week": {
-    "tag": "Optimización Gamer",
-    "title": "Liberar memoria RAM oculta en 5 segundos antes de jugar",
-    "body": "En Chrome o Telegram, cierra las pestañas en segundo plano y activa el modo 'No Molestar' durante tu partida: evita micro-tirones de pantalla cuando buscas récords de menos de 100 milisegundos."
+    "tag": "Batería Inmortal",
+    "title": "5 ajustes que alargan la batería de tu celular hasta 2 horas",
+    "body": "1) Activa el modo oscuro en pantallas OLED. 2) Baja la tasa de refresco a 60 Hz. 3) Desactiva la ubicación 'siempre activa' en apps que no la necesitan. 4) Limita las apps en segundo plano. 5) Mantén la carga entre 20% y 80% para cuidar la batería a largo plazo."
   },
   "weekly_jokes": [
-    "Mi cargador original lo perdí hace años. El que uso carga 1% por hora, pero le tengo cariño: me enseñó paciencia.",
-    "Si el Wi-Fi fuera una persona, sería ese amigo que promete ir a la fiesta y aparece cuando ya te fuiste.",
-    "Mi cuenta de ahorros y mi batería tienen algo en común: las dos llegan al 5% a mitad de mes.",
-    "Si grabas un video vertical te dirán 'ponlo horizontal'; si lo grabas horizontal, 'ponlo vertical'. La tecnología es una dictadura.",
-    "Dormir 8 horas es fácil. Lo difícil es que el celular no te avise a las 3 a.m. que 'tu almacenamiento está casi lleno'.",
-    "Cuando el celular dice 'almacenamiento casi lleno' yo borro dos fotos repetidas y una app que nunca abrí. Dolor mínimo, espacio máximo.",
-    "La tía del grupo familiar: 'Cuidado con el 5G'. La misma tía a las 5 a.m.: reenvía 45 bendiciones con fotos de flores.",
-    "Le pedí a una IA que dibujara un gato. Me dio un gato con siete patas y cara de ofendido. Igualito a mi jefe un lunes.",
-    "Los términos y condiciones son el único libro que todos hemos 'leído' y nadie ha abierto.",
-    "— Papá, ¿qué es la nube?<br>— Es donde el celular guarda lo que yo no quiero que mamá vea."
+    "Mi laptop tiene 47 pestañas abiertas y yo solo recuerdo por qué abrí dos.",
+    "Mi estado de WhatsApp dura 24 horas. Mi arrepentimiento por subirlo, dos minutos.",
+    "Mi hijo me explicó qué es un meme. Llevo tres semanas explicándoselo a mi familia y nadie se ríe.",
+    "— Mesero, ¿cuál es la clave del Wi-Fi?<br>— Pida el combo y se la doy.<br>— ¿Y si pido solo el café?<br>— Le damos la clave... del negocio de enfrente.",
+    "Mi cámara frontal es muy honesta; por eso le dejé de hablar.",
+    "— Hijo, ¿por qué llevas tanto tiempo en el teléfono?<br>— Estudiando, mamá.<br>— ¿Y por qué es un video de gatos?<br>— Biología felina avanzada.",
+    "El Wi-Fi de mi casa tiene tres rayitas de señal y aun así la página tarda una eternidad. Mucha actitud y poca conexión.",
+    "Le pedí consejo financiero a un chatbot y me dijo: 'Diversifica'. Ahora tengo diez apps de delivery y ninguna comida.",
+    "Un 'ya casi llego' por WhatsApp es el equivalente moderno a 'el cheque está en el correo'.",
+    "Yo: 'Voy a usar el teléfono 5 minutos'. El teléfono, 2 horas después: 'Hola de nuevo'."
   ],
   "weekly_truths": [
     {
-      "emoji": "📶",
-      "color": "blue",
-      "title": "El Wi-Fi del Vecino",
-      "body": "<strong>Señal:</strong> 5 rayitas.<br><strong>Velocidad:</strong> la de una tortuga con sueño.<br><strong>Clave:</strong> recién cambiada."
+      "emoji": "🎙️",
+      "color": "cyan",
+      "title": "La Ley del Audio de WhatsApp",
+      "body": "• <strong>0 a 15 seg:</strong> Escuchable con paciencia.<br>• <strong>15 a 45 seg:</strong> Lo pongo en 1.5x de inmediato.<br>• <strong>Más de 1 min:</strong> Eso ya no es un audio, es un podcast. ¡Llámame mejor!"
     },
     {
-      "emoji": "🛒",
-      "color": "emerald",
-      "title": "Compras por Internet",
-      "body": "<strong>En la foto:</strong> Camiseta ajustada estilo cyberpunk.<br><strong>Lo que llega:</strong> Un mantel de cocina transparente con dos huecos para los brazos."
+      "emoji": "🔔",
+      "color": "pink",
+      "title": "Notificaciones",
+      "body": "<strong>Importante:</strong> 1 mensaje de tu jefe.<br><strong>Urgentísimo:</strong> 47 avisos de apps que no recuerdas haber instalado."
     },
     {
-      "emoji": "📸",
+      "emoji": "🔌",
       "color": "amber",
-      "title": "La Galería del Celular",
-      "body": "10.000 fotos: 9.800 son capturas de pantalla, 150 son la misma selfie y ninguna es la que estás buscando."
+      "title": "El Cargador Sagrado",
+      "body": "Todos tenemos <strong>un</strong> cargador que sí funciona. Se presta con ceremonia y se devuelve bajo juramento."
     },
     {
-      "emoji": "📱",
-      "color": "blue",
-      "title": "La Pantalla Rota",
-      "body": "Nivel 1: una rajadura pequeña.<br>Nivel 2: 'ya me acostumbré'.<br>Nivel 3: lees el mensaje en forma de rompecabezas."
+      "emoji": "🤖",
+      "color": "purple",
+      "title": "La IA: Expectativa vs Realidad",
+      "body": "<strong>La gente:</strong> <em>\"La IA va a dominar el mundo con robots asesinos...\"</em><br><strong>La IA en la vida real:</strong> Dibuja personas con 7 dedos en una mano y confunde un chihuahua con un muffin."
     }
   ],
   "game_layout": {
@@ -247,7 +247,7 @@
   ],
   "seo": {
     "title": "ByteZone Arcade | Juegos Gratis, Ranking Semanal y Noticias de IA",
-    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Google presenta un Gemini mucho más ambicioso: así funciona su…",
+    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Dejó que una IA hiciera toda la carrera por él… y acabó con un…",
     "keywords": [
       "juegos arcade online gratis",
       "juegos sin descargar",
@@ -261,35 +261,35 @@
       "mini juegos para Telegram",
       "juegos para celular",
       "retos entre amigos",
-      "google",
-      "gemini",
-      "altman",
-      "amodei",
-      "trabajo",
-      "confirmado",
-      "justicia",
-      "estatuto"
+      "dejó",
+      "openai",
+      "amin",
+      "maalouf",
+      "denis",
+      "villeneuve",
+      "dune",
+      "hollywood"
     ],
     "trending_terms": [
-      "Google",
-      "Gemini",
-      "Altman",
-      "Amodei",
-      "trabajo",
-      "Confirmado",
-      "Justicia",
-      "Estatuto"
+      "Dejó",
+      "OpenAI",
+      "Amin",
+      "Maalouf",
+      "Denis",
+      "Villeneuve",
+      "Dune",
+      "Hollywood"
     ],
-    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
-    "lastmod": "2026-12-14"
+    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
+    "lastmod": "2026-12-21"
   },
   "promo_kit": {
     "whatsapp_status": [
       "🎮 Torneo semanal nuevo en ByteZone: ranking reiniciado, ¡todos empiezan de cero! ⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo? Juega gratis 👉 https://megabotp2p.github.io/bytezone/",
-      "🔥 ¿Cuánto duras en Neon Stacker? Reta a tus amigos en el ranking semanal 👉 https://megabotp2p.github.io/bytezone/",
-      "🤖 Noticia IA de la semana: Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
+      "🏆 Campeones de la semana pasada → Test de Reflejos: Jugador_583 (401 ms)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
+      "🤖 Noticia IA de la semana: Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
     ],
-    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Google #Gemini #Altman",
+    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Dejó #OpenAI #Amin",
     "hashtags": [
       "#juegosgratis",
       "#arcade",
@@ -298,17 +298,23 @@
       "#IA",
       "#tecnologia",
       "#telegram",
-      "#Google",
-      "#Gemini",
-      "#Altman"
+      "#Dejó",
+      "#OpenAI",
+      "#Amin"
     ],
     "challenge_lines": [
       "⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo?",
       "🏗️ Récord de Neon Stacker: 48 pisos (RATG). ¿Llegas más alto?"
     ],
-    "last_week_champions_text": ""
+    "last_week_champions_text": "🏆 Campeones de la semana pasada → Test de Reflejos: Jugador_583 (401 ms)"
   },
-  "last_week_champions": {},
+  "last_week_champions": {
+    "reflex": {
+      "name": "Jugador_583",
+      "score": 401,
+      "country": "AR"
+    }
+  },
   "all_time_records": {
     "stacker": {
       "name": "RATG",
@@ -327,8 +333,8 @@
     }
   },
   "agent_report": {
-    "generated_at": "2026-12-14T16:40:09.721788-04:00",
-    "week_id": "W2026-12-14",
+    "generated_at": "2026-12-21T07:40:42.171689-04:00",
+    "week_id": "W2026-12-21",
     "traffic_status": "bajo",
     "traffic": {
       "devices_7d": 0,
@@ -370,7 +376,7 @@
     "actions": [
       "Noticias renovadas: 5 historias nuevas (se evitaron los titulares de la semana anterior).",
       "Humor renovado: 10 chistes y 4 'verdades tech' nuevas.",
-      "SEO: meta-tags actualizados con palabras clave de la semana (Google, Gemini, Altman, Amodei, trabajo), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
+      "SEO: meta-tags actualizados con palabras clave de la semana (Dejó, OpenAI, Amin, Maalouf, Denis), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
       "Kit de promoción listo (textos para WhatsApp/Telegram/redes con los récords actuales).",
       "Telegram: sin token/chat configurados (envío automático desactivado).",
       "Sin rotación: 0 partidas registradas en 7 días (se necesitan 30 para rotar titulares automáticamente). Todos los juegos siguen disponibles entre Portada y Baúl.",

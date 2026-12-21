@@ -77,32 +77,39 @@
       "devices": 0,
       "views": 0,
       "ads": 0
+    },
+    {
+      "week_id": "W2026-12-21",
+      "plays": 0,
+      "devices": 0,
+      "views": 0,
+      "ads": 0
     }
   ],
   "last_news_keys": [
-    "google presenta un gemini mucho más ambi",
-    "es una tecnología muy poderosa pero pued",
-    "confirmado la justicia determina que uti",
-    "españa está enseñando a sus plantas sola",
-    "un estudio analizó la potencia de los fa"
+    "dejó que una ia hiciera toda la carrera",
+    "la alarma de openai vio que su ia se sal",
+    "amin maalouf no estoy seguro de que dent",
+    "denis villeneuve director de dune 3 en h",
+    "pensé que estaba bromeando hace 50 años"
   ],
   "last_joke_ids": [
-    4,
-    13,
-    24,
-    26,
-    36,
-    2,
-    35,
-    32,
-    20,
-    23
+    27,
+    18,
+    29,
+    30,
+    43,
+    8,
+    1,
+    12,
+    25,
+    37
   ],
   "last_truth_ids": [
-    4,
-    3,
-    5,
-    11
+    0,
+    6,
+    10,
+    1
   ],
   "champions_archive": {}
 }
