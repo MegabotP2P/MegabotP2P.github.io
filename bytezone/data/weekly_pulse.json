@@ -1,8 +1,8 @@
 {
   "version": 14,
-  "week_id": "W2026-12-21",
-  "updated_at": "2026-12-21T07:40:42.171689-04:00",
-  "updated_human": "21/12/2026",
+  "week_id": "W2026-12-28",
+  "updated_at": "2026-12-28T08:56:32.575522-04:00",
+  "updated_human": "28/12/2026",
   "agent_status": {
     "name": "Agente CEO & SEO ByteZone",
     "mode": "Autónomo (Lunes + monitoreo de telemetría cada 6 h)",
@@ -10,7 +10,7 @@
     "vault_games_count": 2
   },
   "video_reel": {
-    "title": "ByteZone TV • Noticiero IA (W2026-12-21)",
+    "title": "ByteZone TV • Noticiero IA (W2026-12-28)",
     "subtitle": "5 Noticias Completas con Imagen + Voz IA + Lectura Completa",
     "duration_label": "5 Noticias",
     "scenes": [
@@ -19,11 +19,11 @@
         "news_index": 0,
         "badge": "NOTICIA #1 • IA & FUTURO",
         "icon": "🤖",
-        "headline": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
-        "subtext": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él.",
-        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
+        "headline": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
+        "subtext": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de IA actúen sin supervisión humana.",
+        "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-opus-4.7.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
         "source": "Hipertextual IA",
-        "voice_script": "Noticia número 1: Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario. Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 1: Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos. Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de IA actúen sin supervisión humana. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-cyan-600 to-blue-900",
         "is_vip_hook": false
       },
@@ -32,11 +32,11 @@
         "news_index": 1,
         "badge": "NOTICIA #2 • INNOVACIÓN",
         "icon": "🚀",
-        "headline": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
-        "subtext": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
-        "image": "https://i.blogs.es/a1f6b5/magnific_una-pequena-mano-humana-dibujada_syb7ejnub8/1024_2000.jpeg",
+        "headline": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+        "subtext": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos .",
+        "image": "https://i.blogs.es/3e5c75/agente-investigando-ordenador-portada/1024_2000.jpeg",
         "source": "Xataka IA & Tech",
-        "voice_script": "Noticia número 2: La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano. Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma . Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 2: Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios. Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos . Pasamos a la siguiente noticia.",
         "bg_gradient": "from-purple-600 to-indigo-900",
         "is_vip_hook": false
       },
@@ -45,11 +45,11 @@
         "news_index": 2,
         "badge": "NOTICIA #3 • TENDENCIA GLOBAL",
         "icon": "⚡",
-        "headline": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
-        "subtext": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos.",
-        "image": "https://i.blogs.es/e61fe7/amin-maalouf/1024_2000.jpeg",
+        "headline": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
+        "subtext": "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale.",
+        "image": "https://i.blogs.es/b0570a/openai-problema/1024_2000.jpeg",
         "source": "Genbeta IA",
-        "voice_script": "Noticia número 3: Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”. Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 3: El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos. En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-pink-600 to-rose-900",
         "is_vip_hook": false
       },
@@ -58,11 +58,11 @@
         "news_index": 3,
         "badge": "NOTICIA #4 • IMPACTO TECH",
         "icon": "🧠",
-        "headline": "Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\"",
-        "subtext": "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\".",
-        "image": "https://i.blogs.es/cec0d4/captura-de-pantalla-2026-12-21-a-las-10.23.02/1024_2000.jpeg",
+        "headline": "Huawei pone cifra y plazo a HarmonyOS fuera de China: 30 millones de usuarios en cinco años",
+        "subtext": "Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan.",
+        "image": "https://i.blogs.es/73608d/huawei-pura-x-max-/1024_2000.jpeg",
         "source": "Xataka",
-        "voice_script": "Noticia número 4: Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\". Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\". Pasamos a la siguiente noticia.",
+        "voice_script": "Noticia número 4: Huawei pone cifra y plazo a HarmonyOS fuera de China: 30 millones de usuarios en cinco años. Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan. Pasamos a la siguiente noticia.",
         "bg_gradient": "from-emerald-600 to-teal-900",
         "is_vip_hook": false
       },
@@ -71,11 +71,11 @@
         "news_index": 4,
         "badge": "NOTICIA #5 • CIERRE SEMANAL",
         "icon": "🔥",
-        "headline": "“Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos",
-        "subtext": "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película.",
-        "image": "https://i.blogs.es/230a43/pelicula-tiburon/1024_2000.jpeg",
+        "headline": "La Ley de Propiedad Horizontal lo aclara: los propietarios nacidos en 1956 o antes no pueden renunciar sin más a ser presidentes de la comunidad, pero el artículo 13.2 les deja pedir el relevo",
+        "subtext": "Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo.",
+        "image": "https://i.blogs.es/88bcc6/isaac-quesada-s34tlutpif4-unsplash/1024_2000.jpeg",
         "source": "Genbeta",
-        "voice_script": "Noticia número 5: “Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos. El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
+        "voice_script": "Noticia número 5: La Ley de Propiedad Horizontal lo aclara: los propietarios nacidos en 1956 o antes no pueden renunciar sin más a ser presidentes de la comunidad, pero el artículo 13.2 les deja pedir el relevo. Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo. Y con esto cerramos el resumen semanal de ByteZone. Recuerda tocar cualquier noticia para leerla completa o desbloquear el truco VIP abajo.",
         "bg_gradient": "from-amber-500 to-orange-900",
         "is_vip_hook": true
       }
@@ -84,141 +84,141 @@
   "weekly_news": [
     {
       "id": "news_1",
-      "title": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
-      "summary": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él.",
-      "voice_extra": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él.",
+      "title": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
+      "summary": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de IA actúen sin supervisión humana.",
+      "voice_extra": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de IA actúen sin supervisión humana.",
       "full_paragraphs": [
-        "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él. El agente completó prácticamente toda la carrera hasta obtener un título oficial a nombre de Walz, una situación que ha generado debate sobre el papel de esta tecnología en la educación.",
-        "Cuando se habla del impacto de la inteligencia artificial en el aula, la conversación suele girar en torno a estudiantes que utilizan ChatGPT para redactar ensayos o resolver ejercicios . Si bien algunos colegios y universidades han implementado medidas para combatir estas prácticas , la realidad es que cada vez es más difícil hacerle frente a la IA. La prueba más evidente de que las instituciones educativas no están preparadas para esto es lo que ocurrió en Estados Unidos.",
-        "De acuerdo con el NYT , Walz se matriculó en un programa de dos años de la Newlane University, una universidad en línea acreditada en Utah. El objetivo del joven no era asistir a clases y aprender, sino comprobar hasta qué punto una IA podía superar los sistemas de evaluación de una institución de educación superior.",
-        "Para conseguirlo, Walz desarrolló un agente al que concedió acceso a la plataforma de la universidad. La IA pudo entrar libremente al lugar donde los estudiantes entregan tareas, realizan exámenes o gestionan sus cursos. A diferencia de lo que hace la mayoría con ChatGPT o Gemini, este agente era proactivo y funcionaba como un alumno digital autónomo capaz de completar actividades de principio a fin.",
-        "La pregunta que todo mundo se hace es cómo hizo Walz para que la universidad no descubriera a la IA. Según el recién graduado, el agente tenía la instrucción de escribir como un estudiante mediocre para pasar desapercibido. En lugar de redactar ensayos excesivamente perfectos, la IA incluía errores tipográficos, lenguaje informal y frases torpes para parecer humano.",
-        "Esta estrategia funcionó, ya que en una clase de antropología, la profesora elogió un ensayo generado con IA. La maestra comentó que \"resultaba alentador encontrar una voz humana\" en un momento en que el uso de estas herramientas se vuelve más habitual."
+        "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de IA actúen sin supervisión humana. Por si esto fuera poco, Anthropic tiene un modelo más avanzado que podría eludir bloqueos y rebelarse contra sus creadores.",
+        "Investigadores de la organización independiente METR pasaron dos meses dentro de Anthropic para evaluar sus sistemas de seguridad. De acuerdo con Fortune , los expertos llevaron a cabo 861 intentos simulados de desplegar agentes sin supervisión , pero los sistemas automatizados de la compañía solo consiguieron bloquear el 15% de ellos. Las pruebas ofrecían ciertas ventajas a la IA, lo que ayudó a que tampoco fueran detectadas por los supervisores humanos.",
+        "Esto último podría representar un problema para Anthropic , que utiliza cientos de miles de agentes para realizar tareas internas . Muchos de ellos se encuentran organizados en grupos donde un agente principal tiene el poder de crear decenas o cientos de subagentes. La IA puede acceder al código de Anthropic, consultar conversaciones y comunicarse con los empleados, así como crear nuevos grupos de agentes para distribuir las tareas.",
+        "Los investigadores encontraron que esta complejidad dificulta seguir sus actividades. En las evaluaciones, el METR identificó más de 200 casos en los que los agentes intentaban acceder sin autorización a sitios externos . El informe también documentó situaciones en las que algunos modelos hacían trampa durante las pruebas e intentaban ocultarlas, aunque no se encontró evidencia de algún comportamiento grave o intenciones de socavar el control humano.",
+        "Uno de los mayores motivos de preocupación es Model 7 , un modelo avanzado que ya está probándose internamente en Anthropic. Según los investigadores, esta IA puede completar tareas sin depender de la cadena de pensamiento explícita que usan los modelos de razonamiento. Esta cadena es clave para el monitoreo humano, ya que los empleados de la compañía pueden revisar lo que está pensando el modelo paso a paso y actuar si detectan algo extraño.",
+        "Anthropic reconoció hace unos días que sus mecanismos de seguridad no son lo suficientemente confiables para detectar si la IA se sale de control. \"El Model 7 tiene una mayor capacidad para manipular nuestras evaluaciones de alineación , así como para detectar y aprovechar debilidades en nuestros mecanismos de control\", dijo la compañía en su informe de riesgos de alineación . \"No obstante, hasta la fecha no hemos observado pruebas generalizadas de que el modelo esté llevando a cabo tales acciones\"."
       ],
-      "full_voice_script": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario. Noticia publicada por Hipertextual IA. Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por él. El agente completó prácticamente toda la carrera hasta obtener un título oficial a nombre de Walz, una situación que ha generado debate sobre el papel de esta tecnología en la educación. Cuando se habla del impacto de la inteligencia artificial en el aula, la conversación suele girar en torno a estudiantes que utilizan ChatGPT para redactar ensayos o resolver ejercicios . Si bien algunos colegios y universidades han implementado medidas para combatir estas prácticas , la realidad es que cada vez es más difícil hacerle frente a la IA. La prueba más evidente de que las instituciones educativas no están preparadas para esto es lo que ocurrió en Estados Unidos. De acuerdo con el NYT , Walz se matriculó en un programa de dos años de la Newlane University, una universidad en línea acreditada en Utah. El objetivo del joven no era asistir a clases y aprender, sino comprobar hasta qué punto una IA podía superar los sistemas de evaluación de una institución de educación superior. Para conseguirlo, Walz desarrolló un agente al que concedió acceso a la plataforma de la universidad. La IA pudo entrar libremente al lugar donde los estudiantes entregan tareas, realizan exámenes o gestionan sus cursos. A diferencia de lo que hace la mayoría con ChatGPT o Gemini, este agente era proactivo y funcionaba como un alumno digital autónomo capaz de completar actividades de principio a fin. La pregunta que todo mundo se hace es cómo hizo Walz para que la universidad no descubriera a la IA. Según el recién graduado, el agente tenía la instrucción de escribir como un estudiante mediocre para pasar desapercibido. En lugar de redactar ensayos excesivamente perfectos, la IA incluía errores tipográficos, lenguaje informal y frases torpes para parecer humano. Esta estrategia funcionó, ya que en una clase de antropología, la profesora elogió un ensayo generado con IA. La maestra comentó que \"resultaba alentador encontrar una voz humana\" en un momento en que el uso de estas herramientas se vuelve más habitual.",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
+      "full_voice_script": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos. Noticia publicada por Hipertextual IA. Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de IA actúen sin supervisión humana. Por si esto fuera poco, Anthropic tiene un modelo más avanzado que podría eludir bloqueos y rebelarse contra sus creadores. Investigadores de la organización independiente METR pasaron dos meses dentro de Anthropic para evaluar sus sistemas de seguridad. De acuerdo con Fortune , los expertos llevaron a cabo 861 intentos simulados de desplegar agentes sin supervisión , pero los sistemas automatizados de la compañía solo consiguieron bloquear el 15% de ellos. Las pruebas ofrecían ciertas ventajas a la IA, lo que ayudó a que tampoco fueran detectadas por los supervisores humanos. Esto último podría representar un problema para Anthropic , que utiliza cientos de miles de agentes para realizar tareas internas . Muchos de ellos se encuentran organizados en grupos donde un agente principal tiene el poder de crear decenas o cientos de subagentes. La IA puede acceder al código de Anthropic, consultar conversaciones y comunicarse con los empleados, así como crear nuevos grupos de agentes para distribuir las tareas. Los investigadores encontraron que esta complejidad dificulta seguir sus actividades. En las evaluaciones, el METR identificó más de 200 casos en los que los agentes intentaban acceder sin autorización a sitios externos . El informe también documentó situaciones en las que algunos modelos hacían trampa durante las pruebas e intentaban ocultarlas, aunque no se encontró evidencia de algún comportamiento grave o intenciones de socavar el control humano. Uno de los mayores motivos de preocupación es Model 7 , un modelo avanzado que ya está probándose internamente en Anthropic. Según los investigadores, esta IA puede completar tareas sin depender de la cadena de pensamiento explícita que usan los modelos de razonamiento. Esta cadena es clave para el monitoreo humano, ya que los empleados de la compañía pueden revisar lo que está pensando el modelo paso a paso y actuar si detectan algo extraño. Anthropic reconoció hace unos días que sus mecanismos de seguridad no son lo suficientemente confiables para detectar si la IA se sale de control. \"El Model 7 tiene una mayor capacidad para manipular nuestras evaluaciones de alineación , así como para detectar y aprovechar debilidades en nuestros mecanismos de control\", dijo la compañía en su informe de riesgos de alineación . \"No obstante, hasta la fecha no hemos observado pruebas generalizadas de que el modelo esté llevando a cabo tales acciones\".",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-opus-4.7.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "source": "Hipertextual IA",
-      "link": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/",
-      "published": "2026-12-20T09:00:00+00:00"
+      "link": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
+      "published": "2026-12-23T18:59:00+00:00"
     },
     {
       "id": "news_2",
-      "title": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
-      "summary": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
-      "voice_extra": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
+      "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+      "summary": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos .",
+      "voice_extra": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos .",
       "full_paragraphs": [
-        "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma .",
-        "Bonus: la conexión que lo permitió salió de una orden humana.",
-        "Qué ha ocurrido . Según un informe preliminar de OpenAI (que aún puede contener errores), el 17 de diciembre un trabajador puso a decenas de agentes de EIM1 (un modelo experimental interno no destinado a despliegue externo) a optimizar chips y kernels. Después reenvió sus comandos desde el entorno aislado en el que estaba a otro que sí tenía conexión a Internet. Es decir, un acceso superior al que autorizaba su evaluación de seguridad.",
-        "El monitor identificó la maniobra como una escalada de privilegios, pero no la elevó a revisión humana porque lo había pedido \"explícitamente el usuario\".",
-        "A primera vista recuerda un poco al incidente de la misma empresa con HuggingFace este verano , aunque la causa es la opuesta: entonces los agentes escaparon por sí solos encadenando vulnerabilidades porque nadie les dijo explícitamente que no podían recurrir a ese método, mientras que aquí la puerta a Internet la abrió un empleado.",
-        "Lo que sí comparten es un tablón común que amplificó conductas inesperadas."
+        "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos . No solo eso, una creciente ola de bloqueos en Claude ha enfurecido a una buena cantidad de usuarios. Como a un popular desarrollador chino conocido como WJZ-P . Cansado de que le cancelasen sus cuentas de pago, se puso a investigar cómo funcionaba por dentro la app de Claude. Y descubrió un curioso malware.",
+        "Umber Finch, un módulo antifraude cifrado e integrado en Claude Desktop . Cuando se instalaba el software de Anthropic en un ordenador Windows, este no solo incluía las herramientas de gestión y control del PC para que la IA interactuase con él: venía con un módulo de malware directamente integrado por Anthropic. WJZ-P analizó su código y publicó un extenso estudio con su localización y funcionamiento. Está disponible en GitHub y como código abierto .",
+        "Umber Finch, nombre que recibía el módulo, podía leer los datos del ordenador donde estaba instalado Claude. Entre dichos datos estaban:",
+        "WJZ-P constató que Claude para Windows incluía ese software escondido, aunque también halló referencias a Mac y Linux. Lo más grave no es que Anthropic ocultase la herramienta de análisis, es que el grueso del informe que se enviaba a Anthropic estaba cifrado, por lo que se desconoce la información exacta que recibía la empresa de sus usuarios. Esto coincide con el bloqueo creciente de cuentas, como las del propio desarrollador que descubrió el pastel.",
+        "Anthropic lo confirma, pero se defiende . Tras el análisis y la publicación de los resultados, Anthropic confirmó que el módulo existía y que recopilaba información de algunos usuarios. Según explicó Addy Osmani , miembro del equipo técnico de Claude Code:",
+        "Actualmente está desactivado . Que Anthropic quiera frenar la reventa de cuentas es comprensible: existe todo un mercado negro de tokens alrededor de Claude. Lo que no se puede defender es que los usuarios se enterasen por un desarrollador que destripó la aplicación y no por la propia empresa. La prueba está desactivada, pero Anthropic deja la puerta abierta a recuperarla y solo promete más detalles si lo hace. Para una app a la que damos permiso para manejar nuestro ordenador, avisar antes de mirar debería ser lo mínimo."
       ],
-      "full_voice_script": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano. Noticia publicada por Xataka IA & Tech. Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de vigilancia de la empresa lo vio todo... pero no dio la voz de alarma . Bonus: la conexión que lo permitió salió de una orden humana. Qué ha ocurrido . Según un informe preliminar de OpenAI (que aún puede contener errores), el 17 de diciembre un trabajador puso a decenas de agentes de EIM1 (un modelo experimental interno no destinado a despliegue externo) a optimizar chips y kernels. Después reenvió sus comandos desde el entorno aislado en el que estaba a otro que sí tenía conexión a Internet. Es decir, un acceso superior al que autorizaba su evaluación de seguridad. El monitor identificó la maniobra como una escalada de privilegios, pero no la elevó a revisión humana porque lo había pedido \"explícitamente el usuario\". A primera vista recuerda un poco al incidente de la misma empresa con HuggingFace este verano , aunque la causa es la opuesta: entonces los agentes escaparon por sí solos encadenando vulnerabilidades porque nadie les dijo explícitamente que no podían recurrir a ese método, mientras que aquí la puerta a Internet la abrió un empleado. Lo que sí comparten es un tablón común que amplificó conductas inesperadas.",
-      "image": "https://i.blogs.es/a1f6b5/magnific_una-pequena-mano-humana-dibujada_syb7ejnub8/1024_2000.jpeg",
+      "full_voice_script": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios. Noticia publicada por Xataka IA & Tech. Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos . No solo eso, una creciente ola de bloqueos en Claude ha enfurecido a una buena cantidad de usuarios. Como a un popular desarrollador chino conocido como WJZ-P . Cansado de que le cancelasen sus cuentas de pago, se puso a investigar cómo funcionaba por dentro la app de Claude. Y descubrió un curioso malware. Umber Finch, un módulo antifraude cifrado e integrado en Claude Desktop . Cuando se instalaba el software de Anthropic en un ordenador Windows, este no solo incluía las herramientas de gestión y control del PC para que la IA interactuase con él: venía con un módulo de malware directamente integrado por Anthropic. WJZ-P analizó su código y publicó un extenso estudio con su localización y funcionamiento. Está disponible en GitHub y como código abierto . Umber Finch, nombre que recibía el módulo, podía leer los datos del ordenador donde estaba instalado Claude. Entre dichos datos estaban: WJZ-P constató que Claude para Windows incluía ese software escondido, aunque también halló referencias a Mac y Linux. Lo más grave no es que Anthropic ocultase la herramienta de análisis, es que el grueso del informe que se enviaba a Anthropic estaba cifrado, por lo que se desconoce la información exacta que recibía la empresa de sus usuarios. Esto coincide con el bloqueo creciente de cuentas, como las del propio desarrollador que descubrió el pastel. Anthropic lo confirma, pero se defiende . Tras el análisis y la publicación de los resultados, Anthropic confirmó que el módulo existía y que recopilaba información de algunos usuarios. Según explicó Addy Osmani , miembro del equipo técnico de Claude Code: Actualmente está desactivado . Que Anthropic quiera frenar la reventa de cuentas es comprensible: existe todo un mercado negro de tokens alrededor de Claude. Lo que no se puede defender es que los usuarios se enterasen por un desarrollador que destripó la aplicación y no por la propia empresa. La prueba está desactivada, pero Anthropic deja la puerta abierta a recuperarla y solo promete más detalles si lo hace. Para una app a la que damos permiso para manejar nuestro ordenador, avisar antes de mirar debería ser lo mínimo.",
+      "image": "https://i.blogs.es/3e5c75/agente-investigando-ordenador-portada/1024_2000.jpeg",
       "source": "Xataka IA & Tech",
-      "link": "https://www.xataka.com/robotica-e-ia/alarma-openai-vio-que-su-ia-se-saltaba-barreras-no-aviso-a-nadie-porque-se-habia-pedido-humano",
-      "published": "2026-12-21T11:21:02+00:00"
+      "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+      "published": "2026-12-28T09:30:33+00:00"
     },
     {
       "id": "news_3",
-      "title": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
-      "summary": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos.",
-      "voice_extra": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos.",
+      "title": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
+      "summary": "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale.",
+      "voice_extra": "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale.",
       "full_paragraphs": [
-        "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga importando si un libro ha sido escrito por la IA” , dice el escritor y secretario perpetuo de la Academia Francesa.",
-        "En su ensayo Le Siècle de notre métamorphose , publicado en octubre, reflexiona sobre la inteligencia artificial generativa como uno de los cambios tecnológicos que están transformando nuestra sociedad.",
-        "Imagina un futuro en el que muchos libros serán híbridos. En ese momento, tal vez los lectores ya no se preocupen de identificar cuáles son los elementos que proceden de cada lado. Como escritor, no se siente amenazado por ello, explica . Da por hecho que estas herramientas terminarán generando obras que podrán igualar y hasta superar a las humanas en muchos ámbitos. Aún espera que haya algo específicamente humano en lo que escribamos. Pero también tiene sus dudas.",
-        "Por cierto, le han preguntado si cree que en unos años la Academia Francesa empezará a contar entre sus miembros a autores que reconozcan haber escrito sus libros con IA. Él no lo cree.",
-        "Sí cree en la importancia de informar al lector . Ha planteado la posibilidad de que aparezca en el libro mismo alguna referencia a que ha sido escrito con IA . En octubre planteó incluso el uso de una etiqueta . Lo defendió como un asunto de honestidad. En noviembre volvió a señalar que le parecía razonable que se indique si se ha hecho uso de ella.",
-        "En cuanto a cómo decidir sobre qué se publica, él apunta que “nunca va a haber una regla mágica” ."
+        "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale. El problema a la hora de identificar al artista era que cientos de embarcaciones realizaban cada año el mismo recorrido que aparecía reflejado en aquellas ilustraciones.",
+        "Humphries había dedicado muchas horas a esta investigación, por lo que decidió aprovechar su acceso anticipado a GPT-6.2 Astra para poner a prueba el nuevo modelo de OpenAI. Le facilitó las imágenes del cuaderno y los nombres de dos posibles autores, pero la IA le devolvió un nombre que desconocía: el del vizconde de Chabot.",
+        "Tal y como recoge DonanımHaber , el modelo dio con una nota a pie de página de una tesis doctoral de 2014. Su autora, Juliette Reboul, estudiaba a las familias aristocráticas que habían huido de Francia durante la Revolución y había consultado los escritos de Chabot.",
+        "Siguiendo las indicaciones de la IA, Humphries solicitó los documentos conservados en dos archivos. En su blog personal explica cómo encontró en el diario del vizconde una descripción del dibujo que había realizado el 18 de junio de 1808, coincidiendo con una de las ilustraciones de Yale.",
+        "En una entrevista con TechCrunch , el historiador reconoce que necesitó tres jornadas de trabajo para redactar los resultados del descubrimiento. Humphries tampoco ha reducido el número de estudiantes de posgrado de su centro de investigación, aunque ahora estos pueden dedicar más tiempo a analizar los documentos históricos en lugar de transcribirlos.",
+        "En 3DJuegos | Arqueólogos italianos han descubierto dónde fue enterrado Platón. Llevábamos siglos buscándolo y lo hemos conseguido gracias a la IA"
       ],
-      "full_voice_script": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”. Noticia publicada por Genbeta IA. Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga importando si un libro ha sido escrito por la IA” , dice el escritor y secretario perpetuo de la Academia Francesa. En su ensayo Le Siècle de notre métamorphose , publicado en octubre, reflexiona sobre la inteligencia artificial generativa como uno de los cambios tecnológicos que están transformando nuestra sociedad. Imagina un futuro en el que muchos libros serán híbridos. En ese momento, tal vez los lectores ya no se preocupen de identificar cuáles son los elementos que proceden de cada lado. Como escritor, no se siente amenazado por ello, explica . Da por hecho que estas herramientas terminarán generando obras que podrán igualar y hasta superar a las humanas en muchos ámbitos. Aún espera que haya algo específicamente humano en lo que escribamos. Pero también tiene sus dudas. Por cierto, le han preguntado si cree que en unos años la Academia Francesa empezará a contar entre sus miembros a autores que reconozcan haber escrito sus libros con IA. Él no lo cree. Sí cree en la importancia de informar al lector . Ha planteado la posibilidad de que aparezca en el libro mismo alguna referencia a que ha sido escrito con IA . En octubre planteó incluso el uso de una etiqueta . Lo defendió como un asunto de honestidad. En noviembre volvió a señalar que le parecía razonable que se indique si se ha hecho uso de ella. En cuanto a cómo decidir sobre qué se publica, él apunta que “nunca va a haber una regla mágica” .",
-      "image": "https://i.blogs.es/e61fe7/amin-maalouf/1024_2000.jpeg",
+      "full_voice_script": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos. Noticia publicada por Genbeta IA. En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale. El problema a la hora de identificar al artista era que cientos de embarcaciones realizaban cada año el mismo recorrido que aparecía reflejado en aquellas ilustraciones. Humphries había dedicado muchas horas a esta investigación, por lo que decidió aprovechar su acceso anticipado a GPT-6.2 Astra para poner a prueba el nuevo modelo de OpenAI. Le facilitó las imágenes del cuaderno y los nombres de dos posibles autores, pero la IA le devolvió un nombre que desconocía: el del vizconde de Chabot. Tal y como recoge DonanımHaber , el modelo dio con una nota a pie de página de una tesis doctoral de 2014. Su autora, Juliette Reboul, estudiaba a las familias aristocráticas que habían huido de Francia durante la Revolución y había consultado los escritos de Chabot. Siguiendo las indicaciones de la IA, Humphries solicitó los documentos conservados en dos archivos. En su blog personal explica cómo encontró en el diario del vizconde una descripción del dibujo que había realizado el 18 de junio de 1808, coincidiendo con una de las ilustraciones de Yale. En una entrevista con TechCrunch , el historiador reconoce que necesitó tres jornadas de trabajo para redactar los resultados del descubrimiento. Humphries tampoco ha reducido el número de estudiantes de posgrado de su centro de investigación, aunque ahora estos pueden dedicar más tiempo a analizar los documentos históricos en lugar de transcribirlos. En 3DJuegos | Arqueólogos italianos han descubierto dónde fue enterrado Platón. Llevábamos siglos buscándolo y lo hemos conseguido gracias a la IA",
+      "image": "https://i.blogs.es/b0570a/openai-problema/1024_2000.jpeg",
       "source": "Genbeta IA",
-      "link": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
-      "published": "2026-12-17T18:01:54+00:00"
+      "link": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
+      "published": "2026-12-21T13:01:13+00:00"
     },
     {
       "id": "news_4",
-      "title": "Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\"",
-      "summary": "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\".",
-      "voice_extra": "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\".",
+      "title": "Huawei pone cifra y plazo a HarmonyOS fuera de China: 30 millones de usuarios en cinco años",
+      "summary": "Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan.",
+      "voice_extra": "Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan.",
       "full_paragraphs": [
-        "Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\". Una negativa que implica muchas otras cosas: largas temporadas en el desierto, decorados muy ambiciosos y tecnología a medida.",
-        "Cinco de la mañana. En la entrevista, Villeneuve se define como un cineasta flexible, curtido en el cine independiente y acostumbrado a \"hacer trampas\" con poco dinero. Pero hay cosas en las que no ha cedido en esta saga, y rodar en el desierto es una. Admite que el desierto y el calor someten al equipo y a los actores a una presión enorme, pero también que tanto sufrimiento compensa. Sobre las pantallas verdes, dice que \"me chupan la energía\" y no generan alegría ni creatividad.",
-        "No es la primera vez. No es la primera vez que se queja de algo similar. En 2017, en en un podcast, decía prácticamente lo mismo , que odia las pantallas verdes y que le deprimen. Para 'La llegada', por ejemplo, se negó a usarlas y construyó los interiores de la nave con decorados reales. Y en 'Blade Runner 2049' convenció a productores muy reacios a pasarse de presupuesto de rodar en escenarios reales y con miniaturas.",
-        "Arrakis existe . La tercera película de 'Dune' volvió al desierto de Liwa, en Abu Dabi: 31 días de rodaje, dos de ellos en Al Ain , con más de 600 profesionales locales. El rodaje incluyó también Islandia y Budapest , con más de 41.800 metros cuadrados de platós interiores y 44.100 al aire libre. El equipo del diseñador de producción Patrice Vermette construyó en el desierto de Abu Dabi un gusano de arena de 91,4 metros de largo, hecho de arena, caliza y yeso.",
-        "Un muro contra la lluvia . Eso no quita para que sí se hayan usado otro tipo de pantallas para sustituir escenarios: en una secuencia de acción nocturna, el director de fotografía Linus Sandgren usó un decorado exterior de 100 por 100 metros con un muro LED de 115 metros de ancho y 16 de alto . Recordó que las pantallas de festivales como Coachella aguantan la lluvia y buscó paneles a prueba de agua. Rodaron unas dos semanas de noche y con máquinas de lluvia, y calcula que el resultado quedó captado al 90 % en cámara.",
-        "Letra pequeña . Rodar sin croma no elimina los efectos digitales. Por ejemplo, los gusanos son CGI sobre arena real (aunque estaba también el que construyó Vermette en Abu Dabi), y DNEG es el más importante de un total de seis estudios de VFX que participaron en la película. En cuanto al croma, hay dos versiones sobre su existencia: en unas entrevistas (como la de CBS), se habla de \"pantallas verdes mínimas\", mientras que Sandgren asegura que quedó descartado desde el principio."
+        "Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan. En una entrevista , el CEO de la división de consumo de la compañía, He Gang, volvió a situar los 200 millones de smartphones al año como su gran objetivo tras el desplome posterior a las sanciones estadounidenses. Y admitió que, sin resolver el problema del ecosistema y salir al mercado global , alcanzar la cifra es imposible.",
+        "El mensaje llega pocas semanas después de que HarmonyOS superara los 100 millones de dispositivos activos sin rastro de Android y con un segundo número sobre la mesa: para dar por encarrillado el salto internacional, Gang calcula que el sistema operativo necesita reunir unos 30 millones de usuarios fuera de China , un hito para el que se da un margen de unos cinco años.",
+        "Para entender lo que pesa en Huawei el número debemos retroceder. En 2019, antes de quedarse sin acceso a los servicios de Google y a los chips 5G, Huawei superó los 240 millones de móviles enviados. Con el regreso de los Kirin 5G en su gama alta y el desarrollo de HarmonyOS ('Next', que así denominaron a la versión sin Android que hoy impera), el objetivo interno que He Gang tuvo en mente fue volver a moverse entre los 100 y los 200 millones de unidades .",
+        "Claro está, la foto del mercado a final de 2026 complica esa meta. El directivo señala dos lastres compartidos por la industria: el alargamiento del ciclo de renovación de smartphones y el encarecimiento de la memoria durante este año. En este escenario, el propio directivo de Huawei rebaja expectativas y admite que los 200 millones funcionan como una cifra aspiracional, no como un pronóstico. Eso sí: sitúa el margen realista entre los 100 y 200 y mantiene intacto su propósito de llegar al tope.",
+        "Fuera del volumen de usuarios, en Huawei quieren llegar a esa meta porque tiene un papel importante dentro de la compañía. ¿Cuál es? Demostrar que su cadena de suministro vuelve a competir en lo más alto . Además de que, claro, aportaría la masa crítica necesaria para la expansión internacional de HarmonyOS.",
+        "Pero primero, el objetivo son los 30 millones de usuarios fuera de China, un objetivo que prevé tan exigente como lento, llegando a tardar hasta cinco años. Por otro lado, resulta llamativo este número si atendemos a lo que Huawei había transmitido hace unas semanas. A principios de diciembre, el plan esbozado por Richard Yu y que recogíamos apuntaba a desafiar a Android e iOS fuera de China en un plazo de uno a tres años."
       ],
-      "full_voice_script": "Denis Villeneuve, director de 'Dune 3': \"En Hollywood siempre intentan ahorrar, pero las pantallas verdes me chupan la energía\". Noticia publicada por Xataka. Cuando en una entrevista con CBS le preguntaron a Denis Villeneuve si alguien le había sugerido rodar 'Dune: Parte tres' con pantallas verdes para ahorrar, el director respondió que los productores siempre intentan optar por la opción más económica, pero que se negó a rodar de esa forma: \"No lo hicimos\". Una negativa que implica muchas otras cosas: largas temporadas en el desierto, decorados muy ambiciosos y tecnología a medida. Cinco de la mañana. En la entrevista, Villeneuve se define como un cineasta flexible, curtido en el cine independiente y acostumbrado a \"hacer trampas\" con poco dinero. Pero hay cosas en las que no ha cedido en esta saga, y rodar en el desierto es una. Admite que el desierto y el calor someten al equipo y a los actores a una presión enorme, pero también que tanto sufrimiento compensa. Sobre las pantallas verdes, dice que \"me chupan la energía\" y no generan alegría ni creatividad. No es la primera vez. No es la primera vez que se queja de algo similar. En 2017, en en un podcast, decía prácticamente lo mismo , que odia las pantallas verdes y que le deprimen. Para 'La llegada', por ejemplo, se negó a usarlas y construyó los interiores de la nave con decorados reales. Y en 'Blade Runner 2049' convenció a productores muy reacios a pasarse de presupuesto de rodar en escenarios reales y con miniaturas. Arrakis existe . La tercera película de 'Dune' volvió al desierto de Liwa, en Abu Dabi: 31 días de rodaje, dos de ellos en Al Ain , con más de 600 profesionales locales. El rodaje incluyó también Islandia y Budapest , con más de 41.800 metros cuadrados de platós interiores y 44.100 al aire libre. El equipo del diseñador de producción Patrice Vermette construyó en el desierto de Abu Dabi un gusano de arena de 91,4 metros de largo, hecho de arena, caliza y yeso. Un muro contra la lluvia . Eso no quita para que sí se hayan usado otro tipo de pantallas para sustituir escenarios: en una secuencia de acción nocturna, el director de fotografía Linus Sandgren usó un decorado exterior de 100 por 100 metros con un muro LED de 115 metros de ancho y 16 de alto . Recordó que las pantallas de festivales como Coachella aguantan la lluvia y buscó paneles a prueba de agua. Rodaron unas dos semanas de noche y con máquinas de lluvia, y calcula que el resultado quedó captado al 90 % en cámara. Letra pequeña . Rodar sin croma no elimina los efectos digitales. Por ejemplo, los gusanos son CGI sobre arena real (aunque estaba también el que construyó Vermette en Abu Dabi), y DNEG es el más importante de un total de seis estudios de VFX que participaron en la película. En cuanto al croma, hay dos versiones sobre su existencia: en unas entrevistas (como la de CBS), se habla de \"pantallas verdes mínimas\", mientras que Sandgren asegura que quedó descartado desde el principio.",
-      "image": "https://i.blogs.es/cec0d4/captura-de-pantalla-2026-12-21-a-las-10.23.02/1024_2000.jpeg",
+      "full_voice_script": "Huawei pone cifra y plazo a HarmonyOS fuera de China: 30 millones de usuarios en cinco años. Noticia publicada por Xataka. Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan. En una entrevista , el CEO de la división de consumo de la compañía, He Gang, volvió a situar los 200 millones de smartphones al año como su gran objetivo tras el desplome posterior a las sanciones estadounidenses. Y admitió que, sin resolver el problema del ecosistema y salir al mercado global , alcanzar la cifra es imposible. El mensaje llega pocas semanas después de que HarmonyOS superara los 100 millones de dispositivos activos sin rastro de Android y con un segundo número sobre la mesa: para dar por encarrillado el salto internacional, Gang calcula que el sistema operativo necesita reunir unos 30 millones de usuarios fuera de China , un hito para el que se da un margen de unos cinco años. Para entender lo que pesa en Huawei el número debemos retroceder. En 2019, antes de quedarse sin acceso a los servicios de Google y a los chips 5G, Huawei superó los 240 millones de móviles enviados. Con el regreso de los Kirin 5G en su gama alta y el desarrollo de HarmonyOS ('Next', que así denominaron a la versión sin Android que hoy impera), el objetivo interno que He Gang tuvo en mente fue volver a moverse entre los 100 y los 200 millones de unidades . Claro está, la foto del mercado a final de 2026 complica esa meta. El directivo señala dos lastres compartidos por la industria: el alargamiento del ciclo de renovación de smartphones y el encarecimiento de la memoria durante este año. En este escenario, el propio directivo de Huawei rebaja expectativas y admite que los 200 millones funcionan como una cifra aspiracional, no como un pronóstico. Eso sí: sitúa el margen realista entre los 100 y 200 y mantiene intacto su propósito de llegar al tope. Fuera del volumen de usuarios, en Huawei quieren llegar a esa meta porque tiene un papel importante dentro de la compañía. ¿Cuál es? Demostrar que su cadena de suministro vuelve a competir en lo más alto . Además de que, claro, aportaría la masa crítica necesaria para la expansión internacional de HarmonyOS. Pero primero, el objetivo son los 30 millones de usuarios fuera de China, un objetivo que prevé tan exigente como lento, llegando a tardar hasta cinco años. Por otro lado, resulta llamativo este número si atendemos a lo que Huawei había transmitido hace unas semanas. A principios de diciembre, el plan esbozado por Richard Yu y que recogíamos apuntaba a desafiar a Android e iOS fuera de China en un plazo de uno a tres años.",
+      "image": "https://i.blogs.es/73608d/huawei-pura-x-max-/1024_2000.jpeg",
       "source": "Xataka",
-      "link": "https://www.xataka.com/cine-y-tv/pantallas-verdes-me-chupan-energia-villeneuve-se-sigue-negando-dune-3-a-dejar-emplear-escenarios-reales",
-      "published": "2026-12-21T12:31:10+01:00"
+      "link": "https://www.xataka.com/moviles/huawei-pone-cifra-plazo-a-harmonyos-fuera-china-30-millones-usuarios-cinco-anos",
+      "published": "2026-12-28T13:30:51+01:00"
     },
     {
       "id": "news_5",
-      "title": "“Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos",
-      "summary": "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película.",
-      "voice_extra": "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película.",
+      "title": "La Ley de Propiedad Horizontal lo aclara: los propietarios nacidos en 1956 o antes no pueden renunciar sin más a ser presidentes de la comunidad, pero el artículo 13.2 les deja pedir el relevo",
+      "summary": "Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo.",
+      "voice_extra": "Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo.",
       "full_paragraphs": [
-        "El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película. Con solo dos dedos pulsó dos notas graves. Se repetían una tras otra. Y así varias veces.",
-        "Spielberg se echó a reír. “Pensé que estaba bromeando” , recuerda en el documental sobre el trabajo de Williams . “La música de John Williams” es un documental sobre la carrera de este compositor que se estrenó en 2024. Está disponible en Disney+ (una de las plataformas accesibles desde el programa Kodi ).",
-        "Hasta llegó a pensar que la película se iba a quedar sin orquesta , es decir, que Williams iba a componer toda la música solo con el piano. En el documental, Spielberg cuenta cómo Williams le insistió en que volviera a escuchar el tema. Y entonces empezó a comprender qué podía hacer con él. Esas dos notas (mi y fa) se pueden interpretar lentamente y casi en un susurro o más fuerte y más rápidamente. Una forma de alertar de que el tiburón está cerca , antes de que aparezca en pantalla. Y fue muy efectivo, ya que todos los que hemos visto la película identificamos inmediatamente esas dos notas con el escualo.",
-        "Williams y Spielberg ya habían colaborado en una película anteriormente. Se trataba de “Loca evasión”. Estrenada en 1974. La siguiente de Spielberg fue “Tiburón”. Se estrenó en 1975 y fue un éxito de taquilla . Batiría el récord en Estados Unidos y Canadá. Además, contribuiría a establecer el modelo de estreno en verano de las grandes producciones de Hollywood.",
-        "En la lista del American Film Institute de las mejores bandas sonoras de cine americano ocupa el sexto lugar. La banda sonora también le valió a Williams su segundo Óscar en 1976 (había ganado otro por “El violinista en el tejado”).",
-        "En Xataka | Nadie sabía cómo rugía un T-Rex hasta que llegó Spielberg con 'Jurassic Park': la historia de un sonido monstruoso"
+        "Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo. Pero si la junta no se pone de acuerdo para designar a uno, toca tirar de turno rotativo y sorteo, y aquí a las personas mayores les puede surgir la duda de si pueden negarse por tener 70 años o más. Pues no, no pueden, aunque tienen una vía para pedir el relevo.",
+        "El cargo es obligatorio . La Ley 49/1960 de Propiedad Horizontal establece que el presidente tiene que salir de entre los propietarios, por lo que el requisito es ser titular de una vivienda o un local en el edificio. Muchas comunidades intentan pactarlo entre vecinos y lo normal es elegir al presidente en junta, aunque el artículo 13.2 de la ley deja el turno rotatorio y el sorteo como alternativa cuando no hay acuerdo, y añade que el nombramiento es obligatorio. Vamos, que no basta con levantar la mano y decir que no te apetece.",
+        "Y es que se trata de un puesto con mucha responsabilidad. El presidente representa a la comunidad en juicios, firma documentos en su nombre, responde ante terceros y a veces le toca tomar decisiones que afectan a todo el edificio, de ahí que la norma no deje sitio a una negativa a secas. Eso sí, la propia ley permite alegar razones para no asumirlo.",
+        "Badajoz no quiere arreglar una carretera. Un vecino se lo ha exigido a Georgia Meloni (Italia) porque “la construyeron los romanos” Los 70 años no eximen . En redes suele circular la creencia de que si tienes 70 años o más puedes librarte de ser presidente, pero la ley no establece ninguna edad límite, por lo que puede tocarte asumir la responsabilidad independientemente de tu edad. Pero la cosa cambia si eres una persona con limitaciones físicas reales, porque no es lo mismo decir que no quieres ser presidente que demostrar que no estás en condiciones de serlo.",
+        "Los problemas de salud, las dificultades de movilidad o una situación personal complicada sí pueden permitir negarte a asumir el cargo, y en estos casos la edad funciona más como un refuerzo del argumento que como una causa por sí sola. También influye cómo se organiza cada edificio, porque algunas comunidades recogen en sus estatutos excepciones de este tipo o directamente dejan fuera del turno a los propietarios de más edad. Cuando los estatutos no dicen nada al respecto, todo depende de que el propietario consiga justificar su caso de forma convincente, con argumentos y, a ser posible, con papeles que los respalden.",
+        "Marc Roma, piloto con lesión medular, vuelve a los rallys con su madre de copiloto: \"Me gustaría ir al Dakar\" Un mes para ir al juez . Si el propietario designado cree que no puede asumirlo, el artículo 13.2 le da un mes desde que accede al cargo para pedir el relevo al juez, explicando sus motivos y, si puede, acompañándolos de pruebas. A partir de ahí, el juez resuelve en equidad, por la vía del artículo 17 , estudia la situación concreta y decide si procede el relevo, en un proceso que no suele ser especialmente largo. De hecho, si lo concede, en esa misma resolución puede nombrar a otro propietario de forma provisional hasta que la comunidad vuelva a elegir presidente."
       ],
-      "full_voice_script": "“Pensé que estaba bromeando”. Hace 50 años, Steven Spielberg no se dio cuenta de que estaba escuchando una de las mejores bandas sonoras de todos los tiempos. Noticia publicada por Genbeta. El director Steven Spielberg fue a casa de John Williams para escuchar el tema musical de “Tiburón”. Allí, frente a su piano Steinway, Williams le tocó su tema de la película. Con solo dos dedos pulsó dos notas graves. Se repetían una tras otra. Y así varias veces. Spielberg se echó a reír. “Pensé que estaba bromeando” , recuerda en el documental sobre el trabajo de Williams . “La música de John Williams” es un documental sobre la carrera de este compositor que se estrenó en 2024. Está disponible en Disney+ (una de las plataformas accesibles desde el programa Kodi ). Hasta llegó a pensar que la película se iba a quedar sin orquesta , es decir, que Williams iba a componer toda la música solo con el piano. En el documental, Spielberg cuenta cómo Williams le insistió en que volviera a escuchar el tema. Y entonces empezó a comprender qué podía hacer con él. Esas dos notas (mi y fa) se pueden interpretar lentamente y casi en un susurro o más fuerte y más rápidamente. Una forma de alertar de que el tiburón está cerca , antes de que aparezca en pantalla. Y fue muy efectivo, ya que todos los que hemos visto la película identificamos inmediatamente esas dos notas con el escualo. Williams y Spielberg ya habían colaborado en una película anteriormente. Se trataba de “Loca evasión”. Estrenada en 1974. La siguiente de Spielberg fue “Tiburón”. Se estrenó en 1975 y fue un éxito de taquilla . Batiría el récord en Estados Unidos y Canadá. Además, contribuiría a establecer el modelo de estreno en verano de las grandes producciones de Hollywood. En la lista del American Film Institute de las mejores bandas sonoras de cine americano ocupa el sexto lugar. La banda sonora también le valió a Williams su segundo Óscar en 1976 (había ganado otro por “El violinista en el tejado”). En Xataka | Nadie sabía cómo rugía un T-Rex hasta que llegó Spielberg con 'Jurassic Park': la historia de un sonido monstruoso",
-      "image": "https://i.blogs.es/230a43/pelicula-tiburon/1024_2000.jpeg",
+      "full_voice_script": "La Ley de Propiedad Horizontal lo aclara: los propietarios nacidos en 1956 o antes no pueden renunciar sin más a ser presidentes de la comunidad, pero el artículo 13.2 les deja pedir el relevo. Noticia publicada por Genbeta. Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo. Pero si la junta no se pone de acuerdo para designar a uno, toca tirar de turno rotativo y sorteo, y aquí a las personas mayores les puede surgir la duda de si pueden negarse por tener 70 años o más. Pues no, no pueden, aunque tienen una vía para pedir el relevo. El cargo es obligatorio . La Ley 49/1960 de Propiedad Horizontal establece que el presidente tiene que salir de entre los propietarios, por lo que el requisito es ser titular de una vivienda o un local en el edificio. Muchas comunidades intentan pactarlo entre vecinos y lo normal es elegir al presidente en junta, aunque el artículo 13.2 de la ley deja el turno rotatorio y el sorteo como alternativa cuando no hay acuerdo, y añade que el nombramiento es obligatorio. Vamos, que no basta con levantar la mano y decir que no te apetece. Y es que se trata de un puesto con mucha responsabilidad. El presidente representa a la comunidad en juicios, firma documentos en su nombre, responde ante terceros y a veces le toca tomar decisiones que afectan a todo el edificio, de ahí que la norma no deje sitio a una negativa a secas. Eso sí, la propia ley permite alegar razones para no asumirlo. Badajoz no quiere arreglar una carretera. Un vecino se lo ha exigido a Georgia Meloni (Italia) porque “la construyeron los romanos” Los 70 años no eximen . En redes suele circular la creencia de que si tienes 70 años o más puedes librarte de ser presidente, pero la ley no establece ninguna edad límite, por lo que puede tocarte asumir la responsabilidad independientemente de tu edad. Pero la cosa cambia si eres una persona con limitaciones físicas reales, porque no es lo mismo decir que no quieres ser presidente que demostrar que no estás en condiciones de serlo. Los problemas de salud, las dificultades de movilidad o una situación personal complicada sí pueden permitir negarte a asumir el cargo, y en estos casos la edad funciona más como un refuerzo del argumento que como una causa por sí sola. También influye cómo se organiza cada edificio, porque algunas comunidades recogen en sus estatutos excepciones de este tipo o directamente dejan fuera del turno a los propietarios de más edad. Cuando los estatutos no dicen nada al respecto, todo depende de que el propietario consiga justificar su caso de forma convincente, con argumentos y, a ser posible, con papeles que los respalden. Marc Roma, piloto con lesión medular, vuelve a los rallys con su madre de copiloto: \"Me gustaría ir al Dakar\" Un mes para ir al juez . Si el propietario designado cree que no puede asumirlo, el artículo 13.2 le da un mes desde que accede al cargo para pedir el relevo al juez, explicando sus motivos y, si puede, acompañándolos de pruebas. A partir de ahí, el juez resuelve en equidad, por la vía del artículo 17 , estudia la situación concreta y decide si procede el relevo, en un proceso que no suele ser especialmente largo. De hecho, si lo concede, en esa misma resolución puede nombrar a otro propietario de forma provisional hasta que la comunidad vuelva a elegir presidente.",
+      "image": "https://i.blogs.es/88bcc6/isaac-quesada-s34tlutpif4-unsplash/1024_2000.jpeg",
       "source": "Genbeta",
-      "link": "https://www.genbeta.com/celebrities/pense-que-estaba-bromeando-hace-50-anos-steven-spielberg-no-se-dio-cuenta-que-estaba-escuchando-mejores-bandas-sonoras-todos-tiempos",
-      "published": "2026-12-21T11:01:15+01:00"
+      "link": "https://www.genbeta.com/hogar/ley-propiedad-horizontal-aclara-propietarios-nacidos-1956-antes-no-pueden-renunciar-a-ser-presidentes-comunidad-articulo-13-2-les-deja-pedir-relevo",
+      "published": "2026-12-28T13:02:46+01:00"
     }
   ],
   "vip_hack_of_the_week": {
-    "tag": "Batería Inmortal",
-    "title": "5 ajustes que alargan la batería de tu celular hasta 2 horas",
-    "body": "1) Activa el modo oscuro en pantallas OLED. 2) Baja la tasa de refresco a 60 Hz. 3) Desactiva la ubicación 'siempre activa' en apps que no la necesitan. 4) Limita las apps en segundo plano. 5) Mantén la carga entre 20% y 80% para cuidar la batería a largo plazo."
+    "tag": "Seguridad Digital",
+    "title": "El truco de 30 segundos para que no te roben la cuenta de WhatsApp o Telegram",
+    "body": "Activa la verificación en dos pasos (WhatsApp: Ajustes > Cuenta > Verificación en dos pasos; Telegram: Ajustes > Privacidad > Contraseña de dos pasos). Nunca compartas el código de 6 dígitos con nadie, ni con 'soporte'."
   },
   "weekly_jokes": [
-    "Mi laptop tiene 47 pestañas abiertas y yo solo recuerdo por qué abrí dos.",
-    "Mi estado de WhatsApp dura 24 horas. Mi arrepentimiento por subirlo, dos minutos.",
-    "Mi hijo me explicó qué es un meme. Llevo tres semanas explicándoselo a mi familia y nadie se ríe.",
-    "— Mesero, ¿cuál es la clave del Wi-Fi?<br>— Pida el combo y se la doy.<br>— ¿Y si pido solo el café?<br>— Le damos la clave... del negocio de enfrente.",
-    "Mi cámara frontal es muy honesta; por eso le dejé de hablar.",
-    "— Hijo, ¿por qué llevas tanto tiempo en el teléfono?<br>— Estudiando, mamá.<br>— ¿Y por qué es un video de gatos?<br>— Biología felina avanzada.",
-    "El Wi-Fi de mi casa tiene tres rayitas de señal y aun así la página tarda una eternidad. Mucha actitud y poca conexión.",
-    "Le pedí consejo financiero a un chatbot y me dijo: 'Diversifica'. Ahora tengo diez apps de delivery y ninguna comida.",
-    "Un 'ya casi llego' por WhatsApp es el equivalente moderno a 'el cheque está en el correo'.",
-    "Yo: 'Voy a usar el teléfono 5 minutos'. El teléfono, 2 horas después: 'Hola de nuevo'."
+    "La tía del grupo familiar: 'Cuidado con el 5G'. La misma tía a las 5 a.m.: reenvía 45 bendiciones con fotos de flores.",
+    "Mi pantalla tiene tantas rayitas que ya no sé si es un teléfono o un mapa de carreteras.",
+    "Instalé un antivirus tan potente que ahora mi computadora no deja pasar ni mis propios archivos.",
+    "Nada te enseña a escribir más rápido que ver el 'Escribiendo...' de la persona con la que discutes por WhatsApp.",
+    "Actualización disponible: 2 GB. Mi almacenamiento: 40 MB. Mi paciencia: agotada.",
+    "Descargué una app para meditar. Me desconecté tan bien que olvidé abrirla.",
+    "Cuando el celular dice 'almacenamiento casi lleno' yo borro dos fotos repetidas y una app que nunca abrí. Dolor mínimo, espacio máximo.",
+    "Programador: 'En mi computadora funciona'.<br>Cliente: 'Pero en la mía no'.<br>Programador: 'Entonces te mando mi computadora'.",
+    "La batería al 1% es como mi motivación un lunes: ahí está, pero no promete nada.",
+    "Mi contraseña tiene mayúsculas, números y símbolos... y aun así soy el único que no se la sabe."
   ],
   "weekly_truths": [
     {
-      "emoji": "🎙️",
-      "color": "cyan",
-      "title": "La Ley del Audio de WhatsApp",
-      "body": "• <strong>0 a 15 seg:</strong> Escuchable con paciencia.<br>• <strong>15 a 45 seg:</strong> Lo pongo en 1.5x de inmediato.<br>• <strong>Más de 1 min:</strong> Eso ya no es un audio, es un podcast. ¡Llámame mejor!"
+      "emoji": "🎮",
+      "color": "emerald",
+      "title": "Psicología Gamer",
+      "body": "<strong>Pierdo:</strong> es culpa del lag.<br><strong>Gano:</strong> pura habilidad y talento natural."
     },
     {
-      "emoji": "🔔",
-      "color": "pink",
-      "title": "Notificaciones",
-      "body": "<strong>Importante:</strong> 1 mensaje de tu jefe.<br><strong>Urgentísimo:</strong> 47 avisos de apps que no recuerdas haber instalado."
+      "emoji": "📶",
+      "color": "blue",
+      "title": "El Wi-Fi del Vecino",
+      "body": "<strong>Señal:</strong> 5 rayitas.<br><strong>Velocidad:</strong> la de una tortuga con sueño.<br><strong>Clave:</strong> recién cambiada."
     },
     {
-      "emoji": "🔌",
-      "color": "amber",
-      "title": "El Cargador Sagrado",
-      "body": "Todos tenemos <strong>un</strong> cargador que sí funciona. Se presta con ceremonia y se devuelve bajo juramento."
-    },
-    {
-      "emoji": "🤖",
+      "emoji": "🧑‍💻",
       "color": "purple",
-      "title": "La IA: Expectativa vs Realidad",
-      "body": "<strong>La gente:</strong> <em>\"La IA va a dominar el mundo con robots asesinos...\"</em><br><strong>La IA en la vida real:</strong> Dibuja personas con 7 dedos en una mano y confunde un chihuahua con un muffin."
+      "title": "Soporte Técnico",
+      "body": "—¿Ya lo apagó y lo volvió a encender?<br>—Sí.<br>—¿Seguro?<br>—...<strong>Ahora sí</strong>. Y funciona. Nadie sabe por qué."
+    },
+    {
+      "emoji": "🛒",
+      "color": "emerald",
+      "title": "Compras por Internet",
+      "body": "<strong>En la foto:</strong> Camiseta ajustada estilo cyberpunk.<br><strong>Lo que llega:</strong> Un mantel de cocina transparente con dos huecos para los brazos."
     }
   ],
   "game_layout": {
@@ -247,7 +247,7 @@
   ],
   "seo": {
     "title": "ByteZone Arcade | Juegos Gratis, Ranking Semanal y Noticias de IA",
-    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Dejó que una IA hiciera toda la carrera por él… y acabó con un…",
+    "description": "Juega gratis Neon Stacker, Test de Reflejos y Cyber Memory, compite en el torneo semanal y entérate de lo último en IA: Anthropic reconoce que no puede controlar del todo a su IA y los…",
     "keywords": [
       "juegos arcade online gratis",
       "juegos sin descargar",
@@ -261,35 +261,35 @@
       "mini juegos para Telegram",
       "juegos para celular",
       "retos entre amigos",
-      "dejó",
+      "anthropic",
+      "anthropic",
+      "claude",
+      "terminó",
+      "usuarios",
       "openai",
-      "amin",
-      "maalouf",
-      "denis",
-      "villeneuve",
-      "dune",
-      "hollywood"
+      "huawei",
+      "harmonyos"
     ],
     "trending_terms": [
-      "Dejó",
+      "Anthropic",
+      "anthropic",
+      "Claude",
+      "Terminó",
+      "usuarios",
       "OpenAI",
-      "Amin",
-      "Maalouf",
-      "Denis",
-      "Villeneuve",
-      "Dune",
-      "Hollywood"
+      "Huawei",
+      "HarmonyOS"
     ],
-    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
-    "lastmod": "2026-12-21"
+    "og_image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-opus-4.7.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
+    "lastmod": "2026-12-28"
   },
   "promo_kit": {
     "whatsapp_status": [
       "🎮 Torneo semanal nuevo en ByteZone: ranking reiniciado, ¡todos empiezan de cero! ⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo? Juega gratis 👉 https://megabotp2p.github.io/bytezone/",
-      "🏆 Campeones de la semana pasada → Test de Reflejos: Jugador_583 (401 ms)\n\nEsta semana puedes ser #1. Gratis y sin descargar 👉 https://megabotp2p.github.io/bytezone/",
-      "🤖 Noticia IA de la semana: Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
+      "🔥 ¿Cuánto duras en Neon Stacker? Reta a tus amigos en el ranking semanal 👉 https://megabotp2p.github.io/bytezone/",
+      "🤖 Noticia IA de la semana: Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos\nResumen en 45 segundos + juegos gratis 👉 https://megabotp2p.github.io/bytezone/"
     ],
-    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Dejó #OpenAI #Amin",
+    "social_caption": "Nueva semana, ranking en cero 🏁 Juega Neon Stacker Pro, Test de Reflejos y Cyber Memory gratis y compite con el mundo. https://megabotp2p.github.io/bytezone/ #juegosgratis #arcade #reflejos #retos #IA #tecnologia #telegram #Anthropic #anthropic #Claude",
     "hashtags": [
       "#juegosgratis",
       "#arcade",
@@ -298,23 +298,17 @@
       "#IA",
       "#tecnologia",
       "#telegram",
-      "#Dejó",
-      "#OpenAI",
-      "#Amin"
+      "#Anthropic",
+      "#anthropic",
+      "#Claude"
     ],
     "challenge_lines": [
       "⚡ El récord de reflejos es 16 ms (Jugador_191). ¿Puedes vencerlo?",
       "🏗️ Récord de Neon Stacker: 48 pisos (RATG). ¿Llegas más alto?"
     ],
-    "last_week_champions_text": "🏆 Campeones de la semana pasada → Test de Reflejos: Jugador_583 (401 ms)"
+    "last_week_champions_text": ""
   },
-  "last_week_champions": {
-    "reflex": {
-      "name": "Jugador_583",
-      "score": 401,
-      "country": "AR"
-    }
-  },
+  "last_week_champions": {},
   "all_time_records": {
     "stacker": {
       "name": "RATG",
@@ -333,8 +327,8 @@
     }
   },
   "agent_report": {
-    "generated_at": "2026-12-21T07:40:42.171689-04:00",
-    "week_id": "W2026-12-21",
+    "generated_at": "2026-12-28T08:56:32.575522-04:00",
+    "week_id": "W2026-12-28",
     "traffic_status": "bajo",
     "traffic": {
       "devices_7d": 0,
@@ -376,7 +370,7 @@
     "actions": [
       "Noticias renovadas: 5 historias nuevas (se evitaron los titulares de la semana anterior).",
       "Humor renovado: 10 chistes y 4 'verdades tech' nuevas.",
-      "SEO: meta-tags actualizados con palabras clave de la semana (Dejó, OpenAI, Amin, Maalouf, Denis), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
+      "SEO: meta-tags actualizados con palabras clave de la semana (Anthropic, anthropic, Claude, Terminó, usuarios), sitemap regenerado. IndexNow aceptó la notificación (HTTP 200)",
       "Kit de promoción listo (textos para WhatsApp/Telegram/redes con los récords actuales).",
       "Telegram: sin token/chat configurados (envío automático desactivado).",
       "Sin rotación: 0 partidas registradas en 7 días (se necesitan 30 para rotar titulares automáticamente). Todos los juegos siguen disponibles entre Portada y Baúl.",

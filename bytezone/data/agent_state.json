@@ -84,32 +84,39 @@
       "devices": 0,
       "views": 0,
       "ads": 0
+    },
+    {
+      "week_id": "W2026-12-28",
+      "plays": 0,
+      "devices": 0,
+      "views": 0,
+      "ads": 0
     }
   ],
   "last_news_keys": [
-    "dejó que una ia hiciera toda la carrera",
-    "la alarma de openai vio que su ia se sal",
-    "amin maalouf no estoy seguro de que dent",
-    "denis villeneuve director de dune 3 en h",
-    "pensé que estaba bromeando hace 50 años"
+    "anthropic reconoce que no puede controla",
+    "un programador quiso averiguar por qué c",
+    "el nuevo modelo de ia de openai resolvió",
+    "huawei pone cifra y plazo a harmonyos fu",
+    "la ley de propiedad horizontal lo aclara"
   ],
   "last_joke_ids": [
-    27,
-    18,
-    29,
-    30,
-    43,
-    8,
-    1,
-    12,
-    25,
-    37
+    35,
+    41,
+    19,
+    34,
+    15,
+    6,
+    2,
+    5,
+    11,
+    38
   ],
   "last_truth_ids": [
-    0,
-    6,
-    10,
-    1
+    9,
+    4,
+    8,
+    3
   ],
   "champions_archive": {}
 }
