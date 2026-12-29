@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:57:31-04:00",
+  "updated_at": "2026-12-29T16:07:33-04:00",
   "banners": [
     {
       "id": "megaframe-tv",
@@ -10,7 +10,8 @@
         "index",
         "hacks",
         "campeones",
-        "games"
+        "games",
+        "soluciona"
       ],
       "layout": "card",
       "theme": "cyan",
@@ -23,7 +24,7 @@
       "image_url": "assets/banners/megaframe-tv.png",
       "dismissible": true,
       "expires_at": "",
-      "updated_at": "2026-12-29T15:57:31-04:00"
+      "updated_at": "2026-12-29T16:07:33-04:00"
     }
   ]
 }
