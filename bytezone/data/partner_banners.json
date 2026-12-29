@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:56:20-04:00",
+  "updated_at": "2026-12-29T15:57:31-04:00",
   "banners": [
     {
       "id": "megaframe-tv",
@@ -20,10 +20,10 @@
       "subtitle": "7 días gratis • Fotos por QR • Modo Cuadro • Downloader: 7078644 • $2 USDT pago único.",
       "cta_text": "⬇️ Probar Gratis",
       "url": "http://89.40.11.158:8787/",
-      "image_url": "",
+      "image_url": "assets/banners/megaframe-tv.png",
       "dismissible": true,
       "expires_at": "",
-      "updated_at": "2026-12-29T15:56:20-04:00"
+      "updated_at": "2026-12-29T15:57:31-04:00"
     }
   ]
 }
