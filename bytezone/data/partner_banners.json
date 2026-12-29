@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:07:33-04:00",
+  "updated_at": "2026-12-29T16:31:06-04:00",
   "banners": [
     {
       "id": "megaframe-tv",
@@ -20,11 +20,11 @@
       "title": "MegaFrame TV — Acelera tu Smart TV sin anuncios",
       "subtitle": "7 días gratis • Fotos por QR • Modo Cuadro • Downloader: 7078644 • $2 USDT pago único.",
       "cta_text": "⬇️ Probar Gratis",
-      "url": "http://89.40.11.158:8787/",
+      "url": "https://megaframetv.duckdns.org/",
       "image_url": "assets/banners/megaframe-tv.png",
       "dismissible": true,
       "expires_at": "",
-      "updated_at": "2026-12-29T16:07:33-04:00"
+      "updated_at": "2026-12-29T16:31:06-04:00"
     }
   ]
 }
