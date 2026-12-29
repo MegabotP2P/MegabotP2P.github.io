@@ -410,6 +410,74 @@
             </button>
         </div>
 
+    <!-- SOLUCIONAERROR_PARTNER_BANNER_V1 -->
+        <div id="se-partner-slot" class="mt-6 w-full empty:hidden"></div>
+        <script>
+        (function() {
+            var slot = document.getElementById('se-partner-slot');
+            if (!slot) return;
+            var TOPIC = 'bytezone_global_telemetry_v12';
+            var PAGE = (location.pathname.indexOf('/codigos/') !== -1)
+                ? 'soluciona_' + location.pathname.split('/').pop().replace('.html', '')
+                : 'soluciona_index';
+            function sendEvt(action, bid) {
+                try {
+                    fetch('https://ntfy.sh/' + TOPIC, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            action: action,
+                            banner_id: bid,
+                            page: PAGE,
+                            site: 'solucionaerror',
+                            ts: Date.now()
+                        }),
+                        keepalive: true
+                    }).catch(function(){});
+                } catch (e) {}
+            }
+            function safeUrl(u) {
+                if (!u) return '';
+                return /^(https?:\/\/|tg:\/\/|\/)/i.test(u) ? u : '';
+            }
+            function esc(s) {
+                var d = document.createElement('div');
+                d.textContent = s == null ? '' : String(s);
+                return d.innerHTML;
+            }
+            fetch('https://megabotp2p.github.io/bytezone/data/partner_banners.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' })
+                .then(function(r) { return r.ok ? r.json() : null; })
+                .then(function(data) {
+                    if (!data || !Array.isArray(data.banners)) return;
+                    var today = new Date().toISOString().slice(0, 10);
+                    var active = data.banners.filter(function(b) {
+                        if (!b || !b.enabled) return false;
+                        if (b.expires_at && b.expires_at < today) return false;
+                        var ps = Array.isArray(b.pages) ? b.pages : [];
+                        return ps.indexOf('soluciona') !== -1 || ps.indexOf('all') !== -1;
+                    }).sort(function(a, b) { return (b.priority || 0) - (a.priority || 0); });
+                    if (!active.length) return;
+                    var b = active[0];
+                    var href = safeUrl(b.url);
+                    if (!href) return;
+                    var img = b.image_url ? safeUrl(/^https?:/i.test(b.image_url) ? b.image_url : 'https://megabotp2p.github.io/bytezone/' + b.image_url.replace(/^\/+/, '')) : '';
+                    slot.innerHTML =
+                        '<div class="bg-gradient-to-r from-slate-900 via-slate-900 to-sky-950 border border-sky-500/40 rounded-2xl p-4 sm:p-5 shadow-md flex flex-col sm:flex-row items-center gap-4 text-left">' +
+                        (img ? '<img src="' + esc(img) + '" alt="' + esc(b.title) + '" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover border border-sky-400/50 shrink-0" loading="lazy" />' : '') +
+                        '<div class="flex-1 min-w-0 text-center sm:text-left">' +
+                        (b.badge ? '<div class="inline-block text-[10px] font-black tracking-wider uppercase text-sky-300 bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 rounded-full mb-1.5">' + esc(b.badge) + '</div>' : '') +
+                        '<div class="text-white font-extrabold text-sm sm:text-base leading-snug">' + esc(b.title) + '</div>' +
+                        (b.subtitle ? '<p class="text-slate-300 text-xs mt-1 leading-relaxed">' + esc(b.subtitle) + '</p>' : '') +
+                        '</div>' +
+                        '<a id="se-partner-cta" href="' + esc(href) + '" target="_blank" rel="noopener" class="bg-sky-400 hover:bg-sky-300 text-slate-950 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow shrink-0 transition whitespace-nowrap">' + esc(b.cta_text || 'Ver más') + '</a>' +
+                        '</div>';
+                    sendEvt('partner_impression', b.id);
+                    var cta = document.getElementById('se-partner-cta');
+                    if (cta) cta.addEventListener('click', function() { sendEvt('partner_click', b.id); });
+                })
+                .catch(function(){});
+        })();
+        </script>
     </main>
 
     <!-- Footer Discreto y Profesional -->
