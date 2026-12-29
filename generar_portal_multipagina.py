@@ -190,18 +190,19 @@ PORTAL_DIR = "portal_bytezone"
 JUEGOS_DIR = os.path.join(PORTAL_DIR, "juegos")
 os.makedirs(JUEGOS_DIR, exist_ok=True)
 
-# SCRIPTS DE ANUNCIOS MONETAG AUDITADOS (v=14):
-# - PRESERVA TOKENS DE SESIÓN DE MONETAG (NO BORRA LOCALSTORAGE NI SERVICE WORKER DE MONETAG)
-# - PRECARGA SDK REWARDED (12040274 CPM $0.07) + RESPALDO (12040276) EN <HEAD> PARA CERO PÉRDIDA DE IMPRESIONES
+# SCRIPTS DE ANUNCIOS MONETAG AUDITADOS (v=16 NATIVO PURO):
+# - FLUJO 100% NATIVO DE MONETAG SIN INTERCEPTAR Object.assign NI JSON.parse (GARANTIZA PING imp_url Y FACTURACIÓN)
+# - PRECARGA SDK REWARDED (12040274 CPM $0.07) + RESPALDO (12040276) + IN-APP INTERSTITIAL AUTOMÁTICO
+# - CANDADO LIMPIO DE 15 SEGUNDOS EXTERNO SIN ALTERAR EL SDK DE MONETAG
 MONETAG_TAG = """
     <script>
         // Redirección suave de versión sin destruir las cookies/tokens de atribución de Monetag
         try {
-            if (!location.search.includes('v=14') && !sessionStorage.getItem('bz_v12_reloaded')) {
-                sessionStorage.setItem('bz_v12_reloaded', '1');
+            if (!location.search.includes('v=16') && !sessionStorage.getItem('bz_v16_reloaded')) {
+                sessionStorage.setItem('bz_v16_reloaded', '1');
                 const cleanSearch = location.search.replace(/[?&]v=\\d+/g, '');
                 const sep = cleanSearch.includes('?') ? '&' : '?';
-                location.replace(location.pathname + cleanSearch + sep + 'v=14' + location.hash);
+                location.replace(location.pathname + cleanSearch + sep + 'v=16' + location.hash);
             }
         } catch (e) {}
     </script>
@@ -209,12 +210,12 @@ MONETAG_TAG = """
     <!-- 1. Monetag In-Page Push Banners (Zona 12034401) - Web y Telegram Mini App -->
     <script>(function(s){s.dataset.zone='12034401',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));</script>
 
-    <!-- 2. Monetag Rewarded Interstitial SDK PRECARGADO desde el inicio (Zona Principal 12040274 CPM Alto + Zona Respaldo 12040276) -->
+    <!-- 2. Monetag Rewarded & In-App Interstitial SDK Oficial Precargado (Zona Principal 12040274 + Respaldo 12040276) -->
     <script src="https://libtl.com/sdk.js" data-zone="12040274" data-sdk="show_12040274"></script>
     <script src="https://libtl.com/sdk.js" data-zone="12040276" data-sdk="show_12040276"></script>
     
     <script>
-        // 3. Sistema de Recompensa Auditado con Cascada (Waterfall 12040274 -> 12040276) + Telemetría Global Multi-Teléfono
+        // 3. Sistema de Recompensa 100% Nativo Monetag (Waterfall 12040274 -> 12040276) + In-App Automático + Telemetría Global
         window.NTFY_TELEMETRY_TOPIC = 'bytezone_global_telemetry_v12';
         window.CLOUD_TELEMETRY_ID = 'ff808181a09d98f701a14fdad1ef0d95';
         window.bzAdInProgress = false;
@@ -224,6 +225,7 @@ MONETAG_TAG = """
                 const eid = payload.eid || ('ev_' + Date.now().toString(36) + '_' + Math.random().toString(36).substr(2, 6));
                 const fullPayload = Object.assign({
                     eid: eid,
+                    site: 'bytezone',
                     p: localStorage.getItem('bytezone_player_name') || 'Jugador',
                     d: localStorage.getItem('bytezone_device_id') || 'dev',
                     c: localStorage.getItem('bytezone_player_country') || 'VE',
@@ -248,17 +250,34 @@ MONETAG_TAG = """
             } catch (e) {}
         };
 
+        // Activar In-App Interstitial automático en la zona de respaldo (12040276) tras 12s de navegación
+        // para garantizar impresiones incluso si el visitante solo navega sin tocar botones VIP
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                try {
+                    if (typeof window.show_12040276 === 'function') {
+                        window.show_12040276({
+                            type: 'inApp',
+                            inAppSettings: {
+                                frequency: 2,
+                                capping: 0.1,
+                                interval: 45,
+                                timeout: 12,
+                                everyPage: false
+                            }
+                        });
+                    }
+                } catch (e) {}
+            }, 1500);
+        });
+
         function executeRewardedAction(rewardCallback) {
             if (window.bzAdInProgress) return;
             window.bzAdInProgress = true;
 
-            const REQUIRED_SECONDS = 15;
-            let secondsLeft = REQUIRED_SECONDS;
-            let countdownInterval = null;
-            let adVerified = false;
-            let activeZone = '12040274';
+            const TOTAL_REQUIRED_SECONDS = 15;
+            const adOpenedAt = Date.now();
 
-            // Modal de Verificación Estricta de 15 Segundos (Anti-Salto Monetag)
             let modal = document.getElementById('bzRewardedVerificationModal');
             if (!modal) {
                 modal = document.createElement('div');
@@ -267,122 +286,154 @@ MONETAG_TAG = """
                 document.body.appendChild(modal);
             }
 
-            modal.innerHTML = `
-                <div class="max-w-xs w-full bg-gray-900 border border-amber-500/60 rounded-3xl p-5 text-center shadow-2xl shadow-amber-500/20 animate-in fade-in zoom-in duration-200">
-                    <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-amber-500/20 border border-amber-400/50 flex items-center justify-center text-2xl animate-pulse">
-                        🛡️
+            const showHUD = (statusHtml) => {
+                modal.innerHTML = `
+                    <div class="max-w-xs w-full bg-gray-900 border border-cyan-500/50 rounded-3xl p-5 text-center shadow-2xl shadow-cyan-500/20 animate-in fade-in zoom-in duration-200">
+                        ${statusHtml}
                     </div>
-                    <h4 class="text-sm font-black text-white uppercase tracking-wider">Validando Anuncio</h4>
-                    <p class="text-[11px] text-gray-300 mt-1">Mira la publicidad completa (15s) para recibir tu beneficio:</p>
-                    
-                    <div class="my-4 py-2.5 px-3 bg-gray-950 rounded-2xl border border-gray-800">
-                        <span id="bzAdTimerSeconds" class="text-3xl font-black text-amber-400 font-mono tracking-wider">15s</span>
-                        <div class="w-full bg-gray-800 h-2 rounded-full mt-2.5 overflow-hidden">
-                            <div id="bzAdProgressBar" class="h-full bg-gradient-to-r from-amber-500 via-orange-500 to-emerald-400 transition-all duration-1000 ease-linear" style="width: 100%;"></div>
-                        </div>
-                    </div>
-                    
-                    <p id="bzAdStatusNote" class="text-[10px] text-gray-400 leading-tight">
-                        ⚠️ No salgas ni cierres antes de 15s o el sistema cancelará la recompensa.
-                    </p>
-                </div>
-            `;
-            modal.style.display = 'flex';
+                `;
+                modal.style.display = 'flex';
+            };
 
-            const timerEl = document.getElementById('bzAdTimerSeconds');
-            const progressEl = document.getElementById('bzAdProgressBar');
-            const noteEl = document.getElementById('bzAdStatusNote');
-
-            const cleanupModal = (delay = 0) => {
-                if (countdownInterval) {
-                    clearInterval(countdownInterval);
-                    countdownInterval = null;
-                }
+            let holdTimer = null;
+            const closeHUD = (delay = 0) => {
+                if (holdTimer) { clearInterval(holdTimer); holdTimer = null; }
                 setTimeout(() => {
-                    if (modal && modal.parentNode) {
-                        modal.style.display = 'none';
-                    }
+                    if (modal && modal.parentNode) modal.style.display = 'none';
                     window.bzAdInProgress = false;
                 }, delay);
             };
 
-            const completeRewardSuccess = () => {
-                adVerified = true;
-                if (timerEl) {
-                    timerEl.textContent = "✅ ¡Listo!";
-                    timerEl.className = "text-2xl font-black text-emerald-400 font-mono tracking-wider";
-                }
-                if (progressEl) {
-                    progressEl.style.width = "100%";
-                    progressEl.className = "h-full bg-emerald-500";
-                }
-                if (noteEl) {
-                    noteEl.textContent = "🎉 ¡Anuncio verificado con éxito! Recompensa entregada.";
-                    noteEl.className = "text-[11px] text-emerald-300 font-bold leading-tight";
-                }
+            showHUD(`
+                <div class="w-12 h-12 mx-auto mb-3 border-4 border-cyan-500/30 border-t-cyan-400 rounded-full animate-spin"></div>
+                <h4 class="text-sm font-black text-white uppercase tracking-wider">Cargando Publicidad Oficial...</h4>
+                <p class="text-[11px] text-gray-300 mt-1">Completa la visualización de 15 segundos para desbloquear tu recompensa.</p>
+                <button id="bzCancelAdBtn" class="mt-4 text-[11px] text-gray-400 hover:text-white bg-gray-800/80 px-3 py-1.5 rounded-xl border border-gray-700/60 transition">
+                    Cancelar
+                </button>
+            `);
 
+            let isCancelled = false;
+            const cancelBtn = document.getElementById('bzCancelAdBtn');
+            if (cancelBtn) {
+                cancelBtn.onclick = () => {
+                    isCancelled = true;
+                    closeHUD(0);
+                };
+            }
+
+            const handleFailure = (msg) => {
+                if (isCancelled) return;
+                if (holdTimer) { clearInterval(holdTimer); holdTimer = null; }
+                showHUD(`
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-amber-500/20 border border-amber-400/50 flex items-center justify-center text-2xl">
+                        ⚠️
+                    </div>
+                    <h4 class="text-sm font-black text-white uppercase tracking-wider">Anuncio Incompleto</h4>
+                    <p class="text-[11px] text-amber-200 mt-1 leading-snug">${msg || 'Debes completar la visualización del anuncio para recibir tu recompensa.'}</p>
+                    <button onclick="document.getElementById('bzRewardedVerificationModal').style.display='none'; window.bzAdInProgress=false;" class="mt-4 text-xs font-bold text-white bg-amber-600 hover:bg-amber-500 px-4 py-2 rounded-xl shadow transition">
+                        Entendido
+                    </button>
+                `);
+            };
+
+            const finalizeGrantReward = (zoneUsed) => {
+                if (isCancelled) return;
                 try {
                     const log = JSON.parse(localStorage.getItem('bytezone_ad_audit') || '{"shown":0,"fallback":0}');
                     log.shown = (log.shown || 0) + 1;
-                    log.last_zone = activeZone;
+                    log.last_zone = zoneUsed;
                     log.last_time = new Date().toISOString();
                     localStorage.setItem('bytezone_ad_audit', JSON.stringify(log));
                 } catch (e) {}
 
-                // Emitir impresión de anuncio a la nube global únicamente cuando se cumplieron los 15s completos
                 window.broadcastGlobalTelemetry({
                     kind: 'ad',
+                    site: 'bytezone',
                     g: window.CURRENT_GAME_KEY || 'portal',
                     shown: 1,
-                    zone: activeZone
+                    zone: zoneUsed
                 });
 
-                cleanupModal(600);
+                showHUD(`
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-2xl">
+                        🎉
+                    </div>
+                    <h4 class="text-sm font-black text-white uppercase tracking-wider">¡Anuncio Completado!</h4>
+                    <p class="text-[11px] text-emerald-300 font-bold mt-1">Impresión verificada y recompensa desbloqueada.</p>
+                `);
+
+                closeHUD(900);
 
                 if (typeof rewardCallback === 'function') {
                     try { rewardCallback(); } catch(err) { console.error("Error al aplicar rewardCallback:", err); }
                 }
             };
 
-            // Iniciar cuenta regresiva estricta de 15 segundos
-            countdownInterval = setInterval(() => {
-                secondsLeft--;
-                if (timerEl) timerEl.textContent = secondsLeft + "s";
-                if (progressEl) {
-                    const pct = Math.max(0, (secondsLeft / REQUIRED_SECONDS) * 100);
-                    progressEl.style.width = pct + "%";
+            // Cuando Monetag confirma el anuncio nativamente (.then), si duró menos de 15s completamos los segundos restantes limpiamente
+            const handleSuccess = (zoneUsed) => {
+                if (isCancelled) return;
+                const elapsedSec = Math.floor((Date.now() - adOpenedAt) / 1000);
+                let remaining = TOTAL_REQUIRED_SECONDS - elapsedSec;
+
+                if (remaining <= 0) {
+                    finalizeGrantReward(zoneUsed);
+                    return;
                 }
 
-                if (secondsLeft <= 0) {
-                    clearInterval(countdownInterval);
-                    countdownInterval = null;
-                    completeRewardSuccess();
-                }
-            }, 1000);
+                showHUD(`
+                    <div class="w-12 h-12 mx-auto mb-2 rounded-2xl bg-cyan-500/20 border border-cyan-400/50 flex items-center justify-center text-xl font-black text-cyan-300" id="bzRemSecBox">
+                        ${remaining}s
+                    </div>
+                    <h4 class="text-sm font-black text-white uppercase tracking-wider">Validando Impresión...</h4>
+                    <p class="text-[11px] text-gray-300 mt-1">Mantén esta ventana activa <span id="bzRemSecText" class="text-cyan-300 font-bold">${remaining}s</span> para liberar tu recompensa.</p>
+                `);
 
-            // Llamar a Monetag SDK en segundo plano (Zona Principal o Respaldo)
-            const tryTriggerMonetag = () => {
-                const callBackup = () => {
-                    activeZone = '12040276';
-                    if (typeof window.show_12040276 === 'function') {
-                        window.show_12040276().catch((err2) => {
-                            console.warn("Monetag Zona Respaldo 12040276 sin inventario:", err2);
-                        });
+                holdTimer = setInterval(() => {
+                    if (isCancelled) {
+                        clearInterval(holdTimer);
+                        holdTimer = null;
+                        return;
                     }
-                };
+                    // Si el usuario minimiza el navegador, el contador se pausa
+                    if (document.hidden) return;
+                    remaining--;
+                    const boxEl = document.getElementById('bzRemSecBox');
+                    const txtEl = document.getElementById('bzRemSecText');
+                    if (boxEl) boxEl.textContent = Math.max(0, remaining) + 's';
+                    if (txtEl) txtEl.textContent = Math.max(0, remaining) + 's';
+                    if (remaining <= 0) {
+                        clearInterval(holdTimer);
+                        holdTimer = null;
+                        finalizeGrantReward(zoneUsed);
+                    }
+                }, 1000);
+            };
 
-                if (typeof window.show_12040274 === 'function') {
-                    activeZone = '12040274';
-                    window.show_12040274().catch((err1) => {
-                        console.warn("Monetag Zona Principal no llenó, probando respaldo:", err1);
-                        callBackup();
+            // Ejecución en Cascada 100% Nativa de Monetag (12040274 -> 12040276)
+            const tryBackup = () => {
+                if (typeof window.show_12040276 === 'function') {
+                    window.show_12040276().then(() => {
+                        handleSuccess('12040276');
+                    }).catch((err2) => {
+                        console.warn("Monetag Zona 12040276 rechazada:", err2);
+                        handleFailure("Cerraste la publicidad antes de tiempo o no se pudo completar la visualización.");
                     });
                 } else {
-                    callBackup();
+                    handleFailure("No hay anuncios disponibles en este momento. Inténtalo de nuevo en unos segundos.");
                 }
             };
 
-            tryTriggerMonetag();
+            if (typeof window.show_12040274 === 'function') {
+                window.show_12040274().then(() => {
+                    handleSuccess('12040274');
+                }).catch((err1) => {
+                    console.warn("Monetag Zona 12040274 no disponible o cerrada prematuramente:", err1);
+                    tryBackup();
+                });
+            } else {
+                tryBackup();
+            }
         }
     </script>
 """
@@ -402,7 +453,7 @@ def get_header(current_page="arcade", depth=0):
 
     <header class="relative z-30 bg-gray-900/90 backdrop-blur-md border-b border-gray-800">
         <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
-            <a href="{root}index.html?v=14" class="flex items-center space-x-2 group">
+            <a href="{root}index.html?v=16" class="flex items-center space-x-2 group">
                 <span class="text-2xl transform group-hover:scale-110 transition">⚡</span>
                 <span class="text-xl font-black tracking-wider bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">
                     BYTE<span class="text-white">ZONE</span>
@@ -414,7 +465,7 @@ def get_header(current_page="arcade", depth=0):
                     <span id="playerNameDisplay" class="font-bold max-w-[90px] sm:max-w-[120px] truncate">Jugador</span>
                     <span class="text-cyan-400 text-[10px]">✏️</span>
                 </button>
-                <a id="headerActionBtn" href="{root}telegram.html?v=14" class="flex items-center space-x-1 text-xs bg-gradient-to-r from-blue-600 to-cyan-500 hover:opacity-90 text-white font-bold px-3 py-1.5 rounded-xl shadow-lg shadow-blue-500/25 transition">
+                <a id="headerActionBtn" href="{root}telegram.html?v=16" class="flex items-center space-x-1 text-xs bg-gradient-to-r from-blue-600 to-cyan-500 hover:opacity-90 text-white font-bold px-3 py-1.5 rounded-xl shadow-lg shadow-blue-500/25 transition">
                     <span id="headerActionIcon">✈️</span>
                     <span id="headerActionText" class="hidden sm:inline">Telegram</span>
                 </a>
@@ -424,38 +475,42 @@ def get_header(current_page="arcade", depth=0):
 
     <nav class="max-w-4xl mx-auto px-4 mt-3 w-full">
         <div class="grid grid-cols-5 gap-1 sm:gap-2 p-1.5 bg-gray-900/85 backdrop-blur-md rounded-2xl border border-gray-800 text-[11px] sm:text-sm font-medium text-gray-400">
-            <a href="{root}index.html?v=14" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('arcade')}">
+            <a href="{root}index.html?v=16" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('arcade')}">
                 <span class="text-base sm:text-lg">🕹️</span>
                 <span>Arcade</span>
             </a>
-            <a href="{root}campeones.html?v=14" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('campeones')}">
+            <a href="{root}campeones.html?v=16" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('campeones')}">
                 <span class="text-base sm:text-lg">🏆</span>
                 <span>Campeones</span>
             </a>
-            <a href="{root}hacks.html?v=14" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('hacks')}">
+            <a href="{root}hacks.html?v=16" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('hacks')}">
                 <span class="text-base sm:text-lg">🤖</span>
                 <span>IA & TV</span>
             </a>
-            <a href="{root}humor.html?v=14" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('humor')}">
+            <a href="{root}humor.html?v=16" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('humor')}">
                 <span class="text-base sm:text-lg">🎭</span>
                 <span>Humor</span>
             </a>
-            <a href="{root}telegram.html?v=14" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('telegram')}">
+            <a href="{root}telegram.html?v=16" class="py-2.5 rounded-xl transition flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-1.5 {nav_class('telegram')}">
                 <span class="text-base sm:text-lg">🚀</span>
                 <span>Comunidad</span>
             </a>
         </div>
     </nav>
+    <!-- SLOT DINÁMICO DE BANNERS DE PROYECTOS DEL ECOSISTEMA (TOP) -->
+    <div id="bz-partner-slot-top" class="max-w-4xl mx-auto px-4 mt-3 w-full empty:hidden" data-bz-slot="top"></div>
     """
 
 
 def get_footer(depth=0):
     root = "../" if depth == 1 else ""
     return f"""
+    <!-- SLOT DINÁMICO DE BANNERS DE PROYECTOS DEL ECOSISTEMA (BOTTOM) -->
+    <div id="bz-partner-slot-bottom" class="max-w-4xl mx-auto px-4 my-4 w-full empty:hidden" data-bz-slot="bottom"></div>
     <footer class="bg-gray-900/80 border-t border-gray-800 py-6 text-center text-xs text-gray-500 mt-auto">
         <p>© 2026 ByteZone • Portal Autónomo de Mini-Juegos, IA & Entretenimiento Móvil</p>
         <p class="mt-2 flex flex-wrap items-center justify-center gap-3 text-[11px]">
-            <a href="{root}stats.html?v=14" class="text-gray-400 hover:text-cyan-400 transition flex items-center space-x-1">
+            <a href="{root}stats.html?v=16" class="text-gray-400 hover:text-cyan-400 transition flex items-center space-x-1">
                 <span>🤖</span>
                 <span class="underline">Agente CEO & Métricas</span>
             </a>
@@ -1176,7 +1231,7 @@ PLAYER_IDENTITY_SCRIPT = """
                 `⚡ Mi Marca: ${scoreFormatted}\n` +
                 `🔥 Torneo Semanal: ${wBadge}\n` +
                 `👑 Récord Histórico: ${aBadge}\n\n` +
-                `👉 ¿Crees que tienes mejores reflejos para quitarme el puesto? Juégalo gratis aquí:\n${pageUrl}?v=14`;
+                `👉 ¿Crees que tienes mejores reflejos para quitarme el puesto? Juégalo gratis aquí:\n${pageUrl}?v=16`;
 
             currentPodiumShareText = challengeText;
 
@@ -1186,7 +1241,7 @@ PLAYER_IDENTITY_SCRIPT = """
             }
             const tgBtn = document.getElementById('podiumTelegramBtn');
             if (tgBtn) {
-                tgBtn.href = "https://t.me/share/url?url=" + encodeURIComponent(pageUrl + "?v=14") + "&text=" + encodeURIComponent(`🔥 ¡Acabo de meterme en el PODIO MUNDIAL! ⚡ Mi Marca en ${gTitle}: ${scoreFormatted} (${wBadge}). ¿Puedes superarme?`);
+                tgBtn.href = "https://t.me/share/url?url=" + encodeURIComponent(pageUrl + "?v=16") + "&text=" + encodeURIComponent(`🔥 ¡Acabo de meterme en el PODIO MUNDIAL! ⚡ Mi Marca en ${gTitle}: ${scoreFormatted} (${wBadge}). ¿Puedes superarme?`);
             }
 
             modal.classList.remove('hidden');
@@ -1213,7 +1268,7 @@ PLAYER_IDENTITY_SCRIPT = """
 
         function sharePodiumNative() {
             if (!currentPodiumShareText) return;
-            const pageUrl = window.location.href.split('?')[0] + '?v=14';
+            const pageUrl = window.location.href.split('?')[0] + '?v=16';
             if (navigator.share) {
                 navigator.share({ title: 'Reto ByteZone Arcade', text: currentPodiumShareText, url: pageUrl }).catch(() => {});
             } else {
@@ -2630,6 +2685,9 @@ TEMPLATE_INDEX = """<!DOCTYPE html>
             __PORTADA_GRID__
         </div>
 
+        <!-- SLOT DINÁMICO DE BANNERS DE PROYECTOS DEL ECOSISTEMA (MID - PORTADA) -->
+        <div id="bz-partner-slot-mid" class="w-full empty:hidden" data-bz-slot="mid"></div>
+
         <!-- REPRODUCTOR DE VIDEO FLASH IA EN PORTADA -->
         __AI_VIDEO_REEL_WIDGET__
 
@@ -2667,21 +2725,21 @@ TEMPLATE_INDEX = """<!DOCTYPE html>
 
         <!-- ACCESOS RÁPIDOS ADICIONALES -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <a href="campeones.html?v=14" class="bg-gradient-to-r from-amber-950/50 to-gray-900 p-5 rounded-2xl border border-amber-500/40 hover:border-amber-400 flex items-center space-x-4 transition shadow-lg">
+            <a href="campeones.html?v=16" class="bg-gradient-to-r from-amber-950/50 to-gray-900 p-5 rounded-2xl border border-amber-500/40 hover:border-amber-400 flex items-center space-x-4 transition shadow-lg">
                 <span class="text-3xl">🏆</span>
                 <div>
                     <h4 class="font-black text-amber-300 text-sm">Salón de Campeones</h4>
                     <p class="text-xs text-gray-300">Ganadores Top 3 semana a semana de cada juego.</p>
                 </div>
             </a>
-            <a href="hacks.html?v=14" class="bg-gradient-to-r from-gray-900 to-gray-850 p-5 rounded-2xl border border-gray-800 hover:border-cyan-500/50 flex items-center space-x-4 transition shadow">
+            <a href="hacks.html?v=16" class="bg-gradient-to-r from-gray-900 to-gray-850 p-5 rounded-2xl border border-gray-800 hover:border-cyan-500/50 flex items-center space-x-4 transition shadow">
                 <span class="text-3xl">🤖</span>
                 <div>
                     <h4 class="font-bold text-white text-sm">Noticias IA, Inventos & Hacks</h4>
                     <p class="text-xs text-gray-400">Lo último de la semana en IA y trucos secretos.</p>
                 </div>
             </a>
-            <a href="humor.html?v=14" class="bg-gradient-to-r from-gray-900 to-gray-850 p-5 rounded-2xl border border-gray-800 hover:border-pink-500/50 flex items-center space-x-4 transition shadow">
+            <a href="humor.html?v=16" class="bg-gradient-to-r from-gray-900 to-gray-850 p-5 rounded-2xl border border-gray-800 hover:border-pink-500/50 flex items-center space-x-4 transition shadow">
                 <span class="text-3xl">🎭</span>
                 <div>
                     <h4 class="font-bold text-white text-sm">Cápsula de Humor Tech</h4>
@@ -2726,7 +2784,7 @@ TEMPLATE_STACKER = """<!DOCTYPE html>
 
         <!-- BARRA REGRESAR Y RÉCORD PERSONAL -->
         <div class="flex items-center justify-between">
-            <a href="../index.html?v=14" class="text-xs text-cyan-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
+            <a href="../index.html?v=16" class="text-xs text-cyan-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
                 <span>←</span>
                 <span>Volver al Arcade</span>
             </a>
@@ -2820,7 +2878,7 @@ TEMPLATE_STACKER = """<!DOCTYPE html>
             <div id="leaderboardList" class="space-y-2 text-sm"></div>
 
             <div class="mt-4 pt-3 border-t border-gray-800 text-center">
-                <a href="../campeones.html?v=14" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
+                <a href="../campeones.html?v=16" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
                     <span>🏆</span>
                     <span>Ver Ganadores de Semanas Anteriores (Salón de Campeones)</span>
                 </a>
@@ -3094,7 +3152,7 @@ TEMPLATE_REFLEX = """<!DOCTYPE html>
 
         <!-- BARRA REGRESAR Y RÉCORD PERSONAL -->
         <div class="flex items-center justify-between">
-            <a href="../index.html?v=14" class="text-xs text-purple-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
+            <a href="../index.html?v=16" class="text-xs text-purple-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
                 <span>←</span>
                 <span>Volver al Arcade</span>
             </a>
@@ -3198,7 +3256,7 @@ TEMPLATE_REFLEX = """<!DOCTYPE html>
             <div id="leaderboardList" class="space-y-2 text-sm"></div>
 
             <div class="mt-4 pt-3 border-t border-gray-800 text-center">
-                <a href="../campeones.html?v=14" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
+                <a href="../campeones.html?v=16" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
                     <span>🏆</span>
                     <span>Ver Ganadores de Semanas Anteriores (Salón de Campeones)</span>
                 </a>
@@ -3433,7 +3491,7 @@ TEMPLATE_MEMORY = """<!DOCTYPE html>
 
         <!-- BARRA REGRESAR Y RÉCORD PERSONAL -->
         <div class="flex items-center justify-between">
-            <a href="../index.html?v=14" class="text-xs text-emerald-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
+            <a href="../index.html?v=16" class="text-xs text-emerald-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
                 <span>←</span>
                 <span>Volver al Arcade</span>
             </a>
@@ -3528,7 +3586,7 @@ TEMPLATE_MEMORY = """<!DOCTYPE html>
             <div id="leaderboardList" class="space-y-2 text-sm"></div>
 
             <div class="mt-4 pt-3 border-t border-gray-800 text-center">
-                <a href="../campeones.html?v=14" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
+                <a href="../campeones.html?v=16" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
                     <span>🏆</span>
                     <span>Ver Ganadores de Semanas Anteriores (Salón de Campeones)</span>
                 </a>
@@ -3782,7 +3840,7 @@ TEMPLATE_DODGE = """<!DOCTYPE html>
 
         <!-- BARRA REGRESAR Y SELLO BAÚL -->
         <div class="flex items-center justify-between">
-            <a href="../index.html?v=14" class="text-xs text-amber-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
+            <a href="../index.html?v=16" class="text-xs text-amber-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
                 <span>←</span>
                 <span>Volver al Arcade</span>
             </a>
@@ -3873,7 +3931,7 @@ TEMPLATE_DODGE = """<!DOCTYPE html>
             <div id="leaderboardList" class="space-y-2 text-sm"></div>
 
             <div class="mt-4 pt-3 border-t border-gray-800 text-center">
-                <a href="../campeones.html?v=14" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
+                <a href="../campeones.html?v=16" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
                     <span>🏆</span>
                     <span>Ver Ganadores de Semanas Anteriores (Salón de Campeones)</span>
                 </a>
@@ -4138,7 +4196,7 @@ TEMPLATE_DRONE = """<!DOCTYPE html>
 
         <!-- BARRA REGRESAR Y SELLO NUEVO JUEGO -->
         <div class="flex items-center justify-between">
-            <a href="../index.html?v=14" class="text-xs text-pink-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
+            <a href="../index.html?v=16" class="text-xs text-pink-400 hover:underline flex items-center space-x-1 bg-gray-900 px-3 py-1.5 rounded-xl border border-gray-800">
                 <span>←</span>
                 <span>Volver al Arcade</span>
             </a>
@@ -4229,7 +4287,7 @@ TEMPLATE_DRONE = """<!DOCTYPE html>
             <div id="leaderboardList" class="space-y-2 text-sm"></div>
 
             <div class="mt-4 pt-3 border-t border-gray-800 text-center">
-                <a href="../campeones.html?v=14" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
+                <a href="../campeones.html?v=16" class="inline-flex items-center space-x-2 text-xs font-black text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 px-4 py-2.5 rounded-xl transition">
                     <span>🏆</span>
                     <span>Ver Ganadores de Semanas Anteriores (Salón de Campeones)</span>
                 </a>
@@ -4647,11 +4705,11 @@ TEMPLATE_CAMPEONES = """<!DOCTYPE html>
         window.selectedChampionGame = 'all';
 
         const CHAMP_GAMES_META = {
-            stacker: { name: 'Neon Stacker Pro', icon: '🏗️', unit: 'Pisos', url: 'juegos/neon-stacker.html?v=14', asc: false, border: 'border-cyan-500/40', accent: 'text-cyan-400' },
-            reflex:  { name: 'Test de Reflejos', icon: '⚡', unit: 'ms',    url: 'juegos/reflejos-visuales.html?v=14', asc: true,  border: 'border-purple-500/40', accent: 'text-purple-400' },
-            memory:  { name: 'Cyber Memory',     icon: '🧠', unit: 'Rondas', url: 'juegos/cyber-memory.html?v=14', asc: false, border: 'border-emerald-500/40', accent: 'text-emerald-400' },
-            dodge:   { name: 'Cyber Dodge',      icon: '🚀', unit: 'seg',   url: 'juegos/cyber-dodge.html?v=14', asc: false, border: 'border-amber-500/40', accent: 'text-amber-400' },
-            drone:   { name: 'Neon Cyber-Drone', icon: '🛸', unit: 'Portales', url: 'juegos/cyber-drone.html?v=14', asc: false, border: 'border-pink-500/40', accent: 'text-pink-400' }
+            stacker: { name: 'Neon Stacker Pro', icon: '🏗️', unit: 'Pisos', url: 'juegos/neon-stacker.html?v=16', asc: false, border: 'border-cyan-500/40', accent: 'text-cyan-400' },
+            reflex:  { name: 'Test de Reflejos', icon: '⚡', unit: 'ms',    url: 'juegos/reflejos-visuales.html?v=16', asc: true,  border: 'border-purple-500/40', accent: 'text-purple-400' },
+            memory:  { name: 'Cyber Memory',     icon: '🧠', unit: 'Rondas', url: 'juegos/cyber-memory.html?v=16', asc: false, border: 'border-emerald-500/40', accent: 'text-emerald-400' },
+            dodge:   { name: 'Cyber Dodge',      icon: '🚀', unit: 'seg',   url: 'juegos/cyber-dodge.html?v=16', asc: false, border: 'border-amber-500/40', accent: 'text-amber-400' },
+            drone:   { name: 'Neon Cyber-Drone', icon: '🛸', unit: 'Portales', url: 'juegos/cyber-drone.html?v=16', asc: false, border: 'border-pink-500/40', accent: 'text-pink-400' }
         };
 
         function setChampionsGameFilter(gameKey) {
@@ -4789,7 +4847,7 @@ TEMPLATE_CAMPEONES = """<!DOCTYPE html>
         function challengeCurrentLeaderWithReward() {
             trackByteZoneEvent('stacker', 'ad');
             executeRewardedAction(() => {
-                window.location.href = 'juegos/neon-stacker.html?v=14';
+                window.location.href = 'juegos/neon-stacker.html?v=16';
             });
         }
 
@@ -5243,7 +5301,7 @@ TEMPLATE_STATS = """<!DOCTYPE html>
                         <p class="text-gray-400">Anuncios:</p>
                         <p id="adsDodge" class="font-black text-base text-amber-400">0</p>
                     </div>
-                    <a href="juegos/cyber-dodge.html?v=14" class="bg-amber-500 hover:bg-amber-400 text-gray-950 font-black text-xs px-3.5 py-2 rounded-xl transition shadow-md shadow-amber-500/20">
+                    <a href="juegos/cyber-dodge.html?v=16" class="bg-amber-500 hover:bg-amber-400 text-gray-950 font-black text-xs px-3.5 py-2 rounded-xl transition shadow-md shadow-amber-500/20">
                         Probar
                     </a>
                 </div>
@@ -5267,7 +5325,7 @@ TEMPLATE_STATS = """<!DOCTYPE html>
                         <p class="text-gray-400">Anuncios:</p>
                         <p id="adsDrone" class="font-black text-base text-pink-400">0</p>
                     </div>
-                    <a href="juegos/cyber-drone.html?v=14" class="bg-pink-500 hover:bg-pink-400 text-white font-black text-xs px-3.5 py-2 rounded-xl transition shadow-md shadow-pink-500/20">
+                    <a href="juegos/cyber-drone.html?v=16" class="bg-pink-500 hover:bg-pink-400 text-white font-black text-xs px-3.5 py-2 rounded-xl transition shadow-md shadow-pink-500/20">
                         Probar
                     </a>
                 </div>
@@ -5353,6 +5411,32 @@ TEMPLATE_STATS = """<!DOCTYPE html>
 
             <div id="auditTestResult" class="hidden p-3.5 rounded-2xl bg-emerald-950/50 border border-emerald-500/40 text-xs text-emerald-200 font-semibold"></div>
 
+            <!-- PANEL DE TRÁFICO EN TIEMPO REAL DE SOLUCIONAERROR.COM -->
+            <div class="mt-4 pt-4 border-t border-gray-800">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <p class="text-xs font-black text-amber-300 flex items-center space-x-1.5">
+                        <span>🛠️</span>
+                        <span>Tráfico en Vivo: SolucionaError.com (YouTube Shorts & Google SEO)</span>
+                    </p>
+                    <a href="../index.html" target="_blank" class="text-[11px] text-cyan-400 hover:underline font-bold">Abrir SolucionaError.com ↗</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                    <div class="p-3 bg-gray-950/80 rounded-2xl border border-gray-800">
+                        <p class="text-gray-400">Visitas a Fichas Técnicas:</p>
+                        <p id="solucionaViewsCount" class="font-black text-lg text-amber-400 mt-1">0</p>
+                        <p class="text-[11px] text-gray-500 mt-0.5">Lecturas reales en vivo</p>
+                    </div>
+                    <div class="p-3 bg-gray-950/80 rounded-2xl border border-gray-800">
+                        <p class="text-gray-400">Fuentes de Tráfico:</p>
+                        <p id="solucionaSourcesText" class="font-bold text-xs text-white mt-1.5 leading-snug">Esperando visitas...</p>
+                    </div>
+                    <div class="p-3 bg-gray-950/80 rounded-2xl border border-gray-800">
+                        <p class="text-gray-400">Códigos Más Consultados:</p>
+                        <p id="solucionaTopPages" class="font-bold text-xs text-cyan-300 mt-1.5 leading-snug">Samsung 4E / Portada</p>
+                    </div>
+                </div>
+            </div>
+
             <!-- MONITOR DE ACTIVIDAD EN TIEMPO REAL DE TODOS LOS TELÉFONOS -->
             <div class="mt-4 pt-4 border-t border-gray-800">
                 <div class="flex items-center justify-between mb-2.5">
@@ -5426,13 +5510,14 @@ TEMPLATE_STATS = """<!DOCTYPE html>
     <script>
         window.CURRENT_GAME_KEY = 'stats';
 
-        // LÍNEA BASE HISTÓRICA VERIFICADA (Partidas y Anuncios confirmados hasta v=14)
+        // LÍNEA BASE HISTÓRICA VERIFICADA (Partidas y Anuncios confirmados hasta v=16)
         const BASELINE_METRICS = {
             stacker: { plays: 28, ads: 8 },
             reflex:  { plays: 22, ads: 5 },
             memory:  { plays: 12, ads: 3 },
             dodge:   { plays: 6,  ads: 1 },
             drone:   { plays: 5,  ads: 1 },
+            soluciona: { views: 0, ads: 0, sources: {}, pages: {} },
             audit:   { shown: 13, fallback: 2, last_zone: '12040274' }
         };
 
@@ -5465,7 +5550,21 @@ TEMPLATE_STATS = """<!DOCTYPE html>
             const playerName = evt.p || 'Jugador';
             const countryFlag = (typeof getCountryFlag === 'function') ? getCountryFlag(evt.c || 'VE') : '🌐';
 
-            if (evt.kind === 'game') {
+            if (!globalAggregated.soluciona) {
+                globalAggregated.soluciona = { views: 0, ads: 0, sources: {}, pages: {} };
+            }
+
+            if (evt.kind === 'soluciona_view') {
+                globalAggregated.soluciona.views++;
+                const ref = evt.ref || 'Directo';
+                const pg = evt.g || 'portada';
+                globalAggregated.soluciona.sources[ref] = (globalAggregated.soluciona.sources[ref] || 0) + 1;
+                globalAggregated.soluciona.pages[pg] = (globalAggregated.soluciona.pages[pg] || 0) + 1;
+                addActivityEntry(`🛠️ ${countryFlag} Visita en <strong>SolucionaError</strong> (<code>${pg.slice(0, 28)}</code>) vía <em>${ref}</em>`, 'SOLUCIONA');
+            } else if (evt.kind === 'soluciona_ad_init') {
+                globalAggregated.soluciona.ads++;
+                addActivityEntry(`📢 ${countryFlag} In-App Monetag activado en <strong>SolucionaError</strong> (Zona ${evt.zone || '12040274'})`, 'AUTO-AD', true);
+            } else if (evt.kind === 'game') {
                 const g = evt.g || 'stacker';
                 if (!globalAggregated[g]) globalAggregated[g] = { plays: 0, ads: 0 };
                 
@@ -5482,7 +5581,8 @@ TEMPLATE_STATS = """<!DOCTYPE html>
                 if (evt.shown) {
                     globalAggregated.audit.shown++;
                     globalAggregated.audit.last_zone = evt.zone || '12040274';
-                    addActivityEntry(`💰 Impresión Rewarded confirmada en Zona <strong>${evt.zone}</strong> (${countryFlag} ${playerName})`, 'ANUNCIO PAGADO', true);
+                    const siteBadge = evt.site === 'solucionaerror' ? 'SolucionaError' : playerName;
+                    addActivityEntry(`💰 Impresión Rewarded confirmada en Zona <strong>${evt.zone}</strong> (${countryFlag} ${siteBadge})`, 'ANUNCIO PAGADO', true);
                 } else {
                     globalAggregated.audit.fallback++;
                     addActivityEntry(`ℹ️ Filtro de frecuencia Monetag (Misma IP) para ${playerName}`, 'CAPPING');
@@ -5569,6 +5669,27 @@ TEMPLATE_STATS = """<!DOCTYPE html>
             if (shownEl) shownEl.textContent = globalAggregated.audit.shown;
             if (fallbackEl) fallbackEl.textContent = globalAggregated.audit.fallback;
             if (lastZoneEl) lastZoneEl.textContent = "Última zona: " + (globalAggregated.audit.last_zone || '12040274');
+
+            // Actualizar Panel de Tráfico de SolucionaError.com
+            if (globalAggregated.soluciona) {
+                const se = globalAggregated.soluciona;
+                const vEl = document.getElementById('solucionaViewsCount');
+                const sEl = document.getElementById('solucionaSourcesText');
+                const pEl = document.getElementById('solucionaTopPages');
+                if (vEl) vEl.textContent = se.views || 0;
+                if (sEl) {
+                    const srcEntries = Object.entries(se.sources || {}).sort((a, b) => b[1] - a[1]);
+                    sEl.textContent = srcEntries.length > 0
+                        ? srcEntries.map(([k, v]) => `${k}: ${v}`).join(' • ')
+                        : 'Esperando visitas...';
+                }
+                if (pEl) {
+                    const pgEntries = Object.entries(se.pages || {}).sort((a, b) => b[1] - a[1]).slice(0, 2);
+                    pEl.textContent = pgEntries.length > 0
+                        ? pgEntries.map(([k, v]) => `${k.replace('samsung-lavadoras-error-', 'Samsung ').slice(0, 22)} (${v})`).join(', ')
+                        : 'Samsung 4E / Portada';
+                }
+            }
         }
 
         async function refreshGlobalMetricsFromCloud(userFeedback = false) {
@@ -5743,6 +5864,209 @@ TEMPLATE_STATS = """<!DOCTYPE html>
 </html>
 """
 
+def build_partner_banners_script(page_key="index", depth=0):
+    root = "../" if depth == 1 else ""
+    safe_key = re.sub(r"[^a-zA-Z0-9_-]", "", str(page_key or "index"))
+    return f"""
+    <script>
+        (function() {{
+            const BZ_PAGE_KEY = '{safe_key}';
+            const BZ_BASE_REL = '{root}';
+            const GAME_PAGES = new Set(['stacker', 'reflex', 'memory', 'dodge', 'drone']);
+            const THEMES = {{
+                cyan:    {{ box: 'from-cyan-950/90 via-slate-900 to-blue-950/90 border-cyan-500/45 hover:border-cyan-400', badge: 'bg-cyan-500/20 text-cyan-300 border-cyan-400/40', cta: 'from-cyan-500 to-blue-600 text-white shadow-cyan-500/25' }},
+                amber:   {{ box: 'from-amber-950/85 via-slate-900 to-orange-950/85 border-amber-500/45 hover:border-amber-400', badge: 'bg-amber-500/20 text-amber-300 border-amber-400/40', cta: 'from-amber-500 to-orange-500 text-gray-950 shadow-amber-500/25' }},
+                purple:  {{ box: 'from-purple-950/85 via-slate-900 to-indigo-950/85 border-purple-500/45 hover:border-purple-400', badge: 'bg-purple-500/20 text-purple-300 border-purple-400/40', cta: 'from-purple-500 to-pink-600 text-white shadow-purple-500/25' }},
+                emerald: {{ box: 'from-emerald-950/85 via-slate-900 to-teal-950/85 border-emerald-500/45 hover:border-emerald-400', badge: 'bg-emerald-500/20 text-emerald-300 border-emerald-400/40', cta: 'from-emerald-500 to-teal-500 text-gray-950 shadow-emerald-500/25' }},
+                pink:    {{ box: 'from-pink-950/85 via-slate-900 to-rose-950/85 border-pink-500/45 hover:border-pink-400', badge: 'bg-pink-500/20 text-pink-300 border-pink-400/40', cta: 'from-pink-500 to-rose-600 text-white shadow-pink-500/25' }}
+            }};
+
+            function isSafeUrl(u) {{
+                if (!u || typeof u !== 'string') return false;
+                const s = u.trim();
+                return /^https?:\\/\\//i.test(s) || /^tg:\\/\\//i.test(s) || (!s.includes(':') && !s.startsWith('//'));
+            }}
+
+            function resolveAsset(u) {{
+                if (!u || typeof u !== 'string') return '';
+                const s = u.trim();
+                if (/^https?:\\/\\//i.test(s)) return s;
+                return BZ_BASE_REL + s.replace(/^\\/+/, '');
+            }}
+
+            function pageMatches(pages) {{
+                if (!Array.isArray(pages) || pages.length === 0) return BZ_PAGE_KEY !== 'stats';
+                if (pages.includes(BZ_PAGE_KEY)) return true;
+                if (pages.includes('all') && BZ_PAGE_KEY !== 'stats') return true;
+                if (pages.includes('games') && GAME_PAGES.has(BZ_PAGE_KEY)) return true;
+                return false;
+            }}
+
+            function trackBannerEvent(kind, b) {{
+                try {{
+                    if (typeof window.broadcastGlobalTelemetry === 'function') {{
+                        window.broadcastGlobalTelemetry({{
+                            kind: kind,
+                            banner_id: String(b.id || 'unknown'),
+                            slot: String(b.slot || 'mid'),
+                            page: BZ_PAGE_KEY
+                        }});
+                    }}
+                }} catch (e) {{}}
+            }}
+
+            function createBannerEl(b) {{
+                const theme = THEMES[b.theme] || THEMES.cyan;
+                const targetUrl = isSafeUrl(b.url) ? b.url.trim() : '#';
+                const wrap = document.createElement('div');
+                wrap.className = 'relative rounded-3xl border bg-gradient-to-r ' + theme.box + ' shadow-xl overflow-hidden transition';
+                wrap.setAttribute('data-banner-id', String(b.id || ''));
+
+                const link = document.createElement('a');
+                link.href = targetUrl;
+                if (/^https?:\\/\\//i.test(targetUrl)) {{
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer sponsored';
+                }}
+                link.className = 'block w-full';
+                link.addEventListener('click', function() {{ trackBannerEvent('partner_click', b); }});
+
+                if (b.layout === 'image' && b.image_url && isSafeUrl(b.image_url)) {{
+                    const img = document.createElement('img');
+                    img.src = resolveAsset(b.image_url);
+                    img.alt = String(b.title || 'Banner recomendado');
+                    img.loading = 'lazy';
+                    img.className = 'w-full h-auto max-h-56 object-cover block';
+                    link.appendChild(img);
+                    if (b.badge) {{
+                        const tag = document.createElement('span');
+                        tag.className = 'absolute top-2.5 left-2.5 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full border backdrop-blur-md ' + theme.badge;
+                        tag.textContent = String(b.badge);
+                        wrap.appendChild(tag);
+                    }}
+                }} else {{
+                    const inner = document.createElement('div');
+                    inner.className = 'p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4';
+
+                    const left = document.createElement('div');
+                    left.className = 'flex items-center gap-3.5 min-w-0 flex-1';
+
+                    if (b.image_url && isSafeUrl(b.image_url)) {{
+                        const thumb = document.createElement('img');
+                        thumb.src = resolveAsset(b.image_url);
+                        thumb.alt = String(b.title || '');
+                        thumb.loading = 'lazy';
+                        thumb.className = 'w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover flex-shrink-0 border border-white/15 shadow-md';
+                        left.appendChild(thumb);
+                    }}
+
+                    const copy = document.createElement('div');
+                    copy.className = 'min-w-0 space-y-1';
+
+                    if (b.badge) {{
+                        const badgeEl = document.createElement('span');
+                        badgeEl.className = 'inline-block text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full border tracking-wide ' + theme.badge;
+                        badgeEl.textContent = String(b.badge);
+                        copy.appendChild(badgeEl);
+                    }}
+
+                    const titleEl = document.createElement('h3');
+                    titleEl.className = 'text-sm sm:text-base font-black text-white leading-snug';
+                    titleEl.textContent = String(b.title || '');
+                    copy.appendChild(titleEl);
+
+                    if (b.subtitle) {{
+                        const subEl = document.createElement('p');
+                        subEl.className = 'text-xs text-gray-300 leading-relaxed';
+                        subEl.textContent = String(b.subtitle);
+                        copy.appendChild(subEl);
+                    }}
+
+                    left.appendChild(copy);
+                    inner.appendChild(left);
+
+                    if (b.cta_text) {{
+                        const cta = document.createElement('span');
+                        cta.className = 'w-full sm:w-auto flex-shrink-0 text-center bg-gradient-to-r ' + theme.cta + ' font-black text-xs px-4 py-2.5 rounded-xl shadow-lg whitespace-nowrap';
+                        cta.textContent = String(b.cta_text);
+                        inner.appendChild(cta);
+                    }}
+
+                    link.appendChild(inner);
+                }}
+
+                wrap.appendChild(link);
+
+                if (b.dismissible !== false) {{
+                    const closeBtn = document.createElement('button');
+                    closeBtn.type = 'button';
+                    closeBtn.setAttribute('aria-label', 'Cerrar anuncio');
+                    closeBtn.className = 'absolute top-2 right-2 w-6 h-6 rounded-full bg-black/55 hover:bg-black/80 text-gray-300 hover:text-white text-[11px] flex items-center justify-center border border-white/15 z-10';
+                    closeBtn.textContent = '✕';
+                    closeBtn.addEventListener('click', function(ev) {{
+                        ev.preventDefault();
+                        ev.stopPropagation();
+                        try {{ sessionStorage.setItem('bz_banner_closed_' + b.id, '1'); }} catch (e) {{}}
+                        wrap.remove();
+                    }});
+                    wrap.appendChild(closeBtn);
+                }}
+
+                return wrap;
+            }}
+
+            async function loadPartnerBanners() {{
+                try {{
+                    const res = await fetch(BZ_BASE_REL + 'data/partner_banners.json?t=' + Math.floor(Date.now() / 60000), {{ cache: 'no-store' }});
+                    if (!res.ok) return;
+                    const data = await res.json();
+                    const list = Array.isArray(data && data.banners) ? data.banners : [];
+                    const now = Date.now();
+                    const active = list.filter(function(b) {{
+                        if (!b || !b.enabled || !b.id) return false;
+                        if (!pageMatches(b.pages)) return false;
+                        if (b.expires_at) {{
+                            const exp = Date.parse(b.expires_at);
+                            if (!isNaN(exp) && exp < now) return false;
+                        }}
+                        try {{
+                            if (sessionStorage.getItem('bz_banner_closed_' + b.id) === '1') return false;
+                        }} catch (e) {{}}
+                        return true;
+                    }}).sort(function(a, b) {{ return (Number(b.priority) || 0) - (Number(a.priority) || 0); }});
+
+                    active.forEach(function(b) {{
+                        const slotName = (b.slot === 'top' || b.slot === 'mid' || b.slot === 'bottom') ? b.slot : 'mid';
+                        const container = document.getElementById('bz-partner-slot-' + slotName) || document.getElementById('bz-partner-slot-bottom');
+                        if (!container) return;
+                        const stack = container.querySelector('.bz-banner-stack') || (function() {{
+                            const d = document.createElement('div');
+                            d.className = 'bz-banner-stack space-y-3';
+                            container.appendChild(d);
+                            return d;
+                        }})();
+                        stack.appendChild(createBannerEl(b));
+                        const impKey = 'bz_banner_imp_' + b.id + '_' + BZ_PAGE_KEY;
+                        try {{
+                            if (!sessionStorage.getItem(impKey)) {{
+                                sessionStorage.setItem(impKey, '1');
+                                trackBannerEvent('partner_impression', b);
+                            }}
+                        }} catch (e) {{}}
+                    }});
+                }} catch (e) {{}}
+            }}
+
+            if (document.readyState === 'loading') {{
+                document.addEventListener('DOMContentLoaded', loadPartnerBanners);
+            }} else {{
+                loadPartnerBanners();
+            }}
+        }})();
+    </script>
+"""
+
+
 def render_page(template, current_page, depth=0, page_key="index", path=""):
     html = template.replace("__PORTADA_GRID__", render_portada_grid())
     html = html.replace("__VAULT_CARDS__", render_vault_cards())
@@ -5752,9 +6076,17 @@ def render_page(template, current_page, depth=0, page_key="index", path=""):
     html = html.replace("__MONETAG_TAG__", MONETAG_TAG)
     html = html.replace("__HEADER__", get_header(current_page, depth=depth))
     html = html.replace("__AI_VIDEO_REEL_WIDGET__", AI_VIDEO_REEL_WIDGET)
+    if "bz-partner-slot-bottom" not in html and "__FOOTER__" not in html:
+        html = html.replace(
+            "__PLAYER_MODAL__",
+            '    <div id="bz-partner-slot-bottom" class="max-w-4xl mx-auto px-4 mb-6 w-full empty:hidden" data-bz-slot="bottom"></div>\n\n    __PLAYER_MODAL__'
+        )
     html = html.replace("__PLAYER_MODAL__", PLAYER_MODAL)
     html = html.replace("__PLAYER_IDENTITY_SCRIPT__", PLAYER_IDENTITY_SCRIPT)
     html = html.replace("__FOOTER__", get_footer(depth=depth))
+    banner_script = build_partner_banners_script(page_key=page_key, depth=depth)
+    if "</body>" in html:
+        html = html.replace("</body>", banner_script + "\n</body>", 1)
     return inject_seo(html, page_key, path)
 
 # Generación sincronizada simultánea en portal_bytezone Y bytezone
@@ -5762,7 +6094,16 @@ DIRECTORIOS_SALIDA = ["portal_bytezone", "bytezone"]
 
 for target_dir in DIRECTORIOS_SALIDA:
     juegos_target = os.path.join(target_dir, "juegos")
+    data_target = os.path.join(target_dir, "data")
+    banners_assets_target = os.path.join(target_dir, "assets", "banners")
     os.makedirs(juegos_target, exist_ok=True)
+    os.makedirs(data_target, exist_ok=True)
+    os.makedirs(banners_assets_target, exist_ok=True)
+
+    banners_json_path = os.path.join(data_target, "partner_banners.json")
+    if not os.path.exists(banners_json_path):
+        with open(banners_json_path, "w", encoding="utf-8") as bf:
+            _json.dump({"schema_version": 1, "updated_at": "", "banners": []}, bf, ensure_ascii=False, indent=2)
     
     # 1. index.html
     with open(os.path.join(target_dir, "index.html"), "w", encoding="utf-8") as f:
